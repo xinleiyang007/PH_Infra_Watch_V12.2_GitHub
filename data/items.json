@@ -1,23 +1,23 @@
 {
   "schema_version": "12.2",
-  "generated_at": "2026-12-02T03:00:56.518815+00:00",
+  "generated_at": "2026-12-02T03:02:36.081713+00:00",
   "run_status": "ok",
-  "last_success_at": "2026-12-02T03:00:56.518818+00:00",
+  "last_success_at": "2026-12-02T03:02:36.081715+00:00",
   "source_health": [
     {
       "source": "Discovery 01",
       "status": "ok",
-      "accepted": 48
+      "accepted": 51
     },
     {
       "source": "Discovery 02",
       "status": "ok",
-      "accepted": 57
+      "accepted": 37
     },
     {
       "source": "Discovery 03",
       "status": "ok",
-      "accepted": 42
+      "accepted": 18
     },
     {
       "source": "Discovery 04",
@@ -27,12 +27,12 @@
     {
       "source": "Discovery 05",
       "status": "ok",
-      "accepted": 17
+      "accepted": 34
     },
     {
       "source": "Discovery 06",
       "status": "ok",
-      "accepted": 11
+      "accepted": 10
     },
     {
       "source": "Discovery 07",
@@ -47,7 +47,7 @@
     {
       "source": "Discovery 09",
       "status": "ok",
-      "accepted": 14
+      "accepted": 7
     },
     {
       "source": "Discovery 10",
@@ -57,7 +57,7 @@
     {
       "source": "Discovery 11",
       "status": "ok",
-      "accepted": 21
+      "accepted": 31
     },
     {
       "source": "Discovery 12",
@@ -217,6 +217,29 @@
       "collected_at": "2026-12-02T03:00:47.557681+00:00",
       "sectors": [
         "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4a9610583c1f6d7600cdabc5",
+      "title": "Gov’t assures funding access for small solar power units – DOE By Joan Santiago-Villanueva MANILA – Various government agencies will provide loans for the acquisition and installation of small solar generating facilities to help ensure consumers have assured power capacity, Energy Secretary Sharon Garin said. “In line with President Ferdinand R. Marcos Jr.'s directive to Executive Secretary Ralph Recto, more affordable financing options for rooftop solar will be explored with GSIS (Government Service Insurance System), SSS (Social Security System), Pag-IBIG Fund (Home Development Mutual Fund), Landbank (Land Bank of the Philippines) and DBP (Development Bank of the Philippines),” she said in an online briefing Tuesday. The Energy chief said several meetings have been held with other government agencies, as well as Executive Secretary Ralph Recto, “to help more households benefit from rooftop solar.” She said processes will be shortened and documentary requirements simplified to - Facebook",
+      "title_zh": null,
+      "summary": "Gov’t assures funding access for small solar power units – DOE By Joan Santiago-Villanueva MANILA – Various government agencies will provide loans for the acquisition and installation of small solar generating facilities to help ensure consumers have assured power capacity, Energy Secretary Sharon Garin said. “In line with President Ferdinand R. Marcos Jr.'s directive to Executive Secretary Ralph Recto, more affordable financing options for rooftop solar will be explored with GSIS (Government Service Insurance System), SSS (Social Security System), Pag-IBIG Fund (Home Development Mutual Fund), Landbank (Land Bank of the Philippines) and DBP (Development Bank of the Philippines),” she said in an online briefing Tuesday. The Energy chief said several meetings have been held with other government agencies, as well as Executive Secretary Ralph Recto, “to help more households benefit from rooftop solar.” She said processes will be shortened and documentary requirements simplified to Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRVdJeHZicnFnWWJqZkpDa1J0a25DZFJCTV9LbHhHZkVVY2E0WXhiM0wtR2w0cVNBbG13V09Fd3VscC1TYmYxRk5OeHkydUFnZmVabzY4bW5BLXRvWmExajA3clZrMUI2VEs2Z0xEclRwaXJXSXRZWmdQS0lTRjNLQmJtUzljeFluOGExM1JSaFVBV3RjYXJGeS05RmY5V20ydklNeGNKQ2lrRkdVbGhqNjNHdTd6eFRHVDdQdjBKZ0VIMDRFcVNhZUkweWVzc3ZUS09rNGVn?oc=5",
+      "published_at": "2026-12-01T15:50:01+00:00",
+      "collected_at": "2026-12-02T03:02:28.861920+00:00",
+      "sectors": [
+        "solar",
+        "ict"
       ],
       "stage": "unknown",
       "roles": [
@@ -697,6 +720,28 @@
       "verified": false
     },
     {
+      "id": "e4b3804af2dbe07cb6942e32",
+      "title": "Malaysia's electricity demand set to surge by 2050 as data centres multiply - ET CIO SEA",
+      "title_zh": null,
+      "summary": "Malaysia's electricity demand set to surge by 2050 as data centres multiply ET CIO SEA",
+      "source": "ET CIO SEA",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYVZBMW9hQTJ3OGVtTmt1NURXS3hTdnpqVEs2ZkI1UTl6MHp6STltbWFPX3NMNndPTHZpOXkxRkxhc2YwRFltZmZzMkwxc1Zrc1ZDSXprQzRvWjU0OWZxdjNCaTFjUXFXWl8zY0p1Qk50VXN2Z3NWR1R5SHVIcGpxTWU0czBRX3ppX2lkMC1mWkc4bnVkOUtWYjVKSGdCVjV2NDBoR05IWmNRTmNBTlY4VTJQOWlBVnUyOTlKZFBsWGhNeDBzV2lQdE5BTnU3X0s2VXJtMEZCNDhqckhGbFE?oc=5",
+      "published_at": "2026-11-30T14:21:24+00:00",
+      "collected_at": "2026-12-02T03:02:30.634849+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "a832c11be8a10055155edd18",
       "title": "VinEnergo breaks ground on a 126 MWp solar project in the Philippines - energynews.pro",
       "title_zh": null,
@@ -901,6 +946,28 @@
       "verified": false
     },
     {
+      "id": "291c5ef263e9386b4a74a3ce",
+      "title": "J&V Energy's 3.77MW Rooftop Solar Project in Indonesia Goes Live; Overseas Revenue Share Climbs to 19% in First Three Quarters - BigGo Finance",
+      "title_zh": null,
+      "summary": "J&V Energy's 3.77MW Rooftop Solar Project in Indonesia Goes Live; Overseas Revenue Share Climbs to 19% in First Three Quarters BigGo Finance",
+      "source": "BigGo Finance",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NelFieFVOTFJmUE5vYWNNQVo5eERhWVdSNUJhTlctbkpNZGhVWlBjS1dqN3lKQWZrZ3lVMENpcHlqdVVsX0ZUMHNzYWlrS0xuanVhWHB4Y1RJclFCWnlpOThCRFZpRWlDcUs4a1RvdjNpR3loVUE?oc=5",
+      "published_at": "2026-11-30T08:55:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.479672+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "49bb4b085e3d9d34a567a6c9",
       "title": "Grid code 2026 overhaul aims for grid stability as renewables increase - Metro News Central",
       "title_zh": null,
@@ -964,6 +1031,31 @@
       "roles": [
         "research",
         "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "b5876f0f13a5204f2697b3d8",
+      "title": "Global Hyperscale Data Center Market Investment to Reach USD - openPR.com",
+      "title_zh": null,
+      "summary": "Global Hyperscale Data Center Market Investment to Reach USD openPR.com",
+      "source": "openPR.com",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTkExN3U5MmZKWmRaUlNrQmxPQ2lYVDBUem42T0R4VlJJWmdXb29qdjc2aU9ETFc5VVZMWXZKS055UVZKUVNJT0MxdEFyX0pqTTRXX2ZJSnM4RzF6anVGdUQtT241Z21MWVk2cGhGcXdXVjhYUU5tcVdGQWdBMDNSdDFrQ2xZOEtPS29pY2dIX2ZtY1BNTVdhU0dKZmk?oc=5",
+      "published_at": "2026-11-30T08:12:51+00:00",
+      "collected_at": "2026-12-02T03:02:32.482549+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "development",
+      "roles": [
+        "owner",
+        "epc",
+        "consultant",
+        "bd",
+        "research"
       ],
       "evidence": "rss_discovery",
       "body_status": "not_fetched",
@@ -1132,12 +1224,34 @@
       "title_zh": null,
       "summary": "ib vogt secures PHP 12.8B loan for 290-MWp Mindanao solar project Power Philippines",
       "source": "Power Philippines",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcHdGUGF0SVRYTWxoeTRpaFdobEFnTmVyTDZyalpHNHVHMTE4Uy1uVmpQSFlhRWlHYk9OUm4xQkJiUDA2aTdsTnZ6MzIxemxOZG5abGtUbi1BXzc1LWx3S3ZqTFpJSnd5eU9LRUxQdkpuS1dQSE14NlpGVmI5YXNvS2NGbnNRM1VFSVd5Mm1yR2p6M3pGMDFoTHdaMA?oc=5",
       "published_at": "2026-11-29T16:37:37+00:00",
       "collected_at": "2026-12-02T03:00:47.559757+00:00",
       "sectors": [
         "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "0a157ae906385a2af2db3886",
+      "title": "PLDT shares ease as MSCI index shift and data center deal shape outlook - Traders Union",
+      "title_zh": null,
+      "summary": "PLDT shares ease as MSCI index shift and data center deal shape outlook Traders Union",
+      "source": "Traders Union",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR3VfWE85UUpCcmgta2RqUVA2RWFWcnFQRmpmM2tZSmtPQjQzMmNEY054NkE2VFUzSnI0WXc2S1ZrNENOMjNPTVNkZXRwUnhubHpBYUs0c0pzcWdSRHlMR0tHWXB5eFM1M2RPT29sbW0yUVJ1SUxFWGF4Y243bmdjWFFFUkpxUHhPOFRhakhDcw?oc=5",
+      "published_at": "2026-11-29T11:41:22+00:00",
+      "collected_at": "2026-12-02T03:02:30.634049+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -1861,6 +1975,28 @@
       "verified": false
     },
     {
+      "id": "f8f9b41c6bc6ae999d972a3b",
+      "title": "Skanska wins $275 mln data center contract in Georgia, USA - Investing.com",
+      "title_zh": null,
+      "summary": "Skanska wins $275 mln data center contract in Georgia, USA Investing.com",
+      "source": "Investing.com",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN2RjOF9oelMwZ1Ffekc3aG9wbl9Sd0FKMWV2NmVVMWl3Y1gzalAxMzVkRkRVdDV5Mkt3dzlaUzUwekFWTGpuY3pTdWNOenlrLVowQXdSMi1TRXA4RFFxSlZocUFNdlVtbnZnZnVVUkdHV20yZzgtd3ZkNnpYT1lqLVBlU2hRdWRtNjBhTTU4bWRoSEtvNDdVY0RVMmJQU2xpNTJxSVJvQW9mUkhhNjBYT0g2N2xER1RQanc?oc=5",
+      "published_at": "2026-11-26T08:13:12+00:00",
+      "collected_at": "2026-12-02T03:02:32.482002+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "0406ee08f2a776e87d78e548",
       "title": "Industrial Technology Research Institute Renews OREC Pact Through 2031, Aims to Lead Asia-Pacific Push into Floating Offshore Wind and AI-Powered O&M - BigGo Finance",
       "title_zh": null,
@@ -2103,6 +2239,50 @@
       "verified": false
     },
     {
+      "id": "238cecd051e4061086619d2e",
+      "title": "Philippines Existing & Upcoming Data Center Portfolio: 32 Existing & 12 Upcoming Facilities | Arizton - openPR.com",
+      "title_zh": null,
+      "summary": "Philippines Existing & Upcoming Data Center Portfolio: 32 Existing & 12 Upcoming Facilities | Arizton openPR.com",
+      "source": "openPR.com",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc01BOFhvNWYtNTNvTFdReGRJZTVvd05FZmJXMDgxSnRaYi0yY29wcjB3TUc2ZnhEYUZpcmliRE5kakVZRG1MU1RqWG1DNnFSQjVmYjNNOGlQVzZTZktfZ0pCZjlNMklTME56N1NyMC0zTW40MkdaeG9ZcjB0aDlPZXdlcTN3WDR4UGg0N3l0Sm5xUGFn?oc=5",
+      "published_at": "2026-11-25T09:34:02+00:00",
+      "collected_at": "2026-12-02T03:02:30.635310+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8b027ec907abf5de00c1b920",
+      "title": "Gov’t urged to bolster telecom sector for digitally competitive economy - Inquirer.net",
+      "title_zh": null,
+      "summary": "Gov’t urged to bolster telecom sector for digitally competitive economy Inquirer.net",
+      "source": "Inquirer.net",
+      "source_group": "Discovery 06",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHF3ZG0wT0czbE1tN3J6V1hKNC1PODRnN0ZVSEtlZVRldnRWbkRvXzZjZjZVaUdMREtiYlFFOE5vcTV1UVh0U0NUWjl3TWFibW1KamNycGNiVWZ6Rl9XR29SYjRsWGl2VnE0b241UDF3ZG5Ua2RwTVVzVXREc2xXNTQ5LUI3aFNXanNma3NwbEVPcmhDRzBzVW54d2FELWNfOHhwbnFoNWg2WWF10gGyAUFVX3lxTE8wTFQ2S05XZmItV1NTY1lPa185T0dTR0M5U296Qkt5eG0tTmtNd0hvRDhJYmNCOWp5ZnJCM1c1VElpc2lfV0JIMWl0R0stTkJQaGI4TUFkOVFLYUZwTHk4Y1Y4NFBGZGE5ai1DaGd2d205UEh4elYtRER4cjVMTlp3S0M1ZXEwSWhaZ2MwVDhYejUyYm8xRkprMmRxS05ib0pyMXFjeUotX2RmbDRPUk01bkE?oc=5",
+      "published_at": "2026-11-25T09:23:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.939547+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "bd869a4f7a79d636036ac5b4",
       "title": "Delta Electronics Highlights Its Future-Ready AI Containerized Data Center, Industrial Automation and Energy Infrastructure Solutions at IIEE Expo 2026 in the Philippines - The Manila Times",
       "title_zh": null,
@@ -2172,6 +2352,30 @@
       "verified": false
     },
     {
+      "id": "ebc8740fd4fa8823319be680",
+      "title": "USTDA Funds Feasibility Study for InfiniVAN’s Silangan Submarine Cable Along the Philippines’ Eastern Seaboard - Submarine Networks",
+      "title_zh": null,
+      "summary": "USTDA Funds Feasibility Study for InfiniVAN’s Silangan Submarine Cable Along the Philippines’ Eastern Seaboard Submarine Networks",
+      "source": "Submarine Networks",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcnBrdkE1YzZvcFoxR0t2X254S3FDZXJsbEhaTTFNM1A1Q3hnTEI5S0FHcHFVZm15RUZFV3Bnbjc4Z1E1bHZrOWhDbDJVYlBEZXNxVHB2SW5iZkxCOWlhTWc2RWotd1RiTnVSaE5zdFFHSTBHWmVYTFZGOHQxTjZvWWhEMmU3b3dyUEpsRkpYU2RkUG45Q2VQNmFoLS1TdmR4TlhUU0hHNy1fci0yX2FFdncwRlpQRWN3WlQyR2lEYlk?oc=5",
+      "published_at": "2026-11-25T06:35:42+00:00",
+      "collected_at": "2026-12-02T03:02:32.477096+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "design",
+      "roles": [
+        "consultant",
+        "epc",
+        "manufacturer",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "3ce627fa6bd2a0030601e29f",
       "title": "China's Minyang eyes developing offshore wind projects in PH —DTI - GMA Network",
       "title_zh": null,
@@ -2227,6 +2431,72 @@
       "collected_at": "2026-12-02T03:00:51.207849+00:00",
       "sectors": [
         "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "a86ad439c0df6b1569b6514a",
+      "title": "Philippine State Palace maintains no data centres planned under Pax Silica - Asia News Network",
+      "title_zh": null,
+      "summary": "Philippine State Palace maintains no data centres planned under Pax Silica Asia News Network",
+      "source": "Asia News Network",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlZsZmltSlN5ZGE5TmZOakdLeVZVM2VxWVp0Qm1sX2RTUU9yWmZDMlVKRzdtUHVIMWlzOWx2SDhNdG1vVi1NWno1Z2kwVlVveEJGRXJmSlFjaTVNQXBhUDFMbWIxRDh4R09GcENyY2V2WWNtdTIzdGdabmlpQVFQWHFPaHdtdm1lc3JmTl9iVUp5S2JVdW1lVVgyT3BVY3lsbFE?oc=5",
+      "published_at": "2026-11-25T01:14:21+00:00",
+      "collected_at": "2026-12-02T03:02:30.626837+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e2b5091756f7e99fe83d4235",
+      "title": "Malacañang firm no data centers, but Pax Silica bill cites facilities - Inquirer.net",
+      "title_zh": null,
+      "summary": "Malacañang firm no data centers, but Pax Silica bill cites facilities Inquirer.net",
+      "source": "Inquirer.net",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkVYc2pnS3pjZ3RUMld5dTBkZV9FZEJyeGd4ek40ZkNFcTczOFhTWnVQbDhDcWtZMTF2V1U5SXdWMTZiSmNSd3Nablh2QXNMUHZaSkxDSkF2ekJiY2FpcjhpSG5GeHloVHdGQWdtX2Rhdk5jSU9McVlOTTR1a2FKRVJyUVUxelp2Rm5Xa0huamdhbEJQX3Blbkdtb1otZ01RT1IwZHR0NnhTVTdLREHSAbMBQVVfeXFMTmNxa0FYTXJ5b0Y1RTB3djNKRWtTNjNnUW15QTM3ZTVMM05rT3FZN2QxUUJLZlV2alkzWi1NaEVuUHZ1dGtOVVhLY19GZHZ4WUxsUmJud19SVUpHdXVsMWdhbE1aTmJyTkFaNUt5SEtFRl9xMXZDT3NTaU5Zb0tfR21sNUV4cW03WWRhSl9aVHlqY3M4eWVjaTg5VDUyN3I3VFgxQVNhdC12aS10eDRqZ3h2X1k?oc=5",
+      "published_at": "2026-11-24T21:45:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.625966+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "1b878b4454acadb614fb16f9",
+      "title": "Hut 8 Gets Construction Nod for $19.6B Texas AI Data Center - The Crypto Times",
+      "title_zh": null,
+      "summary": "Hut 8 Gets Construction Nod for $19.6B Texas AI Data Center The Crypto Times",
+      "source": "The Crypto Times",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVVU5LXBpTDVjcU9SZzAzVGUyenBYOGRPM28zR3dJdG1WZ2JCYVZjYUJTNXRmVE0wSG5PNzNabXBFcWJ6d0JKM3Ixd2R3N1J1TENGdVUzbFBUckQxNXFCOWpfcHduTlZfbE1oRkRadlFfQllDLUpmcDI0TkN5Xy05Xzk3S1N3bFZESF9VQTdfaXFjRHVOdWNNYTVra1Fpdw?oc=5",
+      "published_at": "2026-11-24T15:39:29+00:00",
+      "collected_at": "2026-12-02T03:02:32.480807+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -2326,6 +2596,28 @@
       "verified": false
     },
     {
+      "id": "3c9b489580ca2faea2874fe0",
+      "title": "Palace: Pax Silica won't host data centers despite House bill provision - The Manila Times",
+      "title_zh": null,
+      "summary": "Palace: Pax Silica won't host data centers despite House bill provision The Manila Times",
+      "source": "The Manila Times",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdTV3eVAyVjJkSVFZS2RaZGQtZEpSOEk2QkQ5a20zWmJwbDNjbTZqRjVERzRPSTZHZGdRdUxCRm5DcjlTOUZaNGFLeXh1NFhUZkFqdEV4Vk9xeVlEcFdqUndaR3hyYko2Uk5kVnNHbE1GR1g2WGh2a2psbl94aEdVc1luRU5mYXlkT1M0UXVnUU9LcXBlSl9aZEZha19KZ0lWOUxYNVhvR1lYaTFQOUJtUUhZSkRVU0FhRVpFWTV30gHDAUFVX3lxTE1BSEQ2WjlhUUNFSDVPZUcyZnRlN3lXSjlNbVpVRno5ZlNMRzdkRGVCTWFwNGFHY0F6c3ZOb1lxSXZtOE9XWkRHR3FTNE9DaTFTZHpxeFpJNUZKUGV5M0JuWEc4SFFwLVBQeGROQThPYzA3VXFlMjJyQUR6alFRcGFTVUZuUXZ1UURBMWlqN1FqU3VfMDdid3NyNGxLZXJrRFYxWEpZUjY4UDduY2syOVBFdUtKcUN2bWEzaU8wenpSZ1E3MA?oc=5",
+      "published_at": "2026-11-24T05:58:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.628915+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "6a0fc04b2230ac100eb2ed68",
       "title": "PetroGreen unit energises 45-MWh Philippine BESS - Renewables Now",
       "title_zh": null,
@@ -2337,6 +2629,50 @@
       "collected_at": "2026-12-02T03:00:48.689602+00:00",
       "sectors": [
         "storage"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "6366b584d616077be6d4881e",
+      "title": "AyalaLand Logistics sells Laguna data center to ePLDT - Inquirer.net",
+      "title_zh": null,
+      "summary": "AyalaLand Logistics sells Laguna data center to ePLDT Inquirer.net",
+      "source": "Inquirer.net",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSHB1NUFzVjJDR1pCdU1CWDBWSnVRZllyTUZxRGtfZXN4X2NQSTJwUlFETl9KbUFaUmNpWlBEdDFJVDlYY0c3bDhFTnVsSWxuZ3ItT1JqRWZhZmlWdWFvSFRoNzg0Mk9hUGxSUUxXbElvbW8taFFraE91UHVXQVBuNnJ2RU5WSkV1WThXcThkS1l4dFY00gGaAUFVX3lxTE1veE5yRGVlVEZBdHRrT0t2VDg3ejBIM2JYNklNb1dMeXRDSXE3dkRZTkN0OGd0ay1RMzJoRTN2VnIwVTdSSVphLUdwVXJUd1RGS1g3T1BCc25LaHRwdlBkeGUwcnllSmEyeHZPMDJSdmNsUjB5UWdQcUVla3U0RXlpS09nZFJlZ2FHd2ItRWptamkyRDRQRFR5UkE?oc=5",
+      "published_at": "2026-11-23T18:09:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.631676+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "66afcd2a710143f25feed75c",
+      "title": "ePLDT buys out Laguna data center venture, ALLHC stake worth $27M - Dealroom",
+      "title_zh": null,
+      "summary": "ePLDT buys out Laguna data center venture, ALLHC stake worth $27M Dealroom",
+      "source": "Dealroom",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazM1bk01eGNnYlEtX3pQOXZxWjJKa0dOTHR5TFJtWFNnYzd6WFYyY3Boc0V5Q1JZMjdVV0pHVTRPelZvSlZjTHBYVmZUMURwdE56VmdUSUhyeVJFLXhIak0tZERaUEtwc2tFeFgwbTk4Q1M0M0hPZk9aNThoNTk2ZDNmQ0t1VUdraE45TklWTVlZV255Q0l6Z2hvWFI1Zw?oc=5",
+      "published_at": "2026-11-23T14:00:24+00:00",
+      "collected_at": "2026-12-02T03:02:30.630102+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -2392,6 +2728,28 @@
       "verified": false
     },
     {
+      "id": "71945c96c1e3866dc2d8d79f",
+      "title": "PLDT looking to acquire AyalaLand Logistics' Laguna data center business - GMA Network",
+      "title_zh": null,
+      "summary": "PLDT looking to acquire AyalaLand Logistics' Laguna data center business GMA Network",
+      "source": "GMA Network",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdnZtSlg0dGwzbnBndXBXLXltMVo1cERVaUxDYjR6SWRVNTNJSGlhU3Vlb3lQbUE2MnFzU2YxV1YtY0syd0ZhU2Y4TVBRV0tJaXBIcXliT2hTSm42ejZSMXhldkptcFRxN2FUdlFqUWtSRXFkeWM1NGJsb1VsSF9LaURKNzV3YmdJak90WTdqWkQzQWs4RzdUa0ItQjNUYklYWklYRFJEbnktT2h2Zmt3dVRONERrbWRpOTJfckNYcDVSVDRRM3ZnLVdxc0t1QnfSAdQBQVVfeXFMTmxvMDlRbm9fal9QSC1jeGwyY3MteV85UVZZOGxSSkd5amcyYjVXVzBQZkFfck9Hblo4OTQ2V0lXeWFya3p2RlBKdkY0Y1dKbVZQOWd3VXh2M2pWVlEyU19acnMwLVR4OVhxc2hiYzcxVWNVdl9jRDRsLXF2TlM1Qkdxdkt5V0RWSFFUUldWT050blBUb0hoaEFaek1NdHRycEhybk5IX28wel9lTWFPQ052bk84R0hlckZVMnlGa1NyT0hfLTV3UEQ4LXdBTkk5OERNSzE?oc=5",
+      "published_at": "2026-11-23T08:56:16+00:00",
+      "collected_at": "2026-12-02T03:02:30.633851+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "ab6b048c17af3c63ffa4b601",
       "title": "U.S. backs 2-km Cagayan-Davao underwater cable plan for data center prospects - radar.ph",
       "title_zh": null,
@@ -2425,6 +2783,28 @@
       "collected_at": "2026-12-02T03:00:51.979588+00:00",
       "sectors": [
         "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "793021e3c7a01d536c106da7",
+      "title": "Baraka Group, PIDG to build 45MW solar plant in Bangladesh - Asian Power",
+      "title_zh": null,
+      "summary": "Baraka Group, PIDG to build 45MW solar plant in Bangladesh Asian Power",
+      "source": "Asian Power",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmNkZXZxTU9uRUgyR3YxZUFqaTd2S0RLdHB5VE1uWndNZk01S2xXZXNKTHZXTUFkV0x6M3pUMGNwZFRJMldkUFFESURIZjZHcUttQ0s2R3U4WkhrdHhRY1h0ZG9DU2VFRWlIY1RDSU5JLXIwam5sb0QwUC1pLVg3SjhYRndkMGw3RE9j?oc=5",
+      "published_at": "2026-11-23T02:49:45+00:00",
+      "collected_at": "2026-12-02T03:02:31.950146+00:00",
+      "sectors": [
+        "solar"
       ],
       "stage": "unknown",
       "roles": [
@@ -2502,6 +2882,28 @@
       "verified": false
     },
     {
+      "id": "ef6f34fdb52022df84073cac",
+      "title": "Globe sounds alarm as telecom equipment thefts nearly double in 2026 - Manila Bulletin",
+      "title_zh": null,
+      "summary": "Globe sounds alarm as telecom equipment thefts nearly double in 2026 Manila Bulletin",
+      "source": "Manila Bulletin",
+      "source_group": "Discovery 06",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObGFvSVM4eHVHQUN2ZDhTc19QdEdpd2tuNklvSEdpcVBRYmVfUlpoNWNHeDNsQlRLOXIySzFmbXY1ZUo5cW0tSnhSb2RWUkxEVmRSeTBDWXpiSElUeHhHdkVZUmFEVkxFcC1YZkpSdVY5ekdMSlFVMlBzYzEtc3VwdjdVeGpEaUNneDJnSm9Md3lZSVB4czJmb2tZQ1lmUQ?oc=5",
+      "published_at": "2026-11-22T21:58:14+00:00",
+      "collected_at": "2026-12-02T03:02:30.940158+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "f56b1d13f82decca7f07f5d6",
       "title": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered batter - Facebook",
       "title_zh": null,
@@ -2519,6 +2921,33 @@
       "roles": [
         "research",
         "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4b0fa9fdf94d8c35e86274cb",
+      "title": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered battery energy storage systems (BESS) aimed at improving electricity reliability, reducing power costs, and strengthening energy security in the province. The partnership was formalized through a memorandum of understanding (MOU) signed in this city on Saturday. The MOU was signed by Noreco 1 general manager Elvin Dennoyo; IlCheoncheon Co. Ltd. chief executive officer Jeong-hun Cho; and Bugang Energy Development Co. Phils. Inc. representative Jorge Villamor. Dennoyo said Noreco 1 initially plans to install a one-megawatt solar-powered BESS facility at its substation in Mabinay, with another installation planned in Bais City. He said the facilities are expected to help bring down electricity costs within the cooperative's coverage area because o - Facebook",
+      "title_zh": null,
+      "summary": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered battery energy storage systems (BESS) aimed at improving electricity reliability, reducing power costs, and strengthening energy security in the province. The partnership was formalized through a memorandum of understanding (MOU) signed in this city on Saturday. The MOU was signed by Noreco 1 general manager Elvin Dennoyo; IlCheoncheon Co. Ltd. chief executive officer Jeong-hun Cho; and Bugang Energy Development Co. Phils. Inc. representative Jorge Villamor. Dennoyo said Noreco 1 initially plans to install a one-megawatt solar-powered BESS facility at its substation in Mabinay, with another installation planned in Bais City. He said the facilities are expected to help bring down electricity costs within the cooperative's coverage area because o Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 26",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaldGX1BVcURoYkNMcjFGb2UwajZ3ZjRQWVpYRk56MVFDTklhaXB0bE5wRkpyTTJEemNoZ2xOcjFYNXVaM2Q2M2Q4ZUZFM0p5cXc4UGZtak1ZMVR3U3JJQ3NpaWhkTlR3dmNTRnNOMDRPay1lX21qY3VXTUNHZ0ppbTNnM2VDeFhCUTVwYWdUV05hSDktLVFBcnpta2JIbVBwN2ZJX0c2MFN1aURqNzBJenR0Z2pDVkQ5VWMwelpLRWJFR2NhWm9XN3c5TlZla3pQcDJJcA?oc=5",
+      "published_at": "2026-11-22T11:17:41+00:00",
+      "collected_at": "2026-12-02T03:02:28.864900+00:00",
+      "sectors": [
+        "solar",
+        "storage",
+        "power"
+      ],
+      "stage": "development",
+      "roles": [
+        "owner",
+        "epc",
+        "consultant",
+        "bd",
+        "research"
       ],
       "evidence": "rss_discovery",
       "body_status": "not_fetched",
@@ -2735,7 +3164,7 @@
       "title_zh": null,
       "summary": "Philippines Targets 25 GW Renewable Energy Expansion by 2035 to Boost Clean Power Mix Daily Tribune",
       "source": "Daily Tribune",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPck5BWDNpLWl4dThvM202d09DaEdxaFgxSUM0VEtsdmxIeTZiYU1FUU5zMks3VmhZUGFWbi1ZbkJHMnRyakEzOTlET1h2NVN1X2pULXJiWkx5YWlsMXVsQTdOekZQWHBQMjlMenRhZ3ZNNHIyTWhhNUh6ZEQxQURjX1lXT1NyNFl6NGV1Y1RXaVY?oc=5",
       "published_at": "2026-11-20T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.557847+00:00",
@@ -2888,6 +3317,94 @@
       "verified": false
     },
     {
+      "id": "1404764b03952f1def3e5218",
+      "title": "GMA News. . ‘I’M A LITTLE BIT PERPLEXED’ WATCH: President Ferdinand “Bongbong” Marcos Jr. said he is perplexed by demonstrations against the Pax Silica initiative, saying there are no provisions in the agreement that warrant objections at this point. He also clarified that the initiative does not involve a data center. Marcos Jr. said Pax Silica will provide the Philippines an opportunity to participate in the artificial intelligence economy. | via Ivan Mayrina/GMA News Visit www.gmanetwork.com/news for updates. - Facebook",
+      "title_zh": null,
+      "summary": "GMA News. . ‘I’M A LITTLE BIT PERPLEXED’ WATCH: President Ferdinand “Bongbong” Marcos Jr. said he is perplexed by demonstrations against the Pax Silica initiative, saying there are no provisions in the agreement that warrant objections at this point. He also clarified that the initiative does not involve a data center. Marcos Jr. said Pax Silica will provide the Philippines an opportunity to participate in the artificial intelligence economy. | via Ivan Mayrina/GMA News Visit www.gmanetwork.com/news for updates. Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLWloTFd2ZEpVWklSalFFbk1kc2VETGpfeEhDMEh6UWRIejlzSC1KLUdIczQwd2xWenVua0pqeE91RGludUJua0Q0Nm15WFkzY2UybjZHMG5KYXNpaWhfSENlOWx3ZWVtem9aa0E5cFNUS0g0aVlsellmMlJNbzNnaGZiVGxNeXQwVHFyZ0NnY2hfM25Id1BPdTZiQ1k4bjM2N3ZoMXdUbWVid0RsaGR0RnV5Qjg4TW5IRFE?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.629906+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "88ff3088f2f3f1a10874b16f",
+      "title": "GMA News. . PBBM PERPLEXED BY THE DEMONSTRATIONS AGAINST PAX SILICA President Ferdinand “Bongbong” Marcos Jr. said he was “perplexed” by the protests against Pax Silica, saying there are no provisions in the initiative that warrant objections yet. Marcos also clarified that Pax Silica is not a data center but a way for the Philippines to take part in the artificial intelligence economy. He said AI is here to stay and stressed that discussions within ASEAN also focus on ensuring member states are not merely consumers of it. | via Ivan Mayrina/GMA News Visit gmanetwork.com/news for more updates. - Facebook",
+      "title_zh": null,
+      "summary": "GMA News. . PBBM PERPLEXED BY THE DEMONSTRATIONS AGAINST PAX SILICA President Ferdinand “Bongbong” Marcos Jr. said he was “perplexed” by the protests against Pax Silica, saying there are no provisions in the initiative that warrant objections yet. Marcos also clarified that Pax Silica is not a data center but a way for the Philippines to take part in the artificial intelligence economy. He said AI is here to stay and stressed that discussions within ASEAN also focus on ensuring member states are not merely consumers of it. | via Ivan Mayrina/GMA News Visit gmanetwork.com/news for more updates. Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONWVzaENKRThGUUhzZzAzMWNtNVpFR1VCU3JOSTFqRXNGaWFRd1daRW5Vb1pFbkwzUG9vZVBIaG9la3M4ZW1qVjgzQnpuVnVfcmVNMXk0cUEwREwxWmZoSEU0cGExYXUyWTMzYzFvczMxSlE4WEFuUVpxd1piMV9VVXRZWWJHTHlBYS1sUVpoREJULVZ5SjRFeGRxeE9aUTNSNmZpR2g2V3RHdE9Ub0lXcndXV1dsOUZQbDBHcDl3Y1Z2TFE4TFJCUlRvX0NlVXVoYXdF?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.631582+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "38d2173654ca72006b19f8bc",
+      "title": "Trump says he’ll tax companies building data centers outside US - Politico",
+      "title_zh": null,
+      "summary": "Trump says he’ll tax companies building data centers outside US Politico",
+      "source": "Politico",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNazREMk5PaGlZdGV6UjNoUFBRNnJZZ1NZUExSZzlGQ2lFU1cwY3dFeWdzeWRKT0JJM05SeTBJOU55NDRwdkhfUEVBNmJJV2s1VlVyM2tBaFlnbEFLQ2lJXzZGaDRJQzRMZ1NWU1d0NE83ekZIbldMLTlGNVBrblRFOXE4TTFWams?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.479496+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "567bbb6fd236e27f24fff466",
+      "title": "Trump threatens ban on US firms building AI data centres overseas - BBC",
+      "title_zh": null,
+      "summary": "Trump threatens ban on US firms building AI data centres overseas BBC",
+      "source": "BBC",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FN1czMHRKVUtSTm5GaHkwOExlem5uSU53SnYzT3V2RE1vYnIyeDFvOFNwaV9DU1p4VHRocU9BM1Uwc1lENGdpal9hYm5uMEZEMU5YVG1tYVlUX0dNSUE?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.481392+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "33425ce5a189c4f4531257c6",
       "title": "DENR vows strict environmental safeguards as PH expands renewable energy development - thechronicle.com.ph",
       "title_zh": null,
@@ -2928,6 +3445,28 @@
         "manufacturer",
         "supplier",
         "owner"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "598f53cb2c357d6b9d0e4159",
+      "title": "Could AI hubs become military targets? Could data centers powering chatbots and businesses also support military operations — and become military targets? - LinkedIn",
+      "title_zh": null,
+      "summary": "Could AI hubs become military targets? Could data centers powering chatbots and businesses also support military operations — and become military targets? LinkedIn",
+      "source": "LinkedIn",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTWx0eHphT2dZUXo3ckhjQWVpSkRKb1VuQ0c3NXNoMEt2WGpxODhQcDk2N2R0SlJWM2dRdlJQYWZNXy1vMFk3SzhlSEx3TWpTTVB5SjhURTJyTDBGeDNVTThvNG13YzFpYnJZb1IwSXdHRXBKNmpMcXpEV3NwM1daQWJtRDZkZDMzRUhwbmlhR19hd1hneVpYY0lKbV9jOFIxbWNleXFHWDBvQ19jZ0w4V2pkdnZqT29jNUpCNUtFN3o0N28?oc=5",
+      "published_at": "2026-11-19T21:43:13+00:00",
+      "collected_at": "2026-12-02T03:02:32.475726+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
       ],
       "evidence": "rss_discovery",
       "body_status": "not_fetched",
@@ -3091,6 +3630,28 @@
       "verified": false
     },
     {
+      "id": "a9517cf3e8461ef7d01a13a1",
+      "title": "PLDT remains telco leader, Globe tops broadband contest - Philstar.com",
+      "title_zh": null,
+      "summary": "PLDT remains telco leader, Globe tops broadband contest Philstar.com",
+      "source": "Philstar.com",
+      "source_group": "Discovery 06",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjBraGEyZ1B1TXRSZEFmZllPMXZCcDl5VEc0eHh0c2xFa18wUUZzQzd6MWFvOFViOXZDTUNXSF90b295SnE0SW8zR05nQUtUT3Jlb0NzVWpDNmFOWnpRZGFPQk9tX3BZVUluY2kyNHFKNUpXcC1hdDJKSGlGS1RzMGpRMDgyd282dkJmSVV3VjRJaEJubkhGVEh3Nm9mOWVsTi1QdUFtQUY1WmPSAbIBQVVfeXFMTlNudGMtUW9hcldWZjJBQ3RLaThkYVBQOFl5alA0NTNkN2FpazZ1TkJaeWEwdFZyTmVpWVR1bFVLWnltSEtvLVFKSklnRDRyRW9QejdTUGhpTkRCTWtHOUh4WEc5M2M2bjB6Wm5aZGVUVXpGYUQwOElKLV9oMmpfVm40UERzVmdjSlRvY2JaTUtlN0dZSDd2TVExS21DVlJFRmc2SWhYb0tkZWc0OWt6VVlpUQ?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.939851+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "8150875c6d51ea48e4f4a1d3",
       "title": "5 Types of Renewable Energy Powering the Philippines - https://ditosapilipinas.com/",
       "title_zh": null,
@@ -3102,6 +3663,28 @@
       "collected_at": "2026-12-02T03:00:47.560393+00:00",
       "sectors": [
         "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "38715a1a0d9baa1c453aec68",
+      "title": "US artificial intelligence chip curbs threaten Southeast Asia data centre boom as shares fall - ET CIO SEA",
+      "title_zh": null,
+      "summary": "US artificial intelligence chip curbs threaten Southeast Asia data centre boom as shares fall ET CIO SEA",
+      "source": "ET CIO SEA",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZkFSeEZjYXpMeE54SnpVNTh1Tk8wRndxSHQ0SG1IRlZFQVowZHYyRjRfbDlvOG0tekxBT1VYVVk4YkpGZVpDRFBmR1VSTFNmQnB5MWx3QVNXWFJHajBlV3A4bWdqQ2tFQi0xVEpuQWpWQUJxS1dwbk1lTmpPWjJNVGtMNDM0TG9TdUxFcHJJbnplaUhnS3J3RlNrSDhNZEFZcFVoZGVobnRVbC04a1VadWhkTzhWNzdxemRHQXhzZF93RGdzWHFYanRRZnJ6UFUtYVY2S3FDSlJuRm5Nb3hJTG1vQUlCNEJLNE1RbEp3YXFER3ZBVUhv?oc=5",
+      "published_at": "2026-11-19T05:42:14+00:00",
+      "collected_at": "2026-12-02T03:02:30.634369+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -3232,7 +3815,7 @@
       "title_zh": null,
       "summary": "6.5GW BESS forecast for PH until 2028 as gov’t shifts to renewable energy By Joann Santiago-Villanueva MANILA – An energy research firm forecasts that around 6.5 gigawatts (GW) of battery energy storage system (BESS) will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy (DOE) has required new power projects with installed capacity of at least 10 megawatts (MW), such as solar and wind, to install BESS to save the collected power, which can be tapped when capacity is low. “In the short term (till 2028), our view is aligned with DOE’s latest committed plant list because it is not sensible for the model to build ‘more’ BESS in the system as it is not realistic for developers to deliver these projects (on top of what they already have) at a short lead time,” Patrick Tan, head of Wider Asia Pacific at Aurora Energy Research, said in a reply to questions from the Philippine News Agency Wednesday. For 2027, the increase in B Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 04",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaThud2Zxc2ZuN3FpTTdMMUxrYWJlWjExUXM4aEFDZlpySk1rWHFmNFlNS0ZLVGRZUUtYOGVXcGNobEw2Q2RLVVY4NUl3TmctMUlueml0VVFsUFJrSkR6TWxfamJyWVVZM1VuY1JVUFhDY1RhYlBhVU5zYktaU3lMSWZNMkE4RDhLVEt0bkNQa2ZBWVlMc1M5SGF1dlZvcGxZYXZjb1ZIUWNiVl95RENBTUY4QnRwOEk2Zl9pUVZYZ3lpTFo3X1ROc2JUN1U2VTdlREt5Nw?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.208424+00:00",
@@ -3284,6 +3867,29 @@
       "collected_at": "2026-12-02T03:00:49.596191+00:00",
       "sectors": [
         "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "59d18248b0e07b20d74efa54",
+      "title": "An energy research firm forecasts that around 6.5 gigawatts of battery energy storage system will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy has required new power projects with installed capacity of at least 10 megawatts, such as solar and wind, to install BESS to save the collected power, which can be tapped when capacity is low. FULL STORY: https://www.pna.gov.ph/article/65gw-bess-forecast-for-ph-until-2028-as-govt-shifts-to-renewable-energy - Facebook",
+      "title_zh": null,
+      "summary": "An energy research firm forecasts that around 6.5 gigawatts of battery energy storage system will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy has required new power projects with installed capacity of at least 10 megawatts, such as solar and wind, to install BESS to save the collected power, which can be tapped when capacity is low. FULL STORY: https://www.pna.gov.ph/article/65gw-bess-forecast-for-ph-until-2028-as-govt-shifts-to-renewable-energy Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 26",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUy1aOXJ2UUFjeDVrc01aNmJVWjVHOThwTGE4QUo1aEpGSE5BcTFPZ01vY3pGZTRuUjE5VW94Ymw3MkZ2RUwyNTdHNnMwRVV6ZkhaSmg3QjkxNlJFM1ljZlBsSERqcVpnNk1oUFJuYm5teGY3RFpSV1RGLVlLaTVzTUNsaXRaWHFsLWg4dFZqTE1nMzFxNW1nQWZOUHZwSlREYnNfbzIyMmN6YkhLUnBUSHV3bEh3TjRhZzM5YmRFQ0tDTXFRaExBZ1RkMmRDVkVnbW1RUw?oc=5",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:29.563596+00:00",
+      "sectors": [
+        "solar",
+        "storage"
       ],
       "stage": "unknown",
       "roles": [
@@ -3484,6 +4090,50 @@
       "verified": false
     },
     {
+      "id": "d9893b74fed26c4632691b31",
+      "title": "RECPDCL Invites Bids For 42.55 MWp Rooftop Solar Projects Across West Bengal Government Buildings - SolarQuarter",
+      "title_zh": null,
+      "summary": "RECPDCL Invites Bids For 42.55 MWp Rooftop Solar Projects Across West Bengal Government Buildings SolarQuarter",
+      "source": "SolarQuarter",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNXzNyQzZOSFhhOEJxUUVkN3RnUU5SRTIwbXk3SGk3ZlpuOFhtMjBzVzhZc1FxYmV3MW9ZYTUzWHBsRFptbFdVOFBzV2JyeWs0QU9MTkItckxTLUhOb2tTTXZGcHh4OThwUmtDYm96NXRWX2haUWdBdktKQThJY2ZJRzdGckp2b2FUekdweVljVF9SdThEOTIxWHdhdmFVeHpjMTh4cl84Y3hMVFJ2VnI3T0txQU9EOUpDV2w4OVA4NWxMYUcyU1AwdlVpdEYxcms?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:31.951423+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c1ec32de10bb16078df6d9c5",
+      "title": "Byron Donalds may soon face first big test as Florida governor in data center fight - Newsweek",
+      "title_zh": null,
+      "summary": "Byron Donalds may soon face first big test as Florida governor in data center fight Newsweek",
+      "source": "Newsweek",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcC1Gd3o2eXNERnZGdm9QVm1SRHE5aGdJblpRQWFHdmRaMVdMZ2gzVGtQOUdJXy1FeWNUZG9wZXVCbUV4em5CWEFGOWZpY2ZubFlaMjNFUWx6cEplNlpSRGlvbVlPSzYwUmR0YTB1bDN6UUFXcWUzbHN6NWpIYmg0VUNfbUo1SlNFYXhFQjdUTnNFb2NMR2hkVVFmNERNR2U0WmozN25RTG1DazVCYmY0aVhqOWRLMUhq?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.480935+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "b4acb864ab7bced3cc5c55df",
       "title": "The Philippines’ ‘solar surge’ leaves many Filipinos behind - Eco-Business",
       "title_zh": null,
@@ -3622,6 +4272,28 @@
       "verified": false
     },
     {
+      "id": "5a026104824d3575c7595b96",
+      "title": "Canada pitches data centre development to Philippines - Borneo Bulletin",
+      "title_zh": null,
+      "summary": "Canada pitches data centre development to Philippines Borneo Bulletin",
+      "source": "Borneo Bulletin",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd1Rmb0tBVWp4Sjh2Yk5kODJfUXNzYXpwdlVrbFdDMERuQ1BzMjBxb3dtWmN0QW9Peld0ZUpmZm9VeUEzR09WVFROdFJDaTJlQmV5dm94UnVGSTNVSVlrR1VHVnV3NzVsOHN0SlJkajNSRTBEOS1qTWZCYUVlQWExcThYUXFib1VldE5Qdw?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.480696+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "522e3d43240d2769302062b1",
       "title": "ASEAN’s 2040 power grid pact is signed, and Manila is already warning of red alerts - astig.ph",
       "title_zh": null,
@@ -3718,7 +4390,7 @@
       "title_zh": null,
       "summary": "DW News. . Could the infrastructure powering chatbots and businesses also support military operations — and potentially become a military target? Data centers have come under attack in the conflicts in the Gulf as well as in Russia and Ukraine. As tensions b Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 05",
+      "source_group": "Discovery 11",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR01UaWtDLTl5SXBqZFNCazRGa3lTb2VHdWQxVHljUjJWVzcwaUlib1hJQ2ZBZXFoMVNxZUprWC02U25abTBVS3FVQllEMTBSdElkUzhXS05ha2hPaFRYMWFWQWl1LVhESEM0QzNOWDg0a3lQQUI2b1lfN3czZGV3WUF3Rm9MOWxfOUZEMHBhOG5CR1hKbWViMl96MDN1T0JzT1FRMTJ3SkotMjF2eWhCSmtVc1NoellPeUV5YnRDLUdwS3ptX0liMFJIank2TVJrMS1KdDYzRjFNVlFoajZF?oc=5",
       "published_at": "2026-11-15T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.596605+00:00",
@@ -3740,7 +4412,7 @@
       "title_zh": null,
       "summary": "DW News. . Could the infrastructure powering chatbots and businesses also support military operations — and potentially become a military target? Data centers have come under attack in the conflicts in the Gulf as well as in Russia and Ukraine. As tensions between China and Taiwan heat up, Southeast Asia is watching closely, with major AI data hubs under construction across the region. #PaxSilica #ASEAN #dwbusiness Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 11",
+      "source_group": "Discovery 05",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR01UaWtDLTl5SXBqZFNCazRGa3lTb2VHdWQxVHljUjJWVzcwaUlib1hJQ2ZBZXFoMVNxZUprWC02U25abTBVS3FVQllEMTBSdElkUzhXS05ha2hPaFRYMWFWQWl1LVhESEM0QzNOWDg0a3lQQUI2b1lfN3czZGV3WUF3Rm9MOWxfOUZEMHBhOG5CR1hKbWViMl96MDN1T0JzT1FRMTJ3SkotMjF2eWhCSmtVc1NoellPeUV5YnRDLUdwS3ptX0liMFJIank2TVJrMS1KdDYzRjFNVlFoajZF?oc=5",
       "published_at": "2026-11-15T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:51.976971+00:00",
@@ -3753,6 +4425,50 @@
         "supplier",
         "manufacturer",
         "epc",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "7f5ae5806493e6bac656e928",
+      "title": "Farm Fresh opposite hitter Trisha Gayle Tubu was named Premier Volleyball League Press Corps Player of the Week for Nov. 10-14 after leading the Foxies to their second straight semifinals appearance in the All-Filipino Conference Siklab Series. Tubu scored 25 points against Capital1 Solar Spikers in Farm Fresh's 25-17, 25-21, 23-25, 25-23 victory last Saturday, securing the Foxies at least a Top 4 finish in the preliminary round. FULL STORY: https://www.pna.gov.ph/article/tubu-hailed-as-pvl-player-of-the-week - Facebook",
+      "title_zh": null,
+      "summary": "Farm Fresh opposite hitter Trisha Gayle Tubu was named Premier Volleyball League Press Corps Player of the Week for Nov. 10-14 after leading the Foxies to their second straight semifinals appearance in the All-Filipino Conference Siklab Series. Tubu scored 25 points against Capital1 Solar Spikers in Farm Fresh's 25-17, 25-21, 23-25, 25-23 victory last Saturday, securing the Foxies at least a Top 4 finish in the preliminary round. FULL STORY: https://www.pna.gov.ph/article/tubu-hailed-as-pvl-player-of-the-week Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSmVNMTh3SDVPUWVxZ21XNkk4dUJTanVObWF5N2NZaGQzUUVUdjBNU0hpQm14UERhcmV5dkZxd1M2NThMNkhQOXpDOThnVEQyV21ZUmtjeVpBQjlPMk9LYkRSRFlEb2p4Q0lqNDBpUXNaYzIxcWg3WXcyUXcyT0N0bV93ajU5Y3JySGY2U2xvakQwZ0xTMFpyWllRMHlMUkx2NmpoaExEd2J1QTNXbHVEWmRPMG92OUZWeDZnVlFDY0FULVc5SFJ5Z3l4blpOdzliYVNSUA?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:28.867460+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c9fb32afde0826fe0c700579",
+      "title": "The Farm Fresh Foxies secured their Premier Volleyball League All-Filipino Conference Siklab Series semifinal spot after outplaying the Capital1 Solar Spikers, 25-17, 25-21, 23-25, 25-23, on Nov. 14, 2026, at PhilSports Arena. Link to the full story in comment section. - Facebook",
+      "title_zh": null,
+      "summary": "The Farm Fresh Foxies secured their Premier Volleyball League All-Filipino Conference Siklab Series semifinal spot after outplaying the Capital1 Solar Spikers, 25-17, 25-21, 23-25, 25-23, on Nov. 14, 2026, at PhilSports Arena. Link to the full story in comment section. Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOank4SkVjTDRUTjFFQXNNNkxGdEtMYW1zMjRLVmprd2JPQlpJWm5QVVpldms1NkFJNktNaXJjUUNIQWpGQWhFWDNPZWY3Q0F2RGFVckpDU2VuZzkzVmI3dWNMMHg2QjYzNUZGWXA2NWNzQWpSU21zZGRJYThtc200UTgwaWZNTnpXeU9uajdLQnZvd0pLUy1ub1hQQnpUcUhOajVpcnpIdjM5c29OT0diVWJqdVZ2RTJWRmM4eGh1OHZvaUNnQ2RTdHVjdXN6WF9VbDRJT0cwZ3FpZnZpZnc?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:28.871097+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
         "bd"
       ],
       "evidence": "rss_discovery",
@@ -3829,12 +4545,78 @@
       "verified": false
     },
     {
+      "id": "6d43159d711d9964a0760f76",
+      "title": "Surging Farm Fresh eliminates loaded Capital1 from PVL All-Filipino tilt WATCH: The Trisha Tubu-led Farm Fresh Foxies power their way to solo second place with a 5-2 record above mighty Creamline in the 2026 PVL All-Filipino Conference after a thrilling four-set win over the freefalling Capital1 Solar Spikers on Saturday, November 14. Despite boasting an MVP trio of Bella Belen, Vanie Gandler, and Erika Santos, Capital1 bows out of contention with a 2-5 record after its fourth straight loss – a skid that included consecutive blowout sweeps to Creamline (4-2) and undefeated Nxled (6-0). | Video by JR Isaga/Rappler - Facebook",
+      "title_zh": null,
+      "summary": "Surging Farm Fresh eliminates loaded Capital1 from PVL All-Filipino tilt WATCH: The Trisha Tubu-led Farm Fresh Foxies power their way to solo second place with a 5-2 record above mighty Creamline in the 2026 PVL All-Filipino Conference after a thrilling four-set win over the freefalling Capital1 Solar Spikers on Saturday, November 14. Despite boasting an MVP trio of Bella Belen, Vanie Gandler, and Erika Santos, Capital1 bows out of contention with a 2-5 record after its fourth straight loss – a skid that included consecutive blowout sweeps to Creamline (4-2) and undefeated Nxled (6-0). | Video by JR Isaga/Rappler Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcTE5VUdLV2VaZEczeDc5TTBULXBSbC1LUDdObmZ3bTFGb1M4OXh5U0JwUHdoS3J1aXdKbXRBYnE5NjdVSmFiTFdwbmdpc2N6UUpUZ2ZZRGdCdUtxbnJiTFgtbFphaTJXVjg2dkFEVjRNamFzRjhIeEFWMDFXQnZubE40enNDU3FOTHJLRmJYZnpNd0FoRG44TFFFNFIwSzYxTnJBelJJdWxiekhaMDQzRjVJSl9Rb3hBTVlFcHBDREhxR2RVYmpUMm1GMXBNMGpTRUZOQl8zSThpTVU?oc=5",
+      "published_at": "2026-11-14T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:28.868205+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "0371899646a80e4b983d1566",
+      "title": "Rappler. . Tubu-led Farm Fresh nears PVL semis, ousts loaded Capital1 for No. 2 spot WATCH: Five-time PVL Best Opposite Spiker and 2025 PVL Press Corps Season MVP Trisha Tubu erupts for 25 points as the Farm Fresh Foxies eliminate the loaded Capital1 Solar Spikers from 2026 All-Filipino Conference title contention on Saturday, November 14. Heavily anchored on floor defense by former La Salle standouts Maicah Larroza and Ela Raagas, Farm Fresh withstands Capital1's MVP trio of Bella Belen, Vanie Gandler, and Erika Santos on the way to a 5-2 record for solo second place with the semifinals in sight. | Video by JR Isaga/Rappler - Facebook",
+      "title_zh": null,
+      "summary": "Rappler. . Tubu-led Farm Fresh nears PVL semis, ousts loaded Capital1 for No. 2 spot WATCH: Five-time PVL Best Opposite Spiker and 2025 PVL Press Corps Season MVP Trisha Tubu erupts for 25 points as the Farm Fresh Foxies eliminate the loaded Capital1 Solar Spikers from 2026 All-Filipino Conference title contention on Saturday, November 14. Heavily anchored on floor defense by former La Salle standouts Maicah Larroza and Ela Raagas, Farm Fresh withstands Capital1's MVP trio of Bella Belen, Vanie Gandler, and Erika Santos on the way to a 5-2 record for solo second place with the semifinals in sight. | Video by JR Isaga/Rappler Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNS3ZRT1RtYlJRd0IzaE1Sam52SGJlRmxCMS1jNEhxS0ZGLTZ4UXRGRWd2eklUN0Z4ZWN6blJEOC1PZUs4WGY1SkVsWXQ2a2V0X1UyeFJPbjhTNFp3VDAza3FKRTdkVzA2eGRMblc2Y25OTFBKZm8wTldwZVlpYlBmd2NhMU9EQ0g5Z0NYZmFPMWJXTmM3Q0NMNWk3bC1vbVFmaU5Gd1kxYnllT0NrN2t0ZXgwQUFwY0NualJ3bFg1bUU1V2x6NGxHQ0xub1hHdkNvMUdEVHJQdm1ZN2hX?oc=5",
+      "published_at": "2026-11-14T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:28.869564+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "62e6fe06e85caeaff7dcc0b0",
+      "title": "Southeast Asia data centres face chip scrutiny after Nvidia investigation - ET CIO SEA",
+      "title_zh": null,
+      "summary": "Southeast Asia data centres face chip scrutiny after Nvidia investigation ET CIO SEA",
+      "source": "ET CIO SEA",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaENod3RCRWdOdUZRZ0VDNlZoVl9oUUhQZkdBTEo5RGRGWENUVzdxWTlRLUUtZlpGWk9wVUVueGN4MTBTaURLQThwbWI4ZGJ2ZW1tYjhOaVQ3bEFuM3dsc09SRllaSTM3QlpaTHJfVDk2RTlPTVV5UVpYa1BNZkZEOURrMTd3T2pMXzJ0VDZCUWJacERlRnd6ZnY5WjcwXzFnbWM4RXF5cDhkWmx6V3A3WmtLbkxjNElrZm00akhwRU1ZUkEwWDdzbmFuR2YyVmxfNHZzMFdwNUF5cENR?oc=5",
+      "published_at": "2026-11-14T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.635050+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "399aec048661577c6a8331db",
       "title": "MTerra Solar turns daytime sunshine into nighttime power - Asian Power",
       "title_zh": null,
       "summary": "MTerra Solar turns daytime sunshine into nighttime power Asian Power",
       "source": "Asian Power",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRGFvbTQ5SGctTnVEYy1rQzJhX25VMk5BU0MwUHBBX3k5SE9jVHhxc2Q4Yi11OFRXaHp5Qk5mZnRKZTVUSWdlWEl3SFFNSDhMaklOZndEMndlZ09nVTJYRGdFdGhiY084UnhPQU00UWl6ZHZ4TGI1LWZTTXZDeDJxNW5sYjdUa3ZFWDRpY1FR?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.558888+00:00",
@@ -3901,7 +4683,7 @@
       "title_zh": null,
       "summary": "Eurus Energy starts operations at 13.5MW wind farm in South Korea Asian Power",
       "source": "Asian Power",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd0l3U3l3WVhScWhKdjg2bnhmeG9IS01Ja0JKUndsbFFMMXFXMG5wY3VRcTNKSVlxTkE2N2g4SGIwNU44TWM1ZmpubUV3NWowNWJneHFOSWtfc3ZFTkdyT1J4dDE3Y2RsS1FMUXdYbVJETXprd29OMFFKYkotdE9WZzVfUFl1bVg4Ym84WUhka3g0WEQx?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.566757+00:00",
@@ -3923,7 +4705,7 @@
       "title_zh": null,
       "summary": "421 of the Philippines’ 447 off-grid power plants still run on oil. Three countries want to replace that with solar astig.ph",
       "source": "astig.ph",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEk5dy1KWE40UURZSW1UUU5zUURiYWYtZmlxTk03amtkc0FzYm9tUHF2elM0T3RmT0JtNE12eU9YX0xFRjhUWVRzd2lkRVJCYlU1NTVpeFBiR01rRjBuSE8yZ3hIazBkcnNSeFFEa0ZCWllTcUlUVm1hN3NpZGItZkxiYw?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.568655+00:00",
@@ -4120,6 +4902,50 @@
       "verified": false
     },
     {
+      "id": "f9e01bc9bdeaefad00b9f075",
+      "title": "Rappler. . Indigenous group warns of risks to culture amid data center push WATCH: Ahead of US President Donald Trump’s visit to the Philippines for the Association of Southeast Asian Nations (ASEAN) Summit, Pia Bonifacio of Purple Action for Indigenous Women’s Rights (LILAK) warns that data centers and the development of Pax Silica could threaten more than the livelihoods of indigenous communities. During a press briefing on Friday, November 13, Bonifacio says these developments could also undermine indigenous peoples’ dignity and their right to decide how to practice their culture. | Video by Kier James Hernandez, Christian Patulot/Rappler.com - Facebook",
+      "title_zh": null,
+      "summary": "Rappler. . Indigenous group warns of risks to culture amid data center push WATCH: Ahead of US President Donald Trump’s visit to the Philippines for the Association of Southeast Asian Nations (ASEAN) Summit, Pia Bonifacio of Purple Action for Indigenous Women’s Rights (LILAK) warns that data centers and the development of Pax Silica could threaten more than the livelihoods of indigenous communities. During a press briefing on Friday, November 13, Bonifacio says these developments could also undermine indigenous peoples’ dignity and their right to decide how to practice their culture. | Video by Kier James Hernandez, Christian Patulot/Rappler.com Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc0dvQXpnWnZldzdEcm9ORmJoVzBmdG9sWHEyV2Y3RGxFSl9OOXpmME4wb0xyUHkzMWxDMEFkYTBsdW1MUVhSQlhJYUliQjR3aXdsOG13UFJKVk0zMkNzbE90UWxGampTR0gyaUwzcXBDS0s1VVFfak56S21lUWJ6V0t2VXRhaGUzWDBycVJwMFc4VWpmbURtRXVKUms0bGpfZXJmUW96QWJUTk1iZ1NlbjI3Qk1hd3h3ZW1oTXowN0JjSElhaktXYzlGbE11c1o0cDRjRUtKZzRiZ1k?oc=5",
+      "published_at": "2026-11-13T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.628019+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8021132fee17e8af187abf29",
+      "title": "Waaree Renewable wins new solar EPC, O&M deals in India | Solar Power News - Renewables Now",
+      "title_zh": null,
+      "summary": "Waaree Renewable wins new solar EPC, O&M deals in India | Solar Power News Renewables Now",
+      "source": "Renewables Now",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmdpdnVnNllRc2lJSFhveXlkM2p3V21EbVFPTWdIVWQteDlwd2JQZUhkT3Y0MGpncGhqNzMzc18ybWFHcjZRUUtfQ2MwUVBPR1ZGWVFfZjVhdDJjTFNNRXlONUJnTjRUSm45N0ZKank4MFk0T0tnakNNRkFGUU90RWI1dDJHYjQ1YXBHVXVSOEhUbnJCWXlFTA?oc=5",
+      "published_at": "2026-11-13T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:31.950970+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "4cb5592e3db283ebd5033c31",
       "title": "Smart Prepaid Tourist eSIM offers 5G Connectivity for visitors to the Philippines - Pinoy Metro Geek",
       "title_zh": null,
@@ -4142,12 +4968,34 @@
       "verified": false
     },
     {
+      "id": "d3faa8e0448197e31c53a482",
+      "title": "Indonesia’s AI data center boom faces public anger over water and electricity strain - ET CIO SEA",
+      "title_zh": null,
+      "summary": "Indonesia’s AI data center boom faces public anger over water and electricity strain ET CIO SEA",
+      "source": "ET CIO SEA",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaS1WWi1vakFMeDdkOTRWU01BU0FnZ0hnbDBDcEZxbW1VZzIwMENnTGd4Z0V2c2tleU4wVzduNjAxT29XRkJVSXR0MHB3WnZHOUxzbkZ3VHVETlZ0Wmd2em90cnZxWkRZX1BxTFM2eXZUMFZfalllNV9OTkVvTUQxdS1kUml5Z050cmgxd3VuYm9tQXE2a2ExWjBDM0dpREtUcHRKMWlvT3hDVnpveFNMd0xsNDJqbktRcW0zVWlRd0ZManlHRnpaNk9EdFE0ZEVON2liUE02SUhJRFhKRnNDQkNB?oc=5",
+      "published_at": "2026-11-12T16:45:01+00:00",
+      "collected_at": "2026-12-02T03:02:30.634507+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "3b1d8d43582315a26b9e8b94",
       "title": "PetroGreen and Ming Yang have partnered on offshore wind development in the Philippines - TGS 4C Offshore",
       "title_zh": null,
       "summary": "PetroGreen and Ming Yang have partnered on offshore wind development in the Philippines TGS 4C Offshore",
       "source": "TGS 4C Offshore",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ1RCZ2dtTXl2TC14bGN6cE8wOUk2U2VURWNxUWlsekVDN2VJUGVQdnA5LXo4SFBLUUp4cUQ1Z2RFN2hVVDlPWnZEOFFLcENTdnJUOWJrdjNlal9Xa1B5eFFCV0RvRzIweVA0eEtJV0ZEM2JmeWtZdm10cFp4MEd1Ukt5TDlVdFhtX2RZNUtqaDVDWi1Wem4zWEZTVkJmeUNsY1NIR2EtY1pYak1NaFBuQkxGcFZBS3NCTlp5UEIxYnRUam0tZmNR?oc=5",
       "published_at": "2026-11-12T09:05:21+00:00",
       "collected_at": "2026-12-02T03:00:48.137974+00:00",
@@ -4366,6 +5214,51 @@
       "verified": false
     },
     {
+      "id": "cb627ae0eadf79b397720ef2",
+      "title": "Lawmaker bats for nationwide household solar installation subsidy MANILA – Abra lone district Rep. JB Bernos on Thursday called on the government to consider replicating a neighboring country’s initiative that would help residents finance a shift to solar energy. Thailand recently launched a 50-billion baht (about USD1.48 billion) nationwide home solar program that will allow households to receive support for rooftop photovoltaic projects. The program, which offers a 50,000-baht subsidy per household, targets to benefit about one million households. “This is a program worth replicating here, and I hope that our government consider implementing a similar scheme to help Filipino households save on electricity costs by shifting to solar energy,” Bernos said in a news release. The lawmaker, who has been advocating for the mainstreaming of renewable energy sources to reduce the country’s dependence on traditional non-renewable sources, such as fossil fuels, urged the government to stu - Facebook",
+      "title_zh": null,
+      "summary": "Lawmaker bats for nationwide household solar installation subsidy MANILA – Abra lone district Rep. JB Bernos on Thursday called on the government to consider replicating a neighboring country’s initiative that would help residents finance a shift to solar energy. Thailand recently launched a 50-billion baht (about USD1.48 billion) nationwide home solar program that will allow households to receive support for rooftop photovoltaic projects. The program, which offers a 50,000-baht subsidy per household, targets to benefit about one million households. “This is a program worth replicating here, and I hope that our government consider implementing a similar scheme to help Filipino households save on electricity costs by shifting to solar energy,” Bernos said in a news release. The lawmaker, who has been advocating for the mainstreaming of renewable energy sources to reduce the country’s dependence on traditional non-renewable sources, such as fossil fuels, urged the government to stu Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOV94Q1JFbldSUThHZHVZaUtiZ1MzbVUtSnRqY2dZdGttZ2NyV2tpazc2VGxtaFNJaEFRWldfR1AtQUZyRDFrVC10RHB6c1Z5Skd1eU84dUxBYk9PRDdZYnFQdWVMLXhSOGZhWmxoYVpfWkFZVTNGNGQzMDhlQW1kNnNsM0FXNDdFMDJCMm43akVVT3d3WmhqakdIN0k2U3V0WElOVEhiVmRBNzJwZXZta2J2U0g5Wk9EUXpiTl9Tb1F6UXhmSnMxOHlGQUhMM2ZKOWd3TA?oc=5",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:28.859782+00:00",
+      "sectors": [
+        "solar",
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "75636db1e7fecf77875320d9",
+      "title": "Safe Handoffs: Protecting Data Center Crews From Construction Through Commissioning - Occupational Health & Safety",
+      "title_zh": null,
+      "summary": "Safe Handoffs: Protecting Data Center Crews From Construction Through Commissioning Occupational Health & Safety",
+      "source": "Occupational Health & Safety",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMXk2Z3VheGFBUWZ3T0NQTGpVa096SjlUaW9vdXFsQXZGSU5nUnJyc1JmbmZ0WlBoekFMLUQtTzRXdDZqcFFPNWFRQnItQ2JmcWVwTFQ2ZU9zZU1DN1p0bVJoZzU0bWdPLWpDQlN6RkE3MHk2OERQSlJTYktqNjhsdjZMODdwWWQydWtuMXBVaWtWcnp6b3NsSXVnczI2NUVOOVVUWWFRUENrTnRNUGttTWpERVNfSDdSY1h6YlZVbUR5TnY5Z3lFbw?oc=5",
+      "published_at": "2026-11-12T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.480247+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "4b72548749dd4025c7277f30",
       "title": "Raslag unit advances plan for Philippine solar-storage hybrid - Renewables Now",
       "title_zh": null,
@@ -4459,7 +5352,7 @@
       "title_zh": null,
       "summary": "Chinese firm to partner in offshore wind projects The Manila Times",
       "source": "The Manila Times",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcG9ieTk2czVKUUxMRC1PcEdndXVvelR5clRNejdqbzc1bmgzLV9Pc2lVZFJybUtQQ1RIWEZYWktNT0JQYWYtRzRvcUNBRDJXbElHVl84ZnhocHlzX0RzVU8yZFdQNGE4NWZCZ3ZzanpXMl9TUHFJU0pKWTJSNHNZZzl2WkNfOW14SHdHSFJKQzhqVHdlUTRJRnc3cFJNMVl5VnNzZElJVDRaRE5iSkNuVzZ2ZnZtOEZ2SkHSAb8BQVVfeXFMUFBoa2ZqVmZsbEozd0lDMnd1eWFnUDgtRnVkd0xxZmFIRWlMYU1ZeDZhQ3pNQjlsczdtZmlnYUJyZVVrVnphNlJVUUVQMUhVV0RxaEZaRkM3WjFRVGFGaEtOT18wSnFEWVJmd1QxbVZmSTVBVUdmbzFVV1labUpucUxMUU1sY2xWMnVmUWg3UFl5WV9wc0ZYcEduMHlaMktIWlM0MFB5cU9ZcFNRQlVBWDZZTjBfWEw3RHIwa0Z1X0E?oc=5",
       "published_at": "2026-11-11T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.142748+00:00",
@@ -4481,7 +5374,7 @@
       "title_zh": null,
       "summary": "Petrogreen Partners With Ming Yang To Advance 2 GW Offshore Wind Project In The Philippines SolarQuarter",
       "source": "SolarQuarter",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcGNTeTJob2oxdTdUZEpXZUZDS0FnWE1ONkJjaVJqZm5iSkNHV1dyM3FyNWo0Z1hibzhXXzNNWC1COHVvM1BPaHU3QXBwWnZ0UU9ObVhhOHFGakZ6dnN0S092NDl5YlNkUzVoaG5uSl9yQVY0OHVxaTVaTDR4UG1CUFFTUDhuU0tWQWxRekpaOGFNUGtLUVJXY2w1cU40eE1WekZJbDk4UHhwUWNOdVdzdzd6V1Z4TzZmTV83V2xidlkwVFFneVlF?oc=5",
       "published_at": "2026-11-11T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.143947+00:00",
@@ -4592,6 +5485,72 @@
       "verified": false
     },
     {
+      "id": "80fa15d63ff6f9e0385dfb21",
+      "title": "LOOK: Solar street lights are installed in Barangay 1 San Lorenzo, Laoag City, Ilocos Norte. Village chief Manuel Morales on Thursday (Nov. 12, 2026) thanks President Ferdinand R. Marcos Jr. for the grant of PHP100,000 financial assistance, through the Bawat Barangay Makikinabang Program, which has been allocated for the purchase of eco-friendly street lights to improve street lighting and promote public safety. I Leilanie Adriano - Facebook",
+      "title_zh": null,
+      "summary": "LOOK: Solar street lights are installed in Barangay 1 San Lorenzo, Laoag City, Ilocos Norte. Village chief Manuel Morales on Thursday (Nov. 12, 2026) thanks President Ferdinand R. Marcos Jr. for the grant of PHP100,000 financial assistance, through the Bawat Barangay Makikinabang Program, which has been allocated for the purchase of eco-friendly street lights to improve street lighting and promote public safety. I Leilanie Adriano Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWnpYemNmeEtuT0EyQ19kWGo5SjNWMzJjLURCaDZQcU93WDVBT1hYbGhHcmVXZG9yZXBla25qaUkteVNQb25yOVdqdlVWU2ctTXhwUzNJaEFxRVlONUk3NkRqNS1HZzBCYi1McUVaNk5iWFpkc01fODJnWE5XcUxobzhEcmpqeW1fTGRkYWRRYTBGcEV6YTNvYkxwSVZxMVpSMUwyRTJhcGV4c2ltVTd0aExRbFRxaTlYSkxCSFR5MmRUSWhKeDREeXVZaV9hY2l2TjRjdw?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:28.863644+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "66f1c50eee985ad13e1118af",
+      "title": "Saudi Round 8 Renewables RFQ: 3,200 MW Solar and Wind - SaudiGulf Projects",
+      "title_zh": null,
+      "summary": "Saudi Round 8 Renewables RFQ: 3,200 MW Solar and Wind SaudiGulf Projects",
+      "source": "SaudiGulf Projects",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWnZzN254R3RDdlUzYlBQWWs1M3VFbDdEV3hEVkNudWdYZmdaT2hTX3NnN0pqbnpaR0E3WHJIaXFrVzAtTUJ6czFzY3dlakdaeVl5N3JIbVl3bnBqZEkxc1ZLZmdfSHhkUTNJS3l6WHZyWGUtQW8xNWpqUVF6WnlTNWRSOVkyTTlFV20zWWJ2cVJ6a3Y1cmNMZW1VNnBfb2JtSlY1aWNuMlFRbE5PZGc?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:31.951073+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "91cb4a2eec485073956c3fe5",
+      "title": "Thailand's cabinet agreed new rules on noise and water use for data centers on Tuesday, after a review sparked by public concern over an AI-driven construction boom. Read more: https://www.gmanetwork.com/news/topstories/world/1009205/thailand-sets-no - Facebook",
+      "title_zh": null,
+      "summary": "Thailand's cabinet agreed new rules on noise and water use for data centers on Tuesday, after a review sparked by public concern over an AI-driven construction boom. Read more: https://www.gmanetwork.com/news/topstories/world/1009205/thailand-sets-no Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3p1THRBM0hlSWVYbWdUckxVd0xFMzhXMU9TMXVJa1NxdXRhYy1ZSUotMmZLT1Bxc0NBYS16YUFxejJJcGJXYlJFN0F1UVFWTkhvT09mRi1xcmF0b1pERmlrdjFLSUgzc2k1MmtUaUdmNmZDXzBqeUlzcFdHT3VsYkdtSjRBMjNfM2FkcDFCczlWMWVDeEEwYTNVd0FxS2p4T0FDX1I2MUprX3JTTUlvN0J6N2lMMGJVRU0xU3BuTi1yeFVhNFp4OXBnU0p6UlFFMzlZ?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.474284+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "462179aad6cbe783c78eaf13",
       "title": "3rd Annual Philippines Offshore Wind Day 2026 - reNEWS",
       "title_zh": null,
@@ -4619,7 +5578,7 @@
       "title_zh": null,
       "summary": "PetroGreen, Ming Yang sign deal to advance 2GW offshore wind project in PH Asian Power",
       "source": "Asian Power",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTk2RDQ5TUNoTmZobHZ4MUZBbEtlSDdiZTBURFF6VnlaTjY1QVlNSHN3dE9GcmJWR0hwbW1DYThfNkJMSlE3d2JlUFo2SkdRcnktZXg0ZnZIYkx1bDF3cWJUSnAxcVpSNXJyY3pxWWFmQ3MtdUlqT05pZnZwcnpSSHdURWFJMVRNbDFkQk9NSFFROEpvSFhvbmlCeXYtSE11?oc=5",
       "published_at": "2026-11-10T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.140942+00:00",
@@ -4663,7 +5622,7 @@
       "title_zh": null,
       "summary": "PetroGreen and Ming Yang Study 2 GW of Offshore Wind in the Philippines energynews.pro",
       "source": "energynews.pro",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSFM4aUd2eHk1b1djUVE2THR6bTRmaXRvcXNKdHJqNXNDN3A0UjNlLU5GNk5IbllPZGd3dGctVE5jeGtzWTlDblF0ZUtwNFJVdDFsa1MxTHVyT1Y3cmh2THJueUlaYjBqTDdYRnhQRjRjUUl4bmJGNHp2QmxIdjJJNlNaQXluVHJ4YXNVazgwcll4NE1MOUxfRTVtaXpDUQ?oc=5",
       "published_at": "2026-11-10T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.141490+00:00",
@@ -4974,7 +5933,7 @@
       "title_zh": null,
       "summary": "Ming Yang Joins PetroGreen's 2GW Offshore Wind Development Plans Offshore Engineer Magazine",
       "source": "Offshore Engineer Magazine",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2M0MktmZTlXWk5sN2xSNHZ1WExodTNqSTVlUFpUenZqaDZKSWZyWW9LYW9URkVWOE9kMVkwVnRQbmtaSTJ2S3pIOTE1YWgxcnFFVjJOLTBkMGdSMlFyZjRnRlRUNDI1U2s0YV9wOG9xTVBMekQ4SlBMbVNUblZLRHRsMkxTTXNob0owTXIwVG5ZTU9zZ2NueEZ0UkMyNThTRXFlYw?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.146063+00:00",
@@ -5218,7 +6177,7 @@
       "title_zh": null,
       "summary": "AI backlash spreads as data center protests continued BusinessMirror",
       "source": "BusinessMirror",
-      "source_group": "Discovery 11",
+      "source_group": "Discovery 05",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaWVWTlUxSGNSc00zYWR0dEZOR2xreGphc2s4WURyR0VfOUdtV2JoMWdibDFBcXlvRVU0a3Q5Vkh3SFBoTHVPTFlWS3RCd3ZneElMYmlyaXVfSzFfNE1FNk1oVHlGb0l1SGJ2X2ViM3FrUUtxMlU0bFNsam5kYm4zcHdDd2hSTmE1aGFRMlV4aTI1Y1FPbWZ2a04yMA?oc=5",
       "published_at": "2026-11-08T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:51.976227+00:00",
@@ -5262,7 +6221,7 @@
       "title_zh": null,
       "summary": "Solar for whom? What Philippines can learn from Pakistan’s rooftop boom Rappler",
       "source": "Rappler",
-      "source_group": "Discovery 01",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRk9McW5ZTjBGbkFlOHE0bzNKOFpVWU9ibVBEdzRIVnZMZ01FbWtVNk1JZVgtR2lzNVF5Qi1xb0NQZ25VN2ljeFduRW82dl9OdGdxbXFHWElVR1NTVjZxc2tRZExpS3dPRlFYNjdSV0dNWW5MdjRPYUpVSzktaGdZZjMyRUpFZzRj?oc=5",
       "published_at": "2026-11-06T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.556837+00:00",
@@ -5347,6 +6306,53 @@
       "verified": false
     },
     {
+      "id": "3e932ead3863dad32a92044d",
+      "title": "MahaGenco REL Seeks 1,200 Acres Land On Lease for 300 MW Solar Project - Saur Energy",
+      "title_zh": null,
+      "summary": "MahaGenco REL Seeks 1,200 Acres Land On Lease for 300 MW Solar Project Saur Energy",
+      "source": "Saur Energy",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZUFtdjVOZkV4X0MtSVlfZ2J1UmN4bzRJN3VocnlUZmdUY3hSLWk4RjhmM0hsdHY3enA5RlVZaHBCRGVLQlhEQk9fSGNmcUtjNXgyVmVWbVZ3eDZtNG9ES2huZHQyY3VJaWxfVTQ3dEU1MWtOdzZOb3FIMUh2NTBuODVhNkhqcHpiV1JDdnQzQmczWXJsX1lqOXp0VUpBdTFfV2JwakxkX25RaTFvdUtnd1Fmd2xSc2Y2enZFTk43Mmg?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:31.951199+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "98f85e6cb675d9599c98c1e3",
+      "title": "SpaceXAI started Southaven data center construction without water permits, Mississippi alleges - Loudoun Times-Mirror",
+      "title_zh": null,
+      "summary": "SpaceXAI started Southaven data center construction without water permits, Mississippi alleges Loudoun Times-Mirror",
+      "source": "Loudoun Times-Mirror",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNWWxxQVBjVVZuNGdKVUxBY2dmU19pUGRtYmpRMC0zaXRZb3hHc1dtay1mTFFudGhMejFDQ3RBS3Q4cGtfQUNFd0ZEOTVXQVhueFNBMzI4bVRqR3E2NlZLNkNIY0lYX05ZZFM3MVJxdkJkUHNJZWZqTTVHbU1iMFJMbmlfdW15Yk5pSVZaS1VDSFgxcXU5RHZTNXlfb28xWm9QSlpTT2VvbUZzc29XZHJVc1A4Y2N3STNCR1F5NHRoTWRaOEd2NjFXSEpGZ1R4OFNtOXBBUXhUZ0JGQ3VnZW1tY0JLOFlxb3FiS1Y4LWRDSWV0RndiQ0ZxYTBoR3VZbFFRYl9sbi0zeE14c19iQVVsRXFENzRnb0VnSXY5VUd3ZThvSHJh?oc=5",
+      "published_at": "2026-11-06T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.481897+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "development",
+      "roles": [
+        "owner",
+        "epc",
+        "consultant",
+        "bd",
+        "research"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "b080dee8fe51418f2757a5ea",
       "title": "Millennial couple shares what it's like to live off-grid in Bicol - Philippine News Agency",
       "title_zh": null,
@@ -5398,7 +6404,7 @@
       "title_zh": null,
       "summary": "AboitizPower Acquires 60% Stake in 191 MW Solar and Battery Storage Project In the Philippines SolarQuarter",
       "source": "SolarQuarter",
-      "source_group": "Discovery 10",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGFycVZuTkJMQXRpa3pwbFdOd0kzWElsRFVubjA1cU9keHV2d1JpVWF3WGl1SWtmaFdzVERGb0lmSmNRZHFRVkF1cm9iMTQ0aUV2VzM1Z05Ba25vMXRHSGFWd3dtQTdjTGlCaDFxRGpKbENJNkh0U1dDOXd1Z1V0ODZBd2wtd3VON2hCNi0wNjZGZ254X0NoaElNV1N2OXVrc1pnQmo3NWVPM241RzVZLUZsUGdISDhRQUVtR0VGcW5SdHpVRjJIcWh3?oc=5",
       "published_at": "2026-11-05T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.688978+00:00",
@@ -5868,6 +6874,100 @@
       "verified": false
     },
     {
+      "id": "6f2f25ef02a732b8cd7420b9",
+      "title": "Google Pledges $15 Billion for Malaysia Data Center Buildout Through 2028 - BigGo Finance",
+      "title_zh": null,
+      "summary": "Google Pledges $15 Billion for Malaysia Data Center Buildout Through 2028 BigGo Finance",
+      "source": "BigGo Finance",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mOXpnX2stbi02V1BwZTEzTGN4bkJpaElicFM1ckM2QmZ4TnhZQk12SVVXbFZ3bDc1NVB2ckp5UGs2R05BLUw0UmJvZ3FFaVl0cVhibXVVYTdpYlJFU0lQOFNVb1c5TlVJSVp1S0VZU0czbVMzSnc?oc=5",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.478267+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "30231922e07c9ed0b9bc5645",
+      "title": "Google Unveils $15 Billion Data Center Investment in Malaysia - Jakarta Globe",
+      "title_zh": null,
+      "summary": "Google Unveils $15 Billion Data Center Investment in Malaysia Jakarta Globe",
+      "source": "Jakarta Globe",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0VKd1ZCcW1pLWdSN1VaZ29uRHA5aXNXSkEyUDhjV004OEZqdEE3N3hMdmt1LVQ0QTFzTzlzeE5jRXAtZE9lTjctRnkySkRqMlpFQy1FSjZnSUEtQ0tBa29JVGNYS1JsS2tQUzVvd3pxNm0xOXhRSm10dmhwN29XbDFVSGViWWJRdlhXRHRpdzlnODQ?oc=5",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.480344+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "development",
+      "roles": [
+        "owner",
+        "epc",
+        "consultant",
+        "bd",
+        "research"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "4e0ba281a7f11d86a630138f",
+      "title": "Google unveils $15 billion data center investment in Malaysia - Kuwait Times",
+      "title_zh": null,
+      "summary": "Google unveils $15 billion data center investment in Malaysia Kuwait Times",
+      "source": "Kuwait Times",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeXMxODN4TmU0Mlp1aE1xNEFKYldIM043dlhQMzJRZG5BRC1vYjJZQnluNzRsUG1YNWRJMXFfQjFyVWFleVZnTG5DZDYtQ1hvMTJ0Qko1QmwxZUlqcVdHSDJzbVo2Q0Y0aklyaXhaQ3BkNmJwNll5ME12UFUtalFIdEdIXzYzRnUwcHd5MXBNSC1fWk1oQU91SzNBTVExaXNtaFIwaF9FS0_SAawBQVVfeXFMTVluaEttSUFmSFRSODAtYmNHNUUweU5qZE1uTFQxVmtRYUE5ZXVHeHBpSjBpTktDNU5lUWIwV2dvQlgtSHd2bENINnZQck1hTHR1c0F0Z0tqTDlSOFVmZklVXzJaWnF6SV80Z0VzeEdCN2ZrRTVzSWg4dXRZeUhzWWJxV0xSRTlRa2lqX29uRDFQd2RkRlpBdFMxbVNrLUtlMXQ3dGVucG1BTjRLWQ?oc=5",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.481486+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "development",
+      "roles": [
+        "owner",
+        "epc",
+        "consultant",
+        "bd",
+        "research"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c2b96692495e81131f66d9cd",
+      "title": "Why the Philippines’ ‘solar surge’ leaves many Filipinos behind - Reccessary",
+      "title_zh": null,
+      "summary": "Why the Philippines’ ‘solar surge’ leaves many Filipinos behind Reccessary",
+      "source": "Reccessary",
+      "source_group": "Discovery 26",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVXJzZ2x6T0xYbkFDQ0ZER2FJQ0dBaG1rR3doUHlfN3djdTNBbFBiZVVrOGlVeUVLMllEU1VmQ3hoMTA4ZGpfQXNIZldlNi1jdjJaSWZZSkRoajFUdXF0QnNVRjAyaVg2dGFjSEFQX3dhR2paSG1rQkhvam1idVhFbW9CblBnNUFtX0MzcTJRVVI?oc=5",
+      "published_at": "2026-11-04T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:36.077620+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "f8bc92f58bbf61f1873d8093",
       "title": "International delegates visit Whidbey Telecom to learn about undersea cables - HeraldNet.com",
       "title_zh": null,
@@ -6159,12 +7259,34 @@
       "verified": false
     },
     {
+      "id": "5033fe60320fce40aa373b91",
+      "title": "LG CNS completes 30 MW AI data center in Jakarta - ET Datacenters",
+      "title_zh": null,
+      "summary": "LG CNS completes 30 MW AI data center in Jakarta ET Datacenters",
+      "source": "ET Datacenters",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSENwSEx4U1A1aXpILVdnWkpoUFpJTDFjeTBYWUV1M09xeDZQVDIxMzBRVVdmMUVxd3lNU1FjdnpiTUNJczNCWWgtUDBkTTh2VElkRDluSXRqcTVkcGdCdjZNek5fRXM1TERsZkh5eHNTZzJxaVVITmJUSTdWZkR4UGhGQXBWRkZPZWo5RDIyME1NS0EtSXBQWUV2d1Y4ZHRmR3NISG0wci1QN0RNTW8zbG1wLU1jemlwNTJvclF5MDZBZ3hnblVoT3d0UmE2UVdxNVhN0gHYAUFVX3lxTE13V09ybTZiS0dleFg4TlNvbUJqZU1EVmRUSjlud1VlMXE0VXlxVm9rU1k2UUFybFhLLWloNFJwaDV0VWdjOGZiN1l3aHFiRUktV0hnZlpjUmxQZmp4UTZQeHhQWXI0UTNlbWhaTWtQdExKbm91NE1uQy1Oamw5c2Nxc1hQS24zYTJHNWdJdGJFeWtoRm5VaTFYZkIxem9lMWxVNzVZb1dGZEZUc3o5ZTdhVGJZbzVBVmo3Q1c1NHJYM1Brd0RMR1NucHd4Z2tqTDNvWXFqRGk5dA?oc=5",
+      "published_at": "2026-11-03T06:34:21+00:00",
+      "collected_at": "2026-12-02T03:02:32.479958+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "27aad1ba75f593185184b5d9",
       "title": "Driving hot: EVs, El Niño and that solar equation - Daily Tribune",
       "title_zh": null,
       "summary": "Driving hot: EVs, El Niño and that solar equation Daily Tribune",
       "source": "Daily Tribune",
-      "source_group": "Discovery 09",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVkswYVpjeExLQWkyWGF4cTk5WHdZbDg5Vm4xaE8wYnBVRFFVTUlOX1FGZy02Q1hlQU02LTRoLV9jOXZQM0VpaDAtbDFOZmF2dk1DTGN5MjFRN2dxbkdrTmdYM2hhbF8zdWgyQnZ0RXVrZlNGYlQxOVg3bVdOc2dNdTdXTm52djdKSmJ4c3cxZw?oc=5",
       "published_at": "2026-11-02T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.563305+00:00",
@@ -6258,6 +7380,50 @@
       "collected_at": "2026-12-02T03:00:50.404568+00:00",
       "sectors": [
         "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "178f124fcbd5c8f323add140",
+      "title": "LG CNS completes 30MW AI data center in Indonesia - The Korea Herald",
+      "title_zh": null,
+      "summary": "LG CNS completes 30MW AI data center in Indonesia The Korea Herald",
+      "source": "The Korea Herald",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PeERScVlGQkJOdzFia1R5SlhmY2wwRGZuWDhCOVpFTnFyQVprWF9qRDBaa3E0UlJCX1dmR3BoZVhFVGprSHI5RXR5MjFOR1MxM29lT3hFYw?oc=5",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.477570+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c348b547a18bdd20d031db32",
+      "title": "Samsung SDS, LG CNS Expand AI Data Center Businesses - 조선일보",
+      "title_zh": null,
+      "summary": "Samsung SDS, LG CNS Expand AI Data Center Businesses 조선일보",
+      "source": "조선일보",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY0stNDBzU0VqN1N0YXpMNnVKLVd1bVd4SEJSeV9xSFJqOGpYNm9ub3RUSlVaQmp5cWJVNzdISktaTGtIcDNmelFnQXo1dzFtS2V5NnhXVXMwa1dWNUxfSUJjTTRuYktiVzFHd1VxVG9selN3R0pZZXl3ZTZhMDhGdGQwVlZOeUlS?oc=5",
+      "published_at": "2026-11-02T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:32.480600+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
