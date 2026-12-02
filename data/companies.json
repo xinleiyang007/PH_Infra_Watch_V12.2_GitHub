@@ -1,0 +1,4605 @@
+{
+  "scope": "Historical project relationship index; not independently verified company registry",
+  "companies": [
+    {
+      "name": "5Hour Peak Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-16E82BAE4BCD",
+          "project": "Palauig 2 Solar Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Aboitiz Power Corporation",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-BESS-001",
+          "project": "Magat Battery Energy Storage System — Phase 1",
+          "role": "investor",
+          "source_url": "https://www.scatec.com/en/snap-eyes-80-mw-battery-energy-storage-capacity-by-2026-breaks-ground-on-2nd-facility/",
+          "source_date": "2025-02",
+          "status": "published_source",
+          "sector": "storage"
+        },
+        {
+          "project_id": "PH-BESS-002",
+          "project": "Magat Battery Energy Storage System — Phase 2",
+          "role": "investor",
+          "source_url": "https://www.scatec.com/en/scatec-jv-starts-commercial-operation-of-battery-system-in-the-philippines/",
+          "source_date": "2026-05-15",
+          "status": "published_source",
+          "sector": "storage"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Aboitiz Renewables, Inc.",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-006",
+          "project": "Magat Reservoir Floating Solar Project",
+          "role": "investor",
+          "source_url": "https://www.scatec.com/en/scatec-jv-in-the-philippines-awarded-68-mw-floating-solar-project/",
+          "source_date": "2025-11-06",
+          "status": "published_source",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Aboitiz Renewables, Inc. (ARI)",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-001",
+          "project": "Laoag and Laoag 2 Solar Project",
+          "role": "investor",
+          "source_url": "https://mirror.pia.gov.ph/news/2022/05/31/aboitiz-picks-epc-contractor-psinan-solar-project",
+          "source_date": "2022-05-31",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Acciona Energia Philippines Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-FC2601CBF523",
+          "project": "Pantabangan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Acciona Energia Philippines, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-B9BA962074B6",
+          "project": "San Luis Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Adlao Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-C47943C6F46A",
+          "project": "Masinloc Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Agrosolis Renewable Energy, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-D2DF53CC3D8A",
+          "project": "Agrosolis Solar Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Agsapa Green Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-1817D6A577ED",
+          "project": "Aringay Solar PV Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Airstream Renewables Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-8F5A4C7D8CE6",
+          "project": "Pangasinan Wind Farm Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-903C109F2DA5",
+          "project": "Mariveles Offshore Wind Farm",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-BA46DCB4867B",
+          "project": "Asisan Wind Farm",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-A7EBAD56C38F",
+          "project": "Mauban Offshore Wind Farm",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-084B9CE3F340",
+          "project": "Real Offshore Wind Farm",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Alba Viento Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-513E322F6A86",
+          "project": "Botolan-Cabangan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Alternergy Tanay Wind Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-2FF1976BCD8A",
+          "project": "Tanay Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Amara Solar Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-AB7343CB0E89",
+          "project": "Paoay Floating SPP",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Amihan Power, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-94B04114A206",
+          "project": "Lobo Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Amihan Renewable Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-470436C5E94B",
+          "project": "Caparispisan II Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Angeles Power, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-27B99AE5E07D",
+          "project": "PALDO CT Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Apolaki One Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-A415C4F462B6",
+          "project": "Mulanay Wind Farm Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Apolaki Three Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-CC53850A04C9",
+          "project": "Doña Remedios Trinidad Bulacan Wind Farm Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-68D16DA7F8FA",
+          "project": "Lian Wind Farm Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-3A1EEB0C27B7",
+          "project": "Taysan Wind Farm Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-BFAE9712F241",
+          "project": "Tagkawayan Wind Farm Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Apolaki Two Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-2BA5684880D6",
+          "project": "TITAN I Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "AR-CE Agro Industrial Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-F53BB8CCD945",
+          "project": "Balanti Solar Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "AR-VI Agro Industrial Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-29EFF6D3CD49",
+          "project": "Moriones Solar Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Astra Solar Energy Corp",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-2F98406AE23F",
+          "project": "Astra Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Atimonan Windkraft Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-7393AF8EF20B",
+          "project": "Quezon Wind Power Project Phase 1",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Bacnotan Solar Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-E894FA1A42B2",
+          "project": "La Union Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Barracuda Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-49DAFA8DA1E4",
+          "project": "Bugallon Solar Power Project 3",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-WIND-55C5792688AE",
+          "project": "Panda Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Bases Conversion and Development Authority (BCDA)",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-ICT-001",
+          "project": "New Clark City Passive ICT Infrastructure / Open Access Fiber",
+          "role": "owner",
+          "source_url": "https://www.pna.gov.ph/index.php/articles/1251046",
+          "source_date": "2025-05-29",
+          "status": "published_source",
+          "sector": "structured_cabling"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Basic Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-566F795A915C",
+          "project": "Mariveles Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Bayog Wind Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-A5461E537842",
+          "project": "Balaoi and Caunayan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Bengar Industrial Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-F8AA3D3B7087",
+          "project": "Bengar Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Benguet Electric Cooperative Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-900B789BB6B2",
+          "project": "1MW Tabaan Sur Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Berde Rooftop, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-FD5CDA6AABC4",
+          "project": "Holcim La Union Solar Rooftop",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-SOLAR-4FE1B61E54B7",
+          "project": "Holcim Bulacan Solar Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Beyond Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-92C3025034FD",
+          "project": "Abra Wind Power Project B3",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "BKS Green Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-68F8F858A0F4",
+          "project": "Limbauan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Bolo Renewable Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-866E26871C1B",
+          "project": "Atimonan Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-200CFE246A7E",
+          "project": "Ultra Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Bugallon Green Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-BFE91462A33C",
+          "project": "Bugallon Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "BuhaWind Energy Northern Luzon Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-A4228B786CE9",
+          "project": "Northern Luzon Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Burgos Pangasinan Solar Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-B67784632669",
+          "project": "Burgos Pangasinan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Buskowitz Solar Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-7444E25593F6",
+          "project": "San Carlos Town Center Solar RE Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-OWN-7D3CD0155C72",
+          "project": "Coca-Cola Beverages Philippines Bacolod RE Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-OWN-15D3D110CA2B",
+          "project": "Coca Cola Beverages Philippines Misamis Oriental Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Canlubang Golf and Country Club, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-BAEF8FEEB8A7",
+          "project": "Canlubang Golf and Country Club Solar Farm",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Casilagan Solar Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-4C2A55042AA7",
+          "project": "Libag Sur Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Cebu Mitsumi Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-AAC347C35B72",
+          "project": "Cebu Mitsumi Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "CI GMF II Samar Norte Holdings Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-65D25694FA9B",
+          "project": "Dagupan Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citic Land Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-8841907ED8C2",
+          "project": "Hotel Casiana Tagaytay Solar PV Grid Tie Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-ECC942C6F1A4",
+          "project": "Claveria Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Solar Pangasinan 2, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-AB331D8085FC",
+          "project": "Binalonan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Solar Pangasinan Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-BF1B6BD1CC4B",
+          "project": "Sta. Barbara 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Solar Quezon, Inc",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-F8C96483B5A8",
+          "project": "Pagbilao 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Solar Quezon, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-66EA8AF1D10F",
+          "project": "Pagbilao 2 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Wind Cagayan, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-8ACFED97E9EB",
+          "project": "WPS Z1 Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Wind Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-7FFFE319E8BB",
+          "project": "Pangasinan CW 1 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Citicore Wind Pangasinan 2 Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-DFE15B70A13F",
+          "project": "Pangasinan CW 2 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "City Government of Puerto Princesa City",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-45AEBE40BF31",
+          "project": "Puerto Princesa City Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Cleanergy 2 Power Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-C0DEF9B823DF",
+          "project": "Cambitala Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Cleanergy 2, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-CF78AF1494C1",
+          "project": "Casilagan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "CleanTech Global Renewables, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-10C7F2FBD2F7",
+          "project": "Maragondon Wind Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-100BBE7F5C6E",
+          "project": "Balayan Bay Offshore Wind Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-FC2109A023DD",
+          "project": "Tayabas North Wind Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-3ACD14165B68",
+          "project": "Tayabas South Wind Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "CleanTech Renewable Energy 50 Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-6C1759847318",
+          "project": "Bulacan 1 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-2D00D486B708",
+          "project": "Bulacan 2 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Converge ICT Solutions Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-CONVERGE-ANGELES",
+          "project": "Converge Angeles Data Center",
+          "role": "owner",
+          "source_url": "https://corporate.convergeict.com/newsroom/converge-completes-national-digital-infrastructure-propels-ph-as-vital-hub-in-global-digital-economy",
+          "source_date": "企业公告（见原文）",
+          "status": "company_primary_source",
+          "sector": "smart_datacenter"
+        },
+        {
+          "project_id": "PH-DC-CONVERGE-CALOOCAN",
+          "project": "Converge Caloocan Data Center",
+          "role": "owner",
+          "source_url": "https://corporate.convergeict.com/newsroom/converge-achieves-full-tier-iii-certification-for-caloocan-dc-the-ph-s-most-advanced-under-uptime-institute",
+          "source_date": "企业公告（见原文）",
+          "status": "company_primary_source",
+          "sector": "smart_datacenter"
+        },
+        {
+          "project_id": "PH-ICT-CONVERGE-DATA-CENTER-FABRIC",
+          "project": "Converge Data Center Fabric / Nokia Network Modernization",
+          "role": "owner",
+          "source_url": "https://corporate.convergeict.com/newsroom/nokia-and-converge-to-deploy-data-center-solution-for-high-speed-and-superior-digital-services",
+          "source_date": "企业公告（见原文）",
+          "status": "company_primary_source",
+          "sector": "ict_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "CSFirst Green Agri Industrial Development, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-5B2CF1BB516C",
+          "project": "CSFirst Green Dasol Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-018E77E0BFC5",
+          "project": "CSFirst Green Infanta Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "CW Marketing & Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-667ADBBBAED3",
+          "project": "Sta. Rosa City Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Ditrolic Green Geno 1 Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-780E27BFEEF6",
+          "project": "CWC Rooftop Solar Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-D15BEF20A2DC",
+          "project": "LWC Solar Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-28D91E683DAC",
+          "project": "TWC Solar Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Eagle Eye Renewable Energy OPC",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-0AB93DC49127",
+          "project": "Sierra Isabella Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Earth Sol Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-D50CC0AB9A4F",
+          "project": "Bagac Bay Onshore Wind Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Earth Sol Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-7E28B8C23A38",
+          "project": "Bagac Bay Offshore Wind Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "EDC Burgos Wind Power Corporation (EBWPC)",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-WIND-001",
+          "project": "EDC Burgos Wind Project（Burgos 风电场）",
+          "role": "owner",
+          "source_url": "https://energy.com.ph/ebwpc/",
+          "source_date": "2014-11",
+          "status": "published_source",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "EDC Pagudpud Wind Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-42574C4D4AD7",
+          "project": "Pagudpud Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "EEI Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-FD95A065441E",
+          "project": "Dagupan Doctors Villaflor Memorial Hospital Solar PV Rooftop System",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-17399BAEB4BF",
+          "project": "International Wiring System Phils. Solar PV Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-092E5665D9F5",
+          "project": "Mother Theresa of Calcutta Medical Center Solar PV Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-5DB61B14BCCD",
+          "project": "I-PEX Philippines Solar PV Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-D5EAAB56BB54",
+          "project": "Mediatrix Center Solar PV Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-OWN-680AF8ADDDE8",
+          "project": "Tagaytay Medical Center Solar PV Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Electricidad, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-79245404591F",
+          "project": "Santa Maria Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Emerging Energy Resources 2, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-6F292E75BB9D",
+          "project": "Cabcaben Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "ENDECGROUP",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-002",
+          "project": "Narra Technology Park Hyperscale Data Center",
+          "role": "investor",
+          "source_url": "https://www.pna.gov.ph/articles/1226666",
+          "source_date": "2024-06",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Energence Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-FE40B4489D4C",
+          "project": "Clark Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Energy Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-FF4A8B4553BC",
+          "project": "Burgos Solar Power Project Phase I",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-WIND-4A9EE660422A",
+          "project": "Ilocos Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-07CF9A8675BD",
+          "project": "Burgos 4 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-143C44E36861",
+          "project": "Pasuquin Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-2B3C803F94C3",
+          "project": "Laguna 1 Onshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Energy Development Corporation (EDC)",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-WIND-001",
+          "project": "EDC Burgos Wind Project（Burgos 风电场）",
+          "role": "investor",
+          "source_url": "https://energy.com.ph/ebwpc/",
+          "source_date": "2014-11",
+          "status": "published_source",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Energy Logics Philippines Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-93C814D41D56",
+          "project": "132 MW Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Energy Oasis Generation Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-FFD077679AC0",
+          "project": "Vigan Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Enrique T. Yuchengco Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-77125CC0BA22",
+          "project": "ETY Binondo Solar Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Equator Oil Station",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-BFED2EFE584A",
+          "project": "Equator Oil Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Evolution Data Centres Pte Ltd.",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-003",
+          "project": "Megawide–Evolution Data Centres Cavite Colocation Data Center",
+          "role": "investor",
+          "source_url": "https://megawide.com.ph/going-digital-megawide-to-build-philippine-data-center-with-singapore-based-evolution-data-centers/",
+          "source_date": "2023-02",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "First Cabanatuan Renewable Ventures, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-D3AC2461EE97",
+          "project": "Cabanatuan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "First Gen Visayas Energy Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-6D1C013164B5",
+          "project": "Zambales Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "FirstMaxpower International Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-2AA9711AA961",
+          "project": "Claveria Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Fortune Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-DC4CC1560120",
+          "project": "Fortune Lal-lo Solar Energy Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Fortunetown Properties Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-BD68CB960486",
+          "project": "Global Plaza Mexico Solar PC Grid Tie Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Fuego Renewable Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-6FEC37DF1F17",
+          "project": "Pantabangan Floating Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-SOLAR-433F9E98CC0E",
+          "project": "Fuego Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Fuji Electric Philippines, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-0D9FF3EACA7E",
+          "project": "Fuji Electric Philippines Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Galea Offshore Wind Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-55ADC31EB788",
+          "project": "Aurora Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Giga Ace 14, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-39936B0E633E",
+          "project": "Sison Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GIGA ACE 6, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-D2384674F364",
+          "project": "Quezon North Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-9923F16510CF",
+          "project": "Quezon North Wind Power Project Phase 2",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GIGA ACE 8, INC",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-6090BD866515",
+          "project": "Giga Ace 8 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GIGASOL1, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-C06E0FE36444",
+          "project": "Gigasol1 Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Gigasol10, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-E553CB1963C5",
+          "project": "SanMar 4 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Gigasol4, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-EF78468771DD",
+          "project": "East Ecija Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Gigasol7, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-9562F48CF01A",
+          "project": "Piddig-Carasi Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GigaSol9, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-BFD43D989EED",
+          "project": "Tayabas Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GigaWind2, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-7A9C4F15D776",
+          "project": "Zambales North Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-1AF5FD150B12",
+          "project": "Pantabangan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GigaWind3, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-2CDC73771CF0",
+          "project": "Bayog-Buduan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GM Energy Construction Philippines Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-DC79F1432CAB",
+          "project": "Lal-lo Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Greencore Power Solutions 3, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-0503D1BA554F",
+          "project": "Arayat-Mexico Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "GreenPeak Renewable Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-646717FD086F",
+          "project": "Dinalupihan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Gurīn Energy Pte Ltd.",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-005",
+          "project": "Capas Solar Power Project",
+          "role": "investor",
+          "source_url": "https://www.pna.gov.ph/index.php/articles/1248830",
+          "source_date": "2025-04-26",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Hansei Corporation",
+      "roles": [
+        "contractor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-001",
+          "project": "Laoag and Laoag 2 Solar Project",
+          "role": "contractor",
+          "source_url": "https://mirror.pia.gov.ph/news/2022/05/31/aboitiz-picks-epc-contractor-psinan-solar-project",
+          "source_date": "2022-05-31",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Haraya Wind Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-6521FCC5C0EB",
+          "project": "Haraya Zambales Onshore Wind Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Iligansolar Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-5E95C18261F0",
+          "project": "Botolan Solar PV Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Ilosong Wind Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-F11E23F9C65C",
+          "project": "Ilosong Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Ingrid4 Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-8B181A1D754E",
+          "project": "Dasol 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Island Wind Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-3AF99B0525B9",
+          "project": "Talim Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Ixus Solar Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-A24B8F8438B7",
+          "project": "Aguilar Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-7A635F2E1EBD",
+          "project": "Ixus Bugallon Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "J. S. Construction & Development, Inc. (CRUZCON)",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-439DECD1D1D9",
+          "project": "Taytay Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "JBD Water Power (JWPI) Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-3BE20C51AC9E",
+          "project": "Abra-Kalinga Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "JM Processing and Freezing Services, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-2181CA6A7CDF",
+          "project": "JM Processing Solar Power Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Jord Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-C581B1D0D2F5",
+          "project": "Umingan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Juanton Alternative Power Incorporated",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-A0B47C684658",
+          "project": "La Paz Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Kanji Solar Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-83E07AE084D2",
+          "project": "Tumauini Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Labrador Green Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-F536E22FCEAC",
+          "project": "Labrador Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Laguna Philippines Renewable Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-AD90E890F430",
+          "project": "Pagsanjan Wind Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Liberty Solar Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-A73C0A04EFD2",
+          "project": "Liberty Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Lightbeam Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-CE5E4E4B958B",
+          "project": "Lightbeam Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Lihangin Wind Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-BF28F1A481E4",
+          "project": "Laguna Lake-Lumban Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Linang Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-65B389C66C31",
+          "project": "Burgos 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Linglingay Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-5448B43991A4",
+          "project": "Linglingay Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Liwanag Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-D048CD803501",
+          "project": "Burgos 2 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Lucanin Solar Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-647F1C356809",
+          "project": "Lucanin Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Luzon Cleanergy Generation, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-622C1314135D",
+          "project": "Bangui 2 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Luzon Cleanergy, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-344FA7F8CE0B",
+          "project": "Iguig Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Magalang-Mabalacat Solar Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-2E40B8C23593",
+          "project": "Sapang Balen Solar 1 Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Mainstream Renewable Power Philippines Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-D4F6AB89BDBE",
+          "project": "Dumalneg Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-D35FE2A7119D",
+          "project": "Sta. Ana Cagayan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-96A17211532C",
+          "project": "Balayan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Mapua Malayan Colleges Mindanao",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-CE3009D74697",
+          "project": "Talomo 360 kWp Solar Rooftop System",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Maragondon Wind Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-3F2387BC7C24",
+          "project": "Maragondon Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Maria Reyna-Xavier University Hospital, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-4BA5BE6AF3CC",
+          "project": "Maria Reyna Solar PV Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Mariwasa-Siam Ceramics, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-0E42702CA9B6",
+          "project": "Mariwasa Solar PV Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Mase Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-9A11D6E9A519",
+          "project": "Patnanungan Hybridized Solar-Battery Storage-Diesel Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Megawide Construction Corporation",
+      "roles": [
+        "investor",
+        "contractor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-003",
+          "project": "Megawide–Evolution Data Centres Cavite Colocation Data Center",
+          "role": "investor",
+          "source_url": "https://megawide.com.ph/going-digital-megawide-to-build-philippine-data-center-with-singapore-based-evolution-data-centers/",
+          "source_date": "2023-02",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        },
+        {
+          "project_id": "PH-DC-003",
+          "project": "Megawide–Evolution Data Centres Cavite Colocation Data Center",
+          "role": "contractor",
+          "source_url": "https://megawide.com.ph/going-digital-megawide-to-build-philippine-data-center-with-singapore-based-evolution-data-centers/",
+          "source_date": "2023-02",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Megawide–Evolution Data Centres 合作项目（实际项目法人未核实）",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-003",
+          "project": "Megawide–Evolution Data Centres Cavite Colocation Data Center",
+          "role": "owner",
+          "source_url": "https://megawide.com.ph/going-digital-megawide-to-build-philippine-data-center-with-singapore-based-evolution-data-centers/",
+          "source_date": "2023-02",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Meralco PowerGen Corporation (MGEN)",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-BESS-MGEN-TOLEDO",
+          "project": "MGEN Toledo Battery Energy Storage Project",
+          "role": "owner",
+          "source_url": "https://www.meralcopowergen.com.ph/mgen-energizes-toledo-bess-boosting-visayas-grid-stability/",
+          "source_date": "企业公告（见原文）",
+          "status": "company_primary_source",
+          "sector": "storage"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Merbau Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-3EA9AEB7D2EE",
+          "project": "RLX Calamba 1 Roof-Mounted Solar Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-SOLAR-5A947C0DF40B",
+          "project": "RLX Calamba 2 Roof-Mounted Solar Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        },
+        {
+          "project_id": "DOE-SOLAR-A8DB04F8FBCD",
+          "project": "Robinsons Galleria South Roof-Mounted Solar Energy Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "MGen Renewables / Meralco PowerGen",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-004",
+          "project": "MTerra Solar（Terra Solar）",
+          "role": "investor",
+          "source_url": "https://www.meralco.com.ph/governance/annual-reports/2025/about-the-company",
+          "source_date": "2025年度报告",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Monaco Suites de Boracay Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-F62FA0A1AEF2",
+          "project": "Boracay Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Monde Nissin Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-275E3AF876A3",
+          "project": "Laguna Solar Power Project (Monde Nissin Corporation)",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "MSpectrum, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-0C551E75B425",
+          "project": "Ajinomoto Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-FDAC31C75FC8",
+          "project": "Anglo Watsons Glass Solar Rooftop Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Narra Technology Park Development Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-002",
+          "project": "Narra Technology Park Hyperscale Data Center",
+          "role": "owner",
+          "source_url": "https://www.pna.gov.ph/articles/1226666",
+          "source_date": "2024-06",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Nazareno Solar Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-5D176363174F",
+          "project": "Nazareno Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Newasia Power Energy II Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-CA4D8D5A8870",
+          "project": "Cabuyao 5 Floating PV Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "NKS Solar One Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-E3663A41D0B9",
+          "project": "NKS Solar One Floating Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Nortesol Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-74C724BEC2E1",
+          "project": "Cabuyao 2 Floating PV Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Nortesol Incorporated",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-D0F75DEFBB38",
+          "project": "Calamba Floating PV Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "NortesolIV, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-34D8F09F42F5",
+          "project": "Cabuyao 3 Floating PV Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-SOLAR-E97FB60910B4",
+          "project": "Victoria 1 Floating PV Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "North Luzon Green Power, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-CCA2AA09EA1C",
+          "project": "Talingaan-Laoag Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "North Luzon Natural Energy, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-A1867AD48C42",
+          "project": "Cabiao Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "North Luzon Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-1B8F33772F39",
+          "project": "Caparispisan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "North Star Meat Merchants Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-F791DF462FB4",
+          "project": "830.7 kWp / 690 kW Solar PV Rooftop System",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Northern Sun Radiance Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-A0E6715907D6",
+          "project": "San Marcelino Floating Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "NorthPoint Wind Power Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-5EB99230A586",
+          "project": "Aparri 2 Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Northstar Wind Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-BB3615B8DF95",
+          "project": "Cagayan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "NorthWind Power Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-013240B34A5D",
+          "project": "33 MW Phase I-II Bangui Bay Wind Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-ECB1D99B3965",
+          "project": "18.9 MW Phase III Bangui Wind Power Plant",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "NOVA Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-C8D950C99873",
+          "project": "North Pagudpud Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Nuevasol Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-0153C478D68E",
+          "project": "Bongabon Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Opus Solar Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-C73F83F35906",
+          "project": "Opus Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Pacific Impact Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-31600AEA91EE",
+          "project": "Malasiqui Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "PacificWind Renewables Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-E2244AAE3F85",
+          "project": "Pagudpud I.N. Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-538AAED9381E",
+          "project": "Pasuquin Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-7A1BF46D9C8F",
+          "project": "Ilijan Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-2D6E666ECE91",
+          "project": "Lobo Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        },
+        {
+          "project_id": "DOE-WIND-4D62E9DF4A81",
+          "project": "Nasugbu Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Palayan Clean Power Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-C9FE92616120",
+          "project": "Palayan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "PAVI Green Bataan Renewable Energy, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-EE849E2654E5",
+          "project": "PAVI Green Orion Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Pearl Poultry Dressing n Meat Processing Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-317B63CC3658",
+          "project": "Tamak Solar Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "PetroSolar Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-851451049E25",
+          "project": "Tarlac Solar Power Project Phase I",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "PFMT Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-E00334142D8C",
+          "project": "PMFTC Inc. Rooftop Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Phinma Solar Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-E85D56E19EFA",
+          "project": "La Union Rollforming Plant Solar PV System",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Pililla Wind Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-7E0482EC3457",
+          "project": "Pililla Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Plaridel Windkraft Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-D473AB8EB4C6",
+          "project": "Quezon II Plaridel Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "PowerPinas Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-11FB48BA70F0",
+          "project": "Bagac Solar Power Project 1",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Powersource First Bulacan Solar Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-4B717C3B3088",
+          "project": "San Miguel Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Prime Infrastructure Capital Inc. (Prime Infra)",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-002",
+          "project": "Prime Solar Tanauan Solar Power Plant",
+          "role": "investor",
+          "source_url": "https://primeinfra.com/prime-infra-inaugurates-64mw-tanauan-solar-power-plant/",
+          "source_date": "2024",
+          "status": "published_source",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "PH-SOLAR-003",
+          "project": "Prime Solar Maragondon Solar Power Plant",
+          "role": "investor",
+          "source_url": "https://primeinfra.com/prime-infra-inaugurates-64mw-maragondon-solar-power-plant/",
+          "source_date": "2024-07",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Prime Solar Solutions Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-003",
+          "project": "Prime Solar Maragondon Solar Power Plant",
+          "role": "owner",
+          "source_url": "https://primeinfra.com/prime-infra-inaugurates-64mw-maragondon-solar-power-plant/",
+          "source_date": "2024-07",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Prime Solar Solutions Corp. / Solar Tanauan Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-002",
+          "project": "Prime Solar Tanauan Solar Power Plant",
+          "role": "owner",
+          "source_url": "https://primeinfra.com/prime-infra-inaugurates-64mw-tanauan-solar-power-plant/",
+          "source_date": "2024",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "PV Sinag Power, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-001",
+          "project": "Laoag and Laoag 2 Solar Project",
+          "role": "owner",
+          "source_url": "https://mirror.pia.gov.ph/news/2022/05/31/aboitiz-picks-epc-contractor-psinan-solar-project",
+          "source_date": "2022-05-31",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "RASLAG Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-E177D5F60790",
+          "project": "RASLAG III Solar PV Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-5F1DFF62832F",
+          "project": "RASLAG IV Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-99165477F968",
+          "project": "Pampanga Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "RDG Wind Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-7D862F35DE44",
+          "project": "Mabini Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Real Wind Energy, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-52AC3E6A3FD7",
+          "project": "Real Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "RealSteel Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-45AF346663A4",
+          "project": "RealSteel Roof-Mounted Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Renovable Earth Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-0A7888EADE54",
+          "project": "Sual Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Robinsons Land Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-91D7484B6BAB",
+          "project": "Palawan Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-OWN-C2166AFE3554",
+          "project": "Robinsons Place Roxas Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-OWN-C503AACA4E95",
+          "project": "Robinsons Place Antique Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        },
+        {
+          "project_id": "DOE-OWN-9A90D67B848E",
+          "project": "Robinsons Place Dumaguete Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Ruei Hsiang Solar (Philippines) Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-88FD203A90B6",
+          "project": "Clark International Airport Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Saint Louis University, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-BCCD8AC1CFAE",
+          "project": "Saint Louis University Rooftop Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Samal Solar Renewable Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-498EE7FDF1ED",
+          "project": "Samal Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "San Ignacio Energy Resources Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-2B1F86BA50EE",
+          "project": "Isabela Ground Mounted Solar PV Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "San Ildefonso Alternative Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-79992727AEE5",
+          "project": "Bulacan 2 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "San Jose Onshore Wind Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-6E72C95341CD",
+          "project": "San Jose Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sanchez Mira Wind Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-93B5809252A3",
+          "project": "Sanchez Mira Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sapang Balen Solar Sustainable Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-D215C7715A55",
+          "project": "Sapang Balen Solar 2 Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-16A94FE1EF2E",
+          "project": "Sapang Balen Solar 2 - North Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Scatec ASA",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-BESS-001",
+          "project": "Magat Battery Energy Storage System — Phase 1",
+          "role": "investor",
+          "source_url": "https://www.scatec.com/en/snap-eyes-80-mw-battery-energy-storage-capacity-by-2026-breaks-ground-on-2nd-facility/",
+          "source_date": "2025-02",
+          "status": "published_source",
+          "sector": "storage"
+        },
+        {
+          "project_id": "PH-BESS-002",
+          "project": "Magat Battery Energy Storage System — Phase 2",
+          "role": "investor",
+          "source_url": "https://www.scatec.com/en/scatec-jv-starts-commercial-operation-of-battery-system-in-the-philippines/",
+          "source_date": "2026-05-15",
+          "status": "published_source",
+          "sector": "storage"
+        },
+        {
+          "project_id": "PH-SOLAR-006",
+          "project": "Magat Reservoir Floating Solar Project",
+          "role": "investor",
+          "source_url": "https://www.scatec.com/en/scatec-jv-in-the-philippines-awarded-68-mw-floating-solar-project/",
+          "source_date": "2025-11-06",
+          "status": "published_source",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sea and Sierra Vista, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-68DD5ECB1CD4",
+          "project": "Aurora Solar Power Project (Costa Pacifica Resort Rooftop)",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sembrano Wind Power Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-80328050C11D",
+          "project": "Sembrano Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sinag Naraw Power Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-7BEDDDE935AE",
+          "project": "Floridablanca Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sindicatum C-Solar Power Inc. (SCSPI)",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-005",
+          "project": "Capas Solar Power Project",
+          "role": "owner",
+          "source_url": "https://www.pna.gov.ph/index.php/articles/1248830",
+          "source_date": "2025-04-26",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SM Mall of Asia（场地运营方，充电设施产权未确认）",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-EV-001",
+          "project": "Tesla Supercharging Station at SM Mall of Asia",
+          "role": "owner",
+          "source_url": "https://www.smprime.com/company_releases/sm-supermalls-and-tesla-launch-supercharging-station-at-sm-mall-of-asia/",
+          "source_date": "2025-04-15",
+          "status": "published_source",
+          "sector": "ev_charging"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SM Prime Holdings, Inc. / SM City Bacoor",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-ROOF-001",
+          "project": "SM City Bacoor Rooftop Solar PV",
+          "role": "owner",
+          "source_url": "https://www.smprime.com/latest_news/sm-taps-solar-power-for-mall-in-bacoor/",
+          "source_date": "2021",
+          "status": "published_source",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SN Aboitiz Power Group (SNAP)",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-BESS-002",
+          "project": "Magat Battery Energy Storage System — Phase 2",
+          "role": "owner",
+          "source_url": "https://www.scatec.com/en/scatec-jv-starts-commercial-operation-of-battery-system-in-the-philippines/",
+          "source_date": "2026-05-15",
+          "status": "published_source",
+          "sector": "storage"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SN Aboitiz Power Group / 相关JV（具体项目公司待核验）",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-006",
+          "project": "Magat Reservoir Floating Solar Project",
+          "role": "owner",
+          "source_url": "https://www.scatec.com/en/scatec-jv-in-the-philippines-awarded-68-mw-floating-solar-project/",
+          "source_date": "2025-11-06",
+          "status": "published_source",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SN Aboitiz Power-Magat, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-BESS-001",
+          "project": "Magat Battery Energy Storage System — Phase 1",
+          "role": "owner",
+          "source_url": "https://www.scatec.com/en/snap-eyes-80-mw-battery-energy-storage-capacity-by-2026-breaks-ground-on-2nd-facility/",
+          "source_date": "2025-02",
+          "status": "published_source",
+          "sector": "storage"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Solana Solar Zeta Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-CF8E26C187E3",
+          "project": "Ayala Malls Solenad Rooftop Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Solar Valley Energy Solutions Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-02B567D26AF0",
+          "project": "San Pablo Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Solarace1 Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-B0D57E08D658",
+          "project": "Alaminos Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SolarAce2 Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-65A27FC2BAD4",
+          "project": "SolarAce2 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SolarAce3 Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-4CF489130D5F",
+          "project": "SolarAce3 Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-46CB6ABB7514",
+          "project": "Cagayan 2 Solar Power Plant Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "South Luzon Energy Solutions Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-39D1695B815C",
+          "project": "Bagac Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SP New Energy Corporation (SPNEC)",
+      "roles": [
+        "investor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-004",
+          "project": "MTerra Solar（Terra Solar）",
+          "role": "investor",
+          "source_url": "https://www.meralco.com.ph/governance/annual-reports/2025/about-the-company",
+          "source_date": "2025年度报告",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "St. Paul Hospital Cavite, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-32CB2AD39C36",
+          "project": "St. Paul Hospital Solar Rooftop Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "St. Paul's Hospital of Iloilo",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-F2A526948616",
+          "project": "St. Paul's Hospital of Iloilo Solar PV Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sta. Ignacia Tarlac Solar Power Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-0F91D00C893F",
+          "project": "Sta. Ignacia Tarlac Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        },
+        {
+          "project_id": "DOE-SOLAR-624769970287",
+          "project": "Sta. Ignacia Tarlac Solar Power Project - Phase 2",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "STT GDC Philippines",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-001",
+          "project": "STT Fairview Data Center Campus",
+          "role": "owner",
+          "source_url": "https://www.globe.com.ph/about-us/newsroom/corporate/stt-gdc-ph-carlo-malana-silver-stevie-award",
+          "source_date": "2024-05",
+          "status": "published_source",
+          "sector": "smart_datacenter"
+        },
+        {
+          "project_id": "PH-DC-STT-CAVITE",
+          "project": "STT Cavite 1 Data Center",
+          "role": "owner",
+          "source_url": "https://www.sttelemediagdc.com/ph-en/newsroom/stt-cavite-1-achieves-tier-3-design-certification-uptime-institute",
+          "source_date": "企业公告（见原文）",
+          "status": "company_primary_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "SUMEC Complete Equipment and Engineering Co., Ltd.",
+      "roles": [
+        "contractor"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-001",
+          "project": "Laoag and Laoag 2 Solar Project",
+          "role": "contractor",
+          "source_url": "https://mirror.pia.gov.ph/news/2022/05/31/aboitiz-picks-epc-contractor-psinan-solar-project",
+          "source_date": "2022-05-31",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Sunpower Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-D51C7A568BBC",
+          "project": "5MWp Tabuk Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Superserve Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-495E48EC4D85",
+          "project": "San Jose City Town Mall Rooftop Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_rooftop"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Talugtug Renewables Inc",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-B22C2AF8ED22",
+          "project": "Talugtug Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Team (Philippines) Renewable Energy Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-BB1D506FABD2",
+          "project": "San Ildefonso Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Telos Energy Development Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-215CC5238FF8",
+          "project": "Telos Iba 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Tera Renewables 3 Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-726A655006DC",
+          "project": "Infanta 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Tera Renewables 4 Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-6F1A88981B25",
+          "project": "Infanta 2 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Tera Renewables 7 Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-CD130CA909E4",
+          "project": "Labrador 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Tera Renewables 9 Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-62196EE29B73",
+          "project": "Villasis-Malasiqui 1 Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Terra Solar Philippines, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-SOLAR-004",
+          "project": "MTerra Solar（Terra Solar）",
+          "role": "owner",
+          "source_url": "https://www.meralco.com.ph/governance/annual-reports/2025/about-the-company",
+          "source_date": "2025年度报告",
+          "status": "published_source",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "TOTALPower, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-54B2FC8810EC",
+          "project": "Ilocos Norte Onshore and Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Triconti Southwind Corporation",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-C8450726E87C",
+          "project": "Aparri Bay Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Tsuneishi Green Energy Phils. Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-OWN-7032BF8EF097",
+          "project": "TGE Solar Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.4%20Awarded%20Solar%20Own%20Use%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "energy_other"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Upgrade Energy Philippines, Inc.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-SOLAR-8F05743ACFF6",
+          "project": "Cabangan Solar Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.3%20Awarded%20Solar%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "solar_ground"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Vent Fort Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-78F2B316C7C0",
+          "project": "Ilocos Norte Offshore Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Vind Energy Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-23B87DA40236",
+          "project": "Cavite Offshore Wind Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "VITRO Inc. / ePLDT",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "PH-DC-NEW-VITRO-SR",
+          "project": "VITRO Santa Rosa (VSR) Data Center",
+          "role": "owner",
+          "source_url": "https://www.youtube.com/watch?v=MKpIzc30ADU",
+          "source_date": "企业公告（见原文）",
+          "status": "company_primary_source",
+          "sector": "smart_datacenter"
+        }
+      ],
+      "website": null
+    },
+    {
+      "name": "Zamba Star Wind Corp.",
+      "roles": [
+        "owner"
+      ],
+      "relationships": [
+        {
+          "project_id": "DOE-WIND-1405285DEA1D",
+          "project": "Castillejos Wind Power Project",
+          "role": "owner",
+          "source_url": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/a.9%20Awarded%20Wind%2030%20Sep%202026.pdf?prefix=dev/media",
+          "source_date": "2026-09-30",
+          "status": "official_doe_register",
+          "sector": "wind"
+        }
+      ],
+      "website": null
+    }
+  ]
+}

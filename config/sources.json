@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Discovery 01",
+    "query": "Philippines (solar farm OR photovoltaic)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 02",
+    "query": "Philippines (wind farm OR offshore wind)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 03",
+    "query": "Philippines (battery energy storage OR BESS)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 04",
+    "query": "Philippines (power transmission OR substation)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 05",
+    "query": "Philippines (data center OR hyperscale)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 06",
+    "query": "Philippines (fiber optic OR broadband)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 07",
+    "query": "Philippines (telecom OR 5G)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 08",
+    "query": "Philippines (ICT OR structured cabling OR ELV)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 09",
+    "query": "Philippines (EV charging)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 10",
+    "query": "Philippines (renewable energy tender OR EPC)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 11",
+    "query": "Philippines (data center construction OR contract)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 12",
+    "query": "Philippines (site:doe.gov.ph renewable energy)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 13",
+    "query": "Philippines (site:erc.gov.ph power)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 14",
+    "query": "Philippines (site:ngcp.ph transmission)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 15",
+    "query": "Philippines (site:dict.gov.ph broadband)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 16",
+    "query": "Philippines (site:ntc.gov.ph telecom)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 17",
+    "query": "Philippines (site:boi.gov.ph investment energy)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 18",
+    "query": "Philippines (site:peza.gov.ph data center)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 19",
+    "query": "Philippines (site:ppp.gov.ph infrastructure)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 20",
+    "query": "Philippines (site:pna.gov.ph renewable energy OR data center)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 21",
+    "query": "Philippines (site:edge.pse.com.ph solar OR power)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 22",
+    "query": "Philippines (site:philgeps.gov.ph fiber OR solar)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 23",
+    "query": "Philippines (site:emb.gov.ph solar OR wind)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 24",
+    "query": "Philippines (site:dpwh.gov.ph infrastructure ICT)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 25",
+    "query": "Philippines (site:pcab.construction.gov.ph contractor)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  },
+  {
+    "name": "Discovery 26",
+    "query": "Philippines (Philippines renewable energy OR ICT procurement)",
+    "enabled": true,
+    "mode": "google_news_rss",
+    "direct_integration": false
+  }
+]
