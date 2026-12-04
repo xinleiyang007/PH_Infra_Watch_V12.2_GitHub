@@ -1,13 +1,13 @@
 {
   "schema_version": "12.2",
-  "generated_at": "2026-12-04T08:56:41.993624+00:00",
+  "generated_at": "2026-12-04T23:15:44.132501+00:00",
   "run_status": "ok",
-  "last_success_at": "2026-12-04T08:56:41.993627+00:00",
+  "last_success_at": "2026-12-04T23:15:44.132503+00:00",
   "source_health": [
     {
       "source": "Discovery 01",
       "status": "ok",
-      "accepted": 46
+      "accepted": 43
     },
     {
       "source": "Discovery 02",
@@ -17,27 +17,27 @@
     {
       "source": "Discovery 03",
       "status": "ok",
-      "accepted": 22
+      "accepted": 43
     },
     {
       "source": "Discovery 04",
       "status": "ok",
-      "accepted": 37
+      "accepted": 41
     },
     {
       "source": "Discovery 05",
       "status": "ok",
-      "accepted": 16
+      "accepted": 27
     },
     {
       "source": "Discovery 06",
       "status": "ok",
-      "accepted": 6
+      "accepted": 7
     },
     {
       "source": "Discovery 07",
       "status": "ok",
-      "accepted": 40
+      "accepted": 41
     },
     {
       "source": "Discovery 08",
@@ -47,27 +47,27 @@
     {
       "source": "Discovery 09",
       "status": "ok",
-      "accepted": 11
+      "accepted": 13
     },
     {
       "source": "Discovery 10",
       "status": "ok",
-      "accepted": 13
+      "accepted": 14
     },
     {
       "source": "Discovery 11",
       "status": "ok",
-      "accepted": 41
+      "accepted": 40
     },
     {
       "source": "Discovery 12",
       "status": "ok",
-      "accepted": 5
+      "accepted": 4
     },
     {
       "source": "Discovery 13",
       "status": "ok",
-      "accepted": 2
+      "accepted": 1
     },
     {
       "source": "Discovery 14",
@@ -102,7 +102,7 @@
     {
       "source": "Discovery 20",
       "status": "ok",
-      "accepted": 6
+      "accepted": 4
     },
     {
       "source": "Discovery 21",
@@ -132,10 +132,321 @@
     {
       "source": "Discovery 26",
       "status": "ok",
-      "accepted": 30
+      "accepted": 31
     }
   ],
   "items": [
+    {
+      "id": "22897e50aea8a06825bf8005",
+      "title": "Offshore Wind Projects Face New England Winter Test as Philippines Builds Port - gadget.qoo10.co.id",
+      "title_zh": null,
+      "summary": "Offshore Wind Projects Face New England Winter Test as Philippines Builds Port gadget.qoo10.co.id",
+      "source": "gadget.qoo10.co.id",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZC1kaUlfMzl2M2hzYzcyclNrQzlZR1luR1liNEhfcWhnOExGVTFZVUdGWFd3TDlXMWJRZ05vSFBsY2NvbkVOSUJkMk5iMlJiTUZxYnoxalBCaElnQmNwM19HSzZYX2ZzanJaTHRoTHIyMk5kWTRYTjAxZGNoQ0lQWEhkcC1QNng1U0t4R0U2Mi10SWZs?oc=5",
+      "published_at": "2026-12-04T22:08:27+00:00",
+      "collected_at": "2026-12-04T23:15:36.644549+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8f10bb392a3a778d7712bfbd",
+      "title": "Offshore Wind Expands as New England Tests Reliability and Philippines Builds Port - cwibc.co.id",
+      "title_zh": null,
+      "summary": "Offshore Wind Expands as New England Tests Reliability and Philippines Builds Port cwibc.co.id",
+      "source": "cwibc.co.id",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uVldHVjZrVWVWajJIeFRRcUxiZzhrd3FUQkdfWkM2QkhmbHpCX043MTVmeDl3Skg3TU9YUVpXMEtyMlducWp0UTBIckVXdFNIR1VXU3JCUHFOVWNNc1ZSSGFJOA?oc=5",
+      "published_at": "2026-12-04T21:58:00+00:00",
+      "collected_at": "2026-12-04T23:15:36.642411+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "3a385219302bedfb39f00046",
+      "title": "Offshore Wind Projects Expand Across New England and Philippines - Demokratis.co.id",
+      "title_zh": null,
+      "summary": "Offshore Wind Projects Expand Across New England and Philippines Demokratis.co.id",
+      "source": "Demokratis.co.id",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SX3BGWnVSWWtudWpTM3NzNWhoLXNWeGJ6N0lSZDllcHZ0WjcybDAzQm9HTHFCd0VZT3B0VnNmdVlOSlY0NDdZQmhPaURvRE9GaXJfV3VQVTdBQkRGeElXMnhYV3p0WENFRnZINw?oc=5",
+      "published_at": "2026-12-04T21:57:00+00:00",
+      "collected_at": "2026-12-04T23:15:36.643167+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "43f796a5936d5cf86a86e394",
+      "title": "Offshore Wind Projects Expand Across New England and Philippines - SuaraGarut.ID",
+      "title_zh": null,
+      "summary": "Offshore Wind Projects Expand Across New England and Philippines SuaraGarut.ID",
+      "source": "SuaraGarut.ID",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NYmhiUXdwbk1CNzlJdTJWczNNaEZaZ1FNM3BOci1kazFscERLM19wZGtvLUpjWmw0TE92Sm1EZFVIMVhuN3NRWnVMVGJ4TnU4LVFCRDl5UVZJX2oyNEZxQ1VKSkgyQQ?oc=5",
+      "published_at": "2026-12-04T21:55:00+00:00",
+      "collected_at": "2026-12-04T23:15:36.644688+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "23ad27c8d9dca3a1ecd0e2ae",
+      "title": "Philippine Ports Authority begins construction of offshore wind port - TGS 4C Offshore",
+      "title_zh": null,
+      "summary": "Philippine Ports Authority begins construction of offshore wind port TGS 4C Offshore",
+      "source": "TGS 4C Offshore",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYjdfYXM2a3hqdk9uMGdmNXBQTXlJSXc2SmJEOWR3QjZRTy16WTl4RnpCUUU0cTlFTUMwY1o1eTR0SlNQTEZNYWNBZVdGVFFjTGw1aDU2LV84SDBfcGxfa21sU2Y1U29SY2g1ZGVyR3Q2NkV0UHVQTnVpb3ZfS2V3Nm5WYnZuTWdJYXhSbnVLZm1tTEFJRE9QMTRmVWFNYUg3Y29jbFNwNjcyUWRsYlE?oc=5",
+      "published_at": "2026-12-04T15:11:47+00:00",
+      "collected_at": "2026-12-02T03:00:48.140392+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "03c7802b5948251f431c4793",
+      "title": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia - Construction World",
+      "title_zh": null,
+      "summary": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia Construction World",
+      "source": "Construction World",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUI3TV82OTB6S0lKempvZy1hdENHam9yMWdCb0lKTWhXXzlMbkFmR2JDMkN1bVBvSFV5Q3hVaTEwQU5DQ013emNTTkVpaC02NUtfQ3FKbHFHQkZBbURRUHhnME5SajBNT09oaDRleG4tT0MxcmJnbHNvUml2R2RtUXpyVkZmYzFQOTYwTDVZUzI3ZG9oc05lZEVKeW1RaWwzT21GdGVaODQzTWV3VmxlV1FONldBOEJxZDVna1VKbFNWM0ZnWklEOWRFcnlnNkstOGFvWWNCZGgyVVJZdXFobjhTVHowdw?oc=5",
+      "published_at": "2026-12-04T12:58:37+00:00",
+      "collected_at": "2026-12-04T08:56:34.967909+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "59f589ebe8ab0c21b3db3dfd",
+      "title": "Philippines Begins Building Its First Offshore Wind Port In Camarines Norte - Marine Insight",
+      "title_zh": null,
+      "summary": "Philippines Begins Building Its First Offshore Wind Port In Camarines Norte Marine Insight",
+      "source": "Marine Insight",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53QU1JTzFWSXhvN0NxRndVNGNteDJWd2NCN3VScVRLR0dWa0M3TVBja3VhQWhqQ29FQXozZjZINnF0SkJvMUxNZkxHakRlSE02S3JVckRlNTBoNnVpeE1HZlU4bDBGX0dtMmNPaVF0T1VzWndjQUxlNnFvdw?oc=5",
+      "published_at": "2026-12-04T12:32:38+00:00",
+      "collected_at": "2026-12-04T23:15:36.632940+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "6afe28b9e1f1ecfb0c13dc75",
+      "title": "Philippines Broadband Market Enters New Competitive Phase - Telecom Review Asia",
+      "title_zh": null,
+      "summary": "Philippines Broadband Market Enters New Competitive Phase Telecom Review Asia",
+      "source": "Telecom Review Asia",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFZpODJTRWhRRU9sMlR3Vl9seTdkUVJhdWYtbEJtSkV1MjBMWjdqRVFZY0RaYTFOZUluMFFoUy1tSzBaamcxWVBIS3VuM2hYVy14LVVjcjFMNUxVWVJlU0ZqUHFEU0NWRS1JbkZySzVlQkJobXN4dDdlcjlXcmZUZFZrbUkyR1ZqQnVEX2RJb1JPR0Q1blU0VDB2OVR1QUpBVFVpcEg2T09ZLWpPNmZjTGV2NmNVT2FqblFBR1pn?oc=5",
+      "published_at": "2026-12-04T12:32:03+00:00",
+      "collected_at": "2026-12-04T23:15:38.340815+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "a85b031ba3f8dbfb5ea193af",
+      "title": "Dumaguete firm eyes P1-M annual savings from solar power By Mary Judaline Flores Partlow DUMAGUETE CITY – Perpetual Help Community Capital, Inc. (PHCCI Capital) expects to save more than PHP1 million annually in electricity costs following the inst - Facebook",
+      "title_zh": null,
+      "summary": "Dumaguete firm eyes P1-M annual savings from solar power By Mary Judaline Flores Partlow DUMAGUETE CITY – Perpetual Help Community Capital, Inc. (PHCCI Capital) expects to save more than PHP1 million annually in electricity costs following the inst Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTdSU0xVOXhGT29PQUJ5dEJHb0J3eFY0aGZNN2wtUWxlcTNEakJWUWlJRVZIb3dGRUo2ck5Ed09tRElIOWhoZzlWR0NjaExMdmdwREgtRDRlV1pacngzM0F3UlpXMUxsSHJGM05aVkdVT3NmejRHdGk4cklBN282SWN5V2xIQTAzXzhtbEJKZmlQRDBlUkt1WVZIX2VxanZ5dmxrWkNSYUhPWjAwSVg5cExqRXZqQ2prTWkzVFhVSEV1SC1oUkg4N0hKSnZ2eU9oTVV4aQ?oc=5",
+      "published_at": "2026-12-04T12:00:24+00:00",
+      "collected_at": "2026-12-04T23:15:36.169511+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e018578586600e0d478cd4df",
+      "title": "Dumaguete firm eyes P1-M annual savings from solar power By Mary Judaline Flores Partlow DUMAGUETE CITY – Perpetual Help Community Capital, Inc. (PHCCI Capital) expects to save more than PHP1 million annually in electricity costs following the installation of a 69-kilowatt (kW) solar power system at the roof deck of its eight-story building here. The solar power system was inaugurated on Friday, marking the company's shift toward renewable energy. “The idea and planning of putting up this solarization project is only to mitigate or reduce the expenses and secondly is to address or reduce the so-called problem of greenhouse gas emission,” PHCCI Capital board chair Leovigildo Elmaco said. Elmaco said the planning, procurement, documentation, construction, testing and commissioning took 45 days. He said the company decided to invest in solar energy to reduce its electricity expenses amid rising power costs and the country's continuing energy concerns. Elmaco also cited increases in - Facebook",
+      "title_zh": null,
+      "summary": "Dumaguete firm eyes P1-M annual savings from solar power By Mary Judaline Flores Partlow DUMAGUETE CITY – Perpetual Help Community Capital, Inc. (PHCCI Capital) expects to save more than PHP1 million annually in electricity costs following the installation of a 69-kilowatt (kW) solar power system at the roof deck of its eight-story building here. The solar power system was inaugurated on Friday, marking the company's shift toward renewable energy. “The idea and planning of putting up this solarization project is only to mitigate or reduce the expenses and secondly is to address or reduce the so-called problem of greenhouse gas emission,” PHCCI Capital board chair Leovigildo Elmaco said. Elmaco said the planning, procurement, documentation, construction, testing and commissioning took 45 days. He said the company decided to invest in solar energy to reduce its electricity expenses amid rising power costs and the country's continuing energy concerns. Elmaco also cited increases in Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 26",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTdSU0xVOXhGT29PQUJ5dEJHb0J3eFY0aGZNN2wtUWxlcTNEakJWUWlJRVZIb3dGRUo2ck5Ed09tRElIOWhoZzlWR0NjaExMdmdwREgtRDRlV1pacngzM0F3UlpXMUxsSHJGM05aVkdVT3NmejRHdGk4cklBN282SWN5V2xIQTAzXzhtbEJKZmlQRDBlUkt1WVZIX2VxanZ5dmxrWkNSYUhPWjAwSVg5cExqRXZqQ2prTWkzVFhVSEV1SC1oUkg4N0hKSnZ2eU9oTVV4aQ?oc=5",
+      "published_at": "2026-12-04T12:00:24+00:00",
+      "collected_at": "2026-12-04T23:15:44.129586+00:00",
+      "sectors": [
+        "solar",
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2cdca9aaa748fa12aa0d2c15",
+      "title": "Vivo V80 FE 5G India Launch Timeline Surfaces Online - TelecomTalk",
+      "title_zh": null,
+      "summary": "Vivo V80 FE 5G India Launch Timeline Surfaces Online TelecomTalk",
+      "source": "TelecomTalk",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBraGVLX2o0YU1zMHcyUG1JcjNLUFlkMG1BX2kzUzdDSVBiWGIwQURVZnVKZ3kwbEktcEt2SzlYQlE1cGpCSXZxTkh2d2VPMm9RRlU3ZVR2V2RmVlFueXpEcVVaaXhKRTFkTzB6Wm1QTTRnS3htLTQ0LTBB?oc=5",
+      "published_at": "2026-12-04T10:35:26+00:00",
+      "collected_at": "2026-12-04T23:15:38.772257+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8e4f449fe9d06174af1dd8eb",
+      "title": "7-Eleven opens its 5,000th store in Cebu with solar power, EV charging, and a Cafe Reserve - astig.ph",
+      "title_zh": null,
+      "summary": "7-Eleven opens its 5,000th store in Cebu with solar power, EV charging, and a Cafe Reserve astig.ph",
+      "source": "astig.ph",
+      "source_group": "Discovery 09",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNa2RKQmczck95QVd1RmZUeW5QX2JQUjgtZEstSkFacmRoSmVwdmxnLWZUaG56U014UE5Sa25QbHpucFRaYXNrV0tFcGE4Tm56TU9iOHFSNmtYcFhWd0Izc1ktVk0xYmhMZVNoTFY2bnF4TFk1d243OVllNTZNQQ?oc=5",
+      "published_at": "2026-12-04T10:17:59+00:00",
+      "collected_at": "2026-12-04T23:15:39.325320+00:00",
+      "sectors": [
+        "solar",
+        "ev"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e9afc04d21b65b3a2cc84442",
+      "title": "One Meralco Foundation brings solar power to two off-grid schools in Tawi-Tawi - Power Philippines",
+      "title_zh": null,
+      "summary": "One Meralco Foundation brings solar power to two off-grid schools in Tawi-Tawi Power Philippines",
+      "source": "Power Philippines",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNEVhVFRfVVpydTdObGRZWm5JcGExME5Kdi02QVpBTTNCODBVWUtjSDcxQmkyaG04LXhGY21idU0wVHM2R0oteV9yQUJVYzJPQk9IZXl5RmN2eFl4M29IVTJ6NlVKS254SlRoYXJqR1dhUzB3Um9xZy1Sc3Y3MV9ORnJBY2N1SHY5VlpqMzlpSVo1dGZkNGZNMDdkT1hRWXczcVgzWUdTU2JhMGlp?oc=5",
+      "published_at": "2026-12-04T08:56:12+00:00",
+      "collected_at": "2026-12-04T23:15:36.168607+00:00",
+      "sectors": [
+        "solar",
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "01fa05358097958116360d07",
+      "title": "DOE expands solar installer registry, sets mandatory registration by June 2027 - Power Philippines",
+      "title_zh": null,
+      "summary": "DOE expands solar installer registry, sets mandatory registration by June 2027 Power Philippines",
+      "source": "Power Philippines",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNkVlWmhxejRVYmdBVWNINm1mVW5CdURCUEh1QlcweUdxUE1Fci1rNmIzcXdZbDVZTkRUQ2Q3YzR2Si1kQWdXWTZPdTVSRlV4MVU2dFF3SlpNa09JRUtaN1FBcXpYa2hTU2lmdGZIb29MOWMyaXhGVVhKWjNyYy1XOFk0SUI4czFIdEhuNmQycml1V1M3UjR4MC1Kd0F6d1JHVG5CbW1Bb01RVVE?oc=5",
+      "published_at": "2026-12-04T08:44:13+00:00",
+      "collected_at": "2026-12-04T23:15:36.166819+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
     {
       "id": "e4bea3e4bf7326f636b8bdb5",
       "title": "UnionBank extends funding for 25-MWp Philippine solar project - Renewables Now",
@@ -166,7 +477,7 @@
       "source": "Philippine News Agency",
       "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ2I0Xy15VFJyY25leldrUzR0UjlVQVNEbDU1NUFtZWw0aXhxOFd1U1FvbjBNNnl2Qm90Y005d0xxRTBSQnYtdWlvaU93MHpaNU1WLUF1VEtnc2hQcnZmSjVMV0RjM2Q2cUg3LTlmblZtQmFlTVBRNmZIS0xoYXU1Nm1PeVFKQjFjMmtSajdpSzZLM0htOWFlTA?oc=5",
-      "published_at": "2026-12-04T07:28:00+00:00",
+      "published_at": "2026-12-04T07:32:19+00:00",
       "collected_at": "2026-12-04T08:56:34.952240+00:00",
       "sectors": [
         "solar"
@@ -212,28 +523,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNTNWNTVxODRSa0FRYVFYSmpQaDhTUTVDNTVOM01jaVR1dk4zX2swYjNQWWVaNmRwRS02VzB6c1ZlNkpRalRfazlJc0FJR2dHVFQ3dS1KRWxZRXAxWVJDRHZUX0czcHJacDRfRENzT1UyaXlxMV9EbUo3QXo2SE1IWGVvOGU2RkExNzNuNHQ2SENJajJMYVZ0SWo4VXZCa3NZ?oc=5",
       "published_at": "2026-12-04T05:43:10+00:00",
       "collected_at": "2026-12-04T08:56:38.740601+00:00",
-      "sectors": [
-        "solar"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
-      "id": "03c7802b5948251f431c4793",
-      "title": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia - Construction World",
-      "title_zh": null,
-      "summary": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia Construction World",
-      "source": "Construction World",
-      "source_group": "Discovery 10",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUI3TV82OTB6S0lKempvZy1hdENHam9yMWdCb0lKTWhXXzlMbkFmR2JDMkN1bVBvSFV5Q3hVaTEwQU5DQ013emNTTkVpaC02NUtfQ3FKbHFHQkZBbURRUHhnME5SajBNT09oaDRleG4tT0MxcmJnbHNvUml2R2RtUXpyVkZmYzFQOTYwTDVZUzI3ZG9oc05lZEVKeW1RaWwzT21GdGVaODQzTWV3VmxlV1FONldBOEJxZDVna1VKbFNWM0ZnWklEOWRFcnlnNkstOGFvWWNCZGgyVVJZdXFobjhTVHowdw?oc=5",
-      "published_at": "2026-12-04T05:15:53+00:00",
-      "collected_at": "2026-12-04T08:56:34.967909+00:00",
       "sectors": [
         "solar"
       ],
@@ -584,7 +873,7 @@
       "title_zh": null,
       "summary": "The Energy Regulatory Commission issued the Philippines’ first comprehensive energy storage rules on Dec. 1, 2026, allowing the National Grid Corporation of the Philippines to use its own batteries as a last resort to cover up to 10% of any reserve requirement in a grid. Link to the full story in comment section. Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFgzV2hSSXNJeVBZVlM2OHFBNThBWkNwZDN3S0taUVhWNGdsSExBSE42NG5weHBmcTFub1p1eXM5Z2ZKOE5qbDRNQWlQYmp0VEhoLURJWEFoQzJlSzJYcXM0M2xZbFVjd0k3QUtrVmhjcUp3dHFvYkZ2cktnTWwyU2ZfR2dpRXg5MndMVzh2QTFnSGdfYU1adHVra29FZ0Z0R1Q4cWhhYmJzVzhaVTl5QnVkRVd5UXlFcXdpcm56VkFNT3VHX2hHYXY4RWh4WHBkcHZqbV9zcW4wcnU2eFI0?oc=5",
       "published_at": "2026-12-03T08:30:09+00:00",
       "collected_at": "2026-12-03T10:14:33.419435+00:00",
@@ -607,7 +896,7 @@
       "title_zh": null,
       "summary": "The Energy Regulatory Commission issued the Philippines’ first comprehensive energy storage rules on Dec. 1, 2026, allowing the National Grid Corporation of the Philippines to use its own batteries as a last resort to cover up to 10% of any reserve requireme Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFgzV2hSSXNJeVBZVlM2OHFBNThBWkNwZDN3S0taUVhWNGdsSExBSE42NG5weHBmcTFub1p1eXM5Z2ZKOE5qbDRNQWlQYmp0VEhoLURJWEFoQzJlSzJYcXM0M2xZbFVjd0k3QUtrVmhjcUp3dHFvYkZ2cktnTWwyU2ZfR2dpRXg5MndMVzh2QTFnSGdfYU1adHVra29FZ0Z0R1Q4cWhhYmJzVzhaVTl5QnVkRVd5UXlFcXdpcm56VkFNT3VHX2hHYXY4RWh4WHBkcHZqbV9zcW4wcnU2eFI0?oc=5",
       "published_at": "2026-12-03T08:30:09+00:00",
       "collected_at": "2026-12-03T10:14:33.785544+00:00",
@@ -867,6 +1156,28 @@
       "verified": false
     },
     {
+      "id": "b97f72ebc8ba223eafa5be3e",
+      "title": "Best portable power stations of 2026: Reliable off-grid power for camping and home backup - TechRadar",
+      "title_zh": null,
+      "summary": "Best portable power stations of 2026: Reliable off-grid power for camping and home backup TechRadar",
+      "source": "TechRadar",
+      "source_group": "Discovery 09",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrVGR3bHd1ZFdCOVFSVmpGVHRKeThZT29yZTJoQlBEeEpYaDdPcWpXM2dabWFkN2N6S3pDQ0Y4NVlnb3kxWVVhT3IzRVlvNVJPYllnQW5GdEhzY1dMWFkzdU50aXk?oc=5",
+      "published_at": "2026-12-02T13:44:15+00:00",
+      "collected_at": "2026-12-04T23:15:39.324839+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "7519b571a68708294dfbd595",
       "title": "ERC clears NGCP ownership of battery energy storage systems - BusinessWorld Online",
       "title_zh": null,
@@ -988,6 +1299,28 @@
       "collected_at": "2026-12-03T10:14:36.469084+00:00",
       "sectors": [
         "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "18816bef60657522f2ee678e",
+      "title": "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm - Marine Technology News",
+      "title_zh": null,
+      "summary": "DEME Starts Cable Laying Ops at OranjeWind Offshore Wind Farm Marine Technology News",
+      "source": "Marine Technology News",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ3I5aDEyUXE2NFdKQ2NPN3pHMDF3ZFVJbU1yM3VBNWsyODZqRkItS1ExZWN3dXRLRTh6d21OZWVnZldYSWNWTEoycURYaG5NYnB6QUNybGlOcGlJQ0Z4Mk1BdUhoYUN6Y0k1YjF2WDVMd0Rxb1Q1eWNMVEROdGh6NVZRdWNRUQ?oc=5",
+      "published_at": "2026-12-02T12:13:22+00:00",
+      "collected_at": "2026-12-04T23:15:36.642859+00:00",
+      "sectors": [
+        "wind"
       ],
       "stage": "unknown",
       "roles": [
@@ -1502,34 +1835,12 @@
       "title_zh": null,
       "summary": "MGEN Invests P92.4M in Community Development to Boost Solar Expansion in Bulacan and Nueva Ecija Daily Tribune",
       "source": "Daily Tribune",
-      "source_group": "Discovery 01",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQlU5LUptYzVpYzdRUGI5aVhSUlBSOGVjUk1zTUtxaFlOcm9nOEsySWJzMkZYWHByWUFUcGpQR045YWdOdFlRVUhBeWhzTC05V2dWNEVDdVVrcWtYMkw4TklOa0VlakFCb192LXkwanVWcWdqeVBjekx5V0xzSExVQ2VfWnZLM25GWUV4ZktsYnRTRE1GWEtmMldR?oc=5",
       "published_at": "2026-12-01T12:44:10+00:00",
       "collected_at": "2026-12-02T03:00:47.559933+00:00",
       "sectors": [
         "solar"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
-      "id": "23ad27c8d9dca3a1ecd0e2ae",
-      "title": "Philippine Ports Authority begins construction of offshore wind port - TGS 4C Offshore",
-      "title_zh": null,
-      "summary": "Philippine Ports Authority begins construction of offshore wind port TGS 4C Offshore",
-      "source": "TGS 4C Offshore",
-      "source_group": "Discovery 02",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYjdfYXM2a3hqdk9uMGdmNXBQTXlJSXc2SmJEOWR3QjZRTy16WTl4RnpCUUU0cTlFTUMwY1o1eTR0SlNQTEZNYWNBZVdGVFFjTGw1aDU2LV84SDBfcGxfa21sU2Y1U29SY2g1ZGVyR3Q2NkV0UHVQTnVpb3ZfS2V3Nm5WYnZuTWdJYXhSbnVLZm1tTEFJRE9QMTRmVWFNYUg3Y29jbFNwNjcyUWRsYlE?oc=5",
-      "published_at": "2026-12-01T11:52:01+00:00",
-      "collected_at": "2026-12-02T03:00:48.140392+00:00",
-      "sectors": [
-        "wind"
       ],
       "stage": "unknown",
       "roles": [
@@ -2213,6 +2524,30 @@
       "verified": false
     },
     {
+      "id": "8dcc28a11629f33b8703a85a",
+      "title": "Feasibility study ongoing for Batangas port designated to serve offshore wind industry - BusinessWorld",
+      "title_zh": null,
+      "summary": "Feasibility study ongoing for Batangas port designated to serve offshore wind industry BusinessWorld",
+      "source": "BusinessWorld",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGFXSXZ1ZDBPU1pGR3RuRnpzSElEX3BHVTJQVjRGZ2ZFVVEtX1lhZ2JSNUJhWk96c25mSVIwbUl2WXlfLUxYUXd3Q1hvaVdiN2dxYnI0ZmtXcmswcnZNdE1BRnZTNXE1RmktSzlNWG0xWndETFdHa19fa2JMbUhTMTBPc0ZUUDBzRjdHZW1DVHZPOWlCS3ZoTkFUZjdiOGVhWmtRMWhVVm8ydDVYSW5ROHRPQU9tMXZRYlpjUzBEX1NUTEFNQTNKR1I2YU05bklwNUpiYg?oc=5",
+      "published_at": "2026-11-30T11:51:44+00:00",
+      "collected_at": "2026-12-04T23:15:36.637860+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "design",
+      "roles": [
+        "consultant",
+        "epc",
+        "manufacturer",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "d64c7dccbb58d1c4c0535a9c",
       "title": "ib vogt inks loan for Philippine 290-MWp solar, BESS project - report - Renewables Now",
       "title_zh": null,
@@ -2285,7 +2620,7 @@
       "title_zh": null,
       "summary": "VinEnergo breaks ground on 126MWp Philippines solar project PV Tech",
       "source": "PV Tech",
-      "source_group": "Discovery 10",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaHYtMnkyZ1h6MjF5aWx2b3ZEYUJEbjZPX003WWdBbEtkYXROQ09FNGt3Sm1uc2tYdzZjUnM4eEVqQTN3Rk9Gc29ScnJPdWgteTJHUVY1UW1XcmhVSUtTZmpyUGFpWERjdkl3MUotazBqZVpyUXQ4X1Jhd19qdGZvSDF3OUFoYkU?oc=5",
       "published_at": "2026-11-30T10:29:29+00:00",
       "collected_at": "2026-12-02T03:00:51.562366+00:00",
@@ -2715,7 +3050,7 @@
       "title_zh": null,
       "summary": "Grid Deficits Restrict Philippine Clean Energy Transition Despite Rapid Capital Inflows Bioengineer.org",
       "source": "Bioengineer.org",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 04",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRnFvTFRIUHRScy1Qa0h0cjdjWDhPMUJnZC1XMGVwVV9wcjhaYW5tZUxjZG9SYWZ1RXdMNWdsWExsOGdzNlRFc3BtTFFYcWkzaGtfZ2syNEY4OUE2SjBCZGhoc0hPMlY4ejYtUUlWLVI4NnBIVzMtS3dvVTRHV21yb2cwekx1am1XTEdYVFd0SlpsdWtxMjlvMXBwUDRrTEtGTmxvbXVkNjctRjlUSjRneWR3?oc=5",
       "published_at": "2026-11-29T10:33:51+00:00",
       "collected_at": "2026-12-02T03:00:49.219933+00:00",
@@ -3665,6 +4000,50 @@
       "verified": false
     },
     {
+      "id": "43122b08572ba79e42eb5ced",
+      "title": "TECNO Camon Slim 5G brings ultra-slim design, powerful imaging and practical AI to Filipino consumers - Philstar.com",
+      "title_zh": null,
+      "summary": "TECNO Camon Slim 5G brings ultra-slim design, powerful imaging and practical AI to Filipino consumers Philstar.com",
+      "source": "Philstar.com",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORXBzWWRITHpFQkZGYTYtOEtybWhDZkJMZG92NllKMEVLb2JlTWZ5UFVFTVdQOVhvNzJrR3V2OUFSeDlWYWx5TG5ETkNRUGgzZTl0Nm9pajd1c2dTUm5DalNJeUdWUG9wajlkeDhjNWk1MWdIVU51MFgyb2ZYUkxtR3lqNGpoTVdHam5GLTJkTDFyVmFqWDNBQTdEM1ZubUJFaFZsV2xyNEJaQmlabTNxMTNjenp3MHlPZjlCTWRwdm5HZWctREF6WWdLZUJ1UHBHdnNzSFRlZkl4Y2VJUEtyME9YbkJneEF0RjFDRlo4TFjSAfcBQVVfeXFMUGhCZlZYZ2wwUk81Qko2NzlCcklDUXRSRjhyaWItSkxxZjBnY01JRmtudTJvTGV3OUJ2dHE5Qjk2SjNxYXBlMWN2WXBmQ05XUmg2d3Z0NXBtSlJGTkl6RnFJT2hzTjlFOVRBeFYxV3c3N2dVMFI5ZGQxTGxkV0cxVTE2VlQyR2dqY0JmOHhWRHlzUWoxYVJIRmFPdDhkbEEyWkxWd1VhYmVQUGpWSnU3TXU4bXJmdzRTN3p1MUIxbllqUzFxV1ZidnBXYW5iM1FEUEwtWWVoOEtkN0VWYVl0bDRzUkdpVXk4bEdQbklreU4yMHRWdV85TQ?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "collected_at": "2026-12-03T10:14:35.056971+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "aadf0dc99fd85dfcbc8b8587",
+      "title": "vivo V80 5G Review - YugaTech",
+      "title_zh": null,
+      "summary": "vivo V80 5G Review YugaTech",
+      "source": "YugaTech",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UmNwbU5sOExxdlZaZ2pacHhMT2xlVWFGWW5YeEtFVXNleEw3RDM1c0lyVWVFeHhXVEdLbmZ0eWtqM2hIY1hJVW0tWWx6ZS1vVHlrLVU0Qmw1UTM0QUdHcVYwR04wNHl2LTZj?oc=5",
+      "published_at": "2026-11-26T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:00:50.405608+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "0406ee08f2a776e87d78e548",
       "title": "Industrial Technology Research Institute Renews OREC Pact Through 2031, Aims to Lead Asia-Pacific Push into Floating Offshore Wind and AI-Powered O&M - BigGo Finance",
       "title_zh": null,
@@ -3775,28 +4154,6 @@
       "verified": false
     },
     {
-      "id": "43122b08572ba79e42eb5ced",
-      "title": "TECNO Camon Slim 5G brings ultra-slim design, powerful imaging and practical AI to Filipino consumers - Philstar.com",
-      "title_zh": null,
-      "summary": "TECNO Camon Slim 5G brings ultra-slim design, powerful imaging and practical AI to Filipino consumers Philstar.com",
-      "source": "Philstar.com",
-      "source_group": "Discovery 07",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxORXBzWWRITHpFQkZGYTYtOEtybWhDZkJMZG92NllKMEVLb2JlTWZ5UFVFTVdQOVhvNzJrR3V2OUFSeDlWYWx5TG5ETkNRUGgzZTl0Nm9pajd1c2dTUm5DalNJeUdWUG9wajlkeDhjNWk1MWdIVU51MFgyb2ZYUkxtR3lqNGpoTVdHam5GLTJkTDFyVmFqWDNBQTdEM1ZubUJFaFZsV2xyNEJaQmlabTNxMTNjenp3MHlPZjlCTWRwdm5HZWctREF6WWdLZUJ1UHBHdnNzSFRlZkl4Y2VJUEtyME9YbkJneEF0RjFDRlo4TFjSAfcBQVVfeXFMUGhCZlZYZ2wwUk81Qko2NzlCcklDUXRSRjhyaWItSkxxZjBnY01JRmtudTJvTGV3OUJ2dHE5Qjk2SjNxYXBlMWN2WXBmQ05XUmg2d3Z0NXBtSlJGTkl6RnFJT2hzTjlFOVRBeFYxV3c3N2dVMFI5ZGQxTGxkV0cxVTE2VlQyR2dqY0JmOHhWRHlzUWoxYVJIRmFPdDhkbEEyWkxWd1VhYmVQUGpWSnU3TXU4bXJmdzRTN3p1MUIxbllqUzFxV1ZidnBXYW5iM1FEUEwtWWVoOEtkN0VWYVl0bDRzUkdpVXk4bEdQbklreU4yMHRWdV85TQ?oc=5",
-      "published_at": "2026-11-26T01:35:00+00:00",
-      "collected_at": "2026-12-03T10:14:35.056971+00:00",
-      "sectors": [
-        "fiber"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
       "id": "5c893e98b2a7007d8cfe786a",
       "title": "US clears SpaceX to launch up to 1M orbital data center satellites - Inquirer.net",
       "title_zh": null,
@@ -3852,28 +4209,6 @@
       "collected_at": "2026-12-02T03:00:49.207107+00:00",
       "sectors": [
         "power"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
-      "id": "aadf0dc99fd85dfcbc8b8587",
-      "title": "vivo V80 5G Review - YugaTech",
-      "title_zh": null,
-      "summary": "vivo V80 5G Review YugaTech",
-      "source": "YugaTech",
-      "source_group": "Discovery 07",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UmNwbU5sOExxdlZaZ2pacHhMT2xlVWFGWW5YeEtFVXNleEw3RDM1c0lyVWVFeHhXVEdLbmZ0eWtqM2hIY1hJVW0tWWx6ZS1vVHlrLVU0Qmw1UTM0QUdHcVYwR04wNHl2LTZj?oc=5",
-      "published_at": "2026-11-25T16:46:09+00:00",
-      "collected_at": "2026-12-02T03:00:50.405608+00:00",
-      "sectors": [
-        "fiber"
       ],
       "stage": "unknown",
       "roles": [
@@ -4020,6 +4355,28 @@
       "verified": false
     },
     {
+      "id": "e51ed2bc885849a3380178b0",
+      "title": "Delta Electronics Highlights Its Future-Ready AI Containerized Data Center, Industrial Automation and Energy Infrastructure Solutions at IIEE Expo 2026 in the Philippines - PR Newswire APAC - PR Newswire Asia",
+      "title_zh": null,
+      "summary": "Delta Electronics Highlights Its Future-Ready AI Containerized Data Center, Industrial Automation and Energy Infrastructure Solutions at IIEE Expo 2026 in the Philippines - PR Newswire APAC PR Newswire Asia",
+      "source": "PR Newswire Asia",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUW5PdTVzYTR4aFpDUmFWUlpzblhIbWRLRy1EZXRVdXR3SVp6ZmhwZ3I3azNJeDZLWFcyU2pjM25RWEo1Y3hjcUNFV0ZtOURDVkIzRGdMelpZZHVKbHdKNHRlZ1ZTRHJFWnNKTWpoUWpVUUhZVWtMcnIwYUg2STF3T2M3aHB3TlZEY1lXWFJmOTM3Y25GREticnRack1LODg5ZVhyYzRhN0hjdWhONW5jNWh3cUhRbzVRdEpkbTBfVm5ta2dBaGhtaS1QTnJGR1dTZ2pDNkxNZWtySnBOV0kyd1JLYV9DVDlqQndVbVFoUjJnX3RwYmhkaU1nVTlORDdNdGppY3o2bnNNNFlac2pfb0s4WUUza3RVZWlldGpvRmVXVFEtSXVrbGNHOHVfd3ROYlRuVW9MNFNRSDBrbVluVg?oc=5",
+      "published_at": "2026-11-25T08:59:00+00:00",
+      "collected_at": "2026-12-04T23:15:38.030868+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "743af182c02bb7a6ebe198ce",
       "title": "'Sayang Ang Araw' campaign pushes household solar adoption - Philippine News Agency",
       "title_zh": null,
@@ -4075,6 +4432,50 @@
       "collected_at": "2026-12-02T03:00:48.142620+00:00",
       "sectors": [
         "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "a86ad439c0df6b1569b6514a",
+      "title": "Philippine State Palace maintains no data centres planned under Pax Silica - Asia News Network",
+      "title_zh": null,
+      "summary": "Philippine State Palace maintains no data centres planned under Pax Silica Asia News Network",
+      "source": "Asia News Network",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlZsZmltSlN5ZGE5TmZOakdLeVZVM2VxWVp0Qm1sX2RTUU9yWmZDMlVKRzdtUHVIMWlzOWx2SDhNdG1vVi1NWno1Z2kwVlVveEJGRXJmSlFjaTVNQXBhUDFMbWIxRDh4R09GcENyY2V2WWNtdTIzdGdabmlpQVFQWHFPaHdtdm1lc3JmTl9iVUp5S2JVdW1lVVgyT3BVY3lsbFE?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.626837+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e2b5091756f7e99fe83d4235",
+      "title": "Malacañang firm no data centers, but Pax Silica bill cites facilities - Inquirer.net",
+      "title_zh": null,
+      "summary": "Malacañang firm no data centers, but Pax Silica bill cites facilities Inquirer.net",
+      "source": "Inquirer.net",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkVYc2pnS3pjZ3RUMld5dTBkZV9FZEJyeGd4ek40ZkNFcTczOFhTWnVQbDhDcWtZMTF2V1U5SXdWMTZiSmNSd3Nablh2QXNMUHZaSkxDSkF2ekJiY2FpcjhpSG5GeHloVHdGQWdtX2Rhdk5jSU9McVlOTTR1a2FKRVJyUVUxelp2Rm5Xa0huamdhbEJQX3Blbkdtb1otZ01RT1IwZHR0NnhTVTdLREHSAbMBQVVfeXFMTmNxa0FYTXJ5b0Y1RTB3djNKRWtTNjNnUW15QTM3ZTVMM05rT3FZN2QxUUJLZlV2alkzWi1NaEVuUHZ1dGtOVVhLY19GZHZ4WUxsUmJud19SVUpHdXVsMWdhbE1aTmJyTkFaNUt5SEtFRl9xMXZDT3NTaU5Zb0tfR21sNUV4cW03WWRhSl9aVHlqY3M4eWVjaTg5VDUyN3I3VFgxQVNhdC12aS10eDRqZ3h2X1k?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:02:30.625966+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -4165,50 +4566,6 @@
       "collected_at": "2026-12-02T03:00:51.207849+00:00",
       "sectors": [
         "power"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
-      "id": "a86ad439c0df6b1569b6514a",
-      "title": "Philippine State Palace maintains no data centres planned under Pax Silica - Asia News Network",
-      "title_zh": null,
-      "summary": "Philippine State Palace maintains no data centres planned under Pax Silica Asia News Network",
-      "source": "Asia News Network",
-      "source_group": "Discovery 05",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlZsZmltSlN5ZGE5TmZOakdLeVZVM2VxWVp0Qm1sX2RTUU9yWmZDMlVKRzdtUHVIMWlzOWx2SDhNdG1vVi1NWno1Z2kwVlVveEJGRXJmSlFjaTVNQXBhUDFMbWIxRDh4R09GcENyY2V2WWNtdTIzdGdabmlpQVFQWHFPaHdtdm1lc3JmTl9iVUp5S2JVdW1lVVgyT3BVY3lsbFE?oc=5",
-      "published_at": "2026-11-25T01:14:21+00:00",
-      "collected_at": "2026-12-02T03:02:30.626837+00:00",
-      "sectors": [
-        "data-center"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
-      "id": "e2b5091756f7e99fe83d4235",
-      "title": "Malacañang firm no data centers, but Pax Silica bill cites facilities - Inquirer.net",
-      "title_zh": null,
-      "summary": "Malacañang firm no data centers, but Pax Silica bill cites facilities Inquirer.net",
-      "source": "Inquirer.net",
-      "source_group": "Discovery 05",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSkVYc2pnS3pjZ3RUMld5dTBkZV9FZEJyeGd4ek40ZkNFcTczOFhTWnVQbDhDcWtZMTF2V1U5SXdWMTZiSmNSd3Nablh2QXNMUHZaSkxDSkF2ekJiY2FpcjhpSG5GeHloVHdGQWdtX2Rhdk5jSU9McVlOTTR1a2FKRVJyUVUxelp2Rm5Xa0huamdhbEJQX3Blbkdtb1otZ01RT1IwZHR0NnhTVTdLREHSAbMBQVVfeXFMTmNxa0FYTXJ5b0Y1RTB3djNKRWtTNjNnUW15QTM3ZTVMM05rT3FZN2QxUUJLZlV2alkzWi1NaEVuUHZ1dGtOVVhLY19GZHZ4WUxsUmJud19SVUpHdXVsMWdhbE1aTmJyTkFaNUt5SEtFRl9xMXZDT3NTaU5Zb0tfR21sNUV4cW03WWRhSl9aVHlqY3M4eWVjaTg5VDUyN3I3VFgxQVNhdC12aS10eDRqZ3h2X1k?oc=5",
-      "published_at": "2026-11-24T21:45:00+00:00",
-      "collected_at": "2026-12-02T03:02:30.625966+00:00",
-      "sectors": [
-        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -4731,7 +5088,7 @@
       "title_zh": null,
       "summary": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered batter Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaldGX1BVcURoYkNMcjFGb2UwajZ3ZjRQWVpYRk56MVFDTklhaXB0bE5wRkpyTTJEemNoZ2xOcjFYNXVaM2Q2M2Q4ZUZFM0p5cXc4UGZtak1ZMVR3U3JJQ3NpaWhkTlR3dmNTRnNOMDRPay1lX21qY3VXTUNHZ0ppbTNnM2VDeFhCUTVwYWdUV05hSDktLVFBcnpta2JIbVBwN2ZJX0c2MFN1aURqNzBJenR0Z2pDVkQ5VWMwelpLRWJFR2NhWm9XN3c5TlZla3pQcDJJcA?oc=5",
       "published_at": "2026-11-22T11:17:41+00:00",
       "collected_at": "2026-12-02T03:00:47.559602+00:00",
@@ -4754,7 +5111,7 @@
       "title_zh": null,
       "summary": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered battery energy storage systems (BESS) aimed at improving electricity reliability, reducing power costs, and strengthening energy security in the province. The partnership was formalized through a memorandum of understanding (MOU) signed in this city on Saturday. The MOU was signed by Noreco 1 general manager Elvin Dennoyo; IlCheoncheon Co. Ltd. chief executive officer Jeong-hun Cho; and Bugang Energy Development Co. Phils. Inc. representative Jorge Villamor. Dennoyo said Noreco 1 initially plans to install a one-megawatt solar-powered BESS facility at its substation in Mabinay, with another installation planned in Bais City. He said the facilities are expected to help bring down electricity costs within the cooperative's coverage area because o Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaldGX1BVcURoYkNMcjFGb2UwajZ3ZjRQWVpYRk56MVFDTklhaXB0bE5wRkpyTTJEemNoZ2xOcjFYNXVaM2Q2M2Q4ZUZFM0p5cXc4UGZtak1ZMVR3U3JJQ3NpaWhkTlR3dmNTRnNOMDRPay1lX21qY3VXTUNHZ0ppbTNnM2VDeFhCUTVwYWdUV05hSDktLVFBcnpta2JIbVBwN2ZJX0c2MFN1aURqNzBJenR0Z2pDVkQ5VWMwelpLRWJFR2NhWm9XN3c5TlZla3pQcDJJcA?oc=5",
       "published_at": "2026-11-22T11:17:41+00:00",
       "collected_at": "2026-12-02T03:02:28.864900+00:00",
@@ -5003,6 +5360,28 @@
       "verified": false
     },
     {
+      "id": "97a4317e609602cf510c2c56",
+      "title": "Analyst sees US chip curbs to shift Malaysia's data center pipeline towards American hyper scalers - TNGlobal",
+      "title_zh": null,
+      "summary": "Analyst sees US chip curbs to shift Malaysia's data center pipeline towards American hyper scalers TNGlobal",
+      "source": "TNGlobal",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGU2TjBCVUZzaTNzUGVmUkFPNTRZd29YYkpwb0FCSXdTdkpXb3NBbi1odGd4dkJ1R256WHE2ekVjanBSTGVBdUpWOVVQUklJQ3kzSk4xQzBWVHhJR0hvME12UjZ3Wm84cGd0VkdHcGt6M19KQ3AxRjlVMElHZ2ZqbGJtV2hiamxLaEF2NXhibEdQTGloN0hrR05VdU5aRGk0dlp4cU1hSHYyLWlZeHNSdmNTZzNaYTBqY3pBdlRDWExwTnA5X1JHcVFHWE5oZw?oc=5",
+      "published_at": "2026-11-20T10:55:22+00:00",
+      "collected_at": "2026-12-04T23:15:40.204108+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "97a00fe778ea06d34837abbc",
       "title": "Korean industrial heavyweights chase Seoul's 45-GW offshore wind target - KED Global",
       "title_zh": null,
@@ -5097,7 +5476,7 @@
       "title_zh": null,
       "summary": "President Ferdinand Ferdinand R. Marcos jr. meets Ming Yang Smart Energy Group chair Zhang Chuanwei on the sidelines of the 33rd APEC Economic Leaders’ Meeting in Shenzhen, China on Friday (Nov 20, 2026). They discussed planned investments, wind energy and the proposed establishment of an Operation and Maintenance center in the Philippines. Ming Yang, with headquarters in Guangdong Province, presented its advanced typhoon-resistant wind turbine technology, capable of withstanding super typhoons exceeding Category 17 (over 250 kph), making it suitable for the Philippines’ offshore environment. These initiatives promote clean energy while strengthening local renewable energy capabilities. Marcos returned home Friday night. | 📸 PCO Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 04",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONllvWGhQaFRGRmx2Unlhb0pxbkN1Vno4XzE0WDJ5OW1teEF3aG45b1ZCbV9kUEtYcGNBXzRfU3hGR1N4WElUVF9BV0NhZDRIeC1reEw1ME1CSVRTNURNQnZ1cDJiVFlSaHloeThlNlJ2eXpjY1RiaXNINDRtNk84UUVDWDFNNHRESWF2QjVQSFpSODZ2VmFSS3hLcFVhVVpfbGNzcFQ1M3BCNmpmcWQ0SGVEV1VyN05ia3d5djVYblY2QjN4Mi1hNV91dFVVSVBwbEQ3cg?oc=5",
       "published_at": "2026-11-20T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.215095+00:00",
@@ -5452,30 +5831,6 @@
       "verified": false
     },
     {
-      "id": "6e96cf1680988b98257d4c47",
-      "title": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capacity of the local power distribution system and better meet the growing electricity demand of residents, businesses and other establishments in Daraga and nearby areas. | Connie Calipay; Video by Melrose Lagonoy #IntegratedStateMedia #ISM #PhilippineNewsAgency - Facebook",
-      "title_zh": null,
-      "summary": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capacity of the local power distribution system and better meet the growing electricity demand of residents, businesses and other establishments in Daraga and nearby areas. | Connie Calipay; Video by Melrose Lagonoy #IntegratedStateMedia #ISM #PhilippineNewsAgency Facebook",
-      "source": "Facebook",
-      "source_group": "Discovery 04",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRXNEU255d0ZsbW1xaGM4SEtiNE02UFA5WWo3ZzRjdUFDUVd1WTFZNzJ6Y0JoRmp5bUNueFluSnpua3BrNGFkZkdvZkZkOEJuV0otNHVfbDluSlhwNVYtX0NreG5VUjkwUTBXTmt3a2ZNLUVzNkhNdEFVdDdvZw?oc=5",
-      "published_at": "2026-11-20T03:18:11+00:00",
-      "collected_at": "2026-12-02T03:00:49.202378+00:00",
-      "sectors": [
-        "power"
-      ],
-      "stage": "operation",
-      "roles": [
-        "om",
-        "manufacturer",
-        "supplier",
-        "owner"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
       "id": "1304d1cd34ac3bc7ef08568b",
       "title": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capaci - Facebook",
       "title_zh": null,
@@ -5560,6 +5915,30 @@
       "roles": [
         "research",
         "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "6e96cf1680988b98257d4c47",
+      "title": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capacity of the local power distribution system and better meet the growing electricity demand of residents, businesses and other establishments in Daraga and nearby areas. | Connie Calipay; Video by Melrose Lagonoy #IntegratedStateMedia #ISM #PhilippineNewsAgency - Facebook",
+      "title_zh": null,
+      "summary": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capacity of the local power distribution system and better meet the growing electricity demand of residents, businesses and other establishments in Daraga and nearby areas. | Connie Calipay; Video by Melrose Lagonoy #IntegratedStateMedia #ISM #PhilippineNewsAgency Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRXNEU255d0ZsbW1xaGM4SEtiNE02UFA5WWo3ZzRjdUFDUVd1WTFZNzJ6Y0JoRmp5bUNueFluSnpua3BrNGFkZkdvZkZkOEJuV0otNHVfbDluSlhwNVYtX0NreG5VUjkwUTBXTmt3a2ZNLUVzNkhNdEFVdDdvZw?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:00:49.202378+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "operation",
+      "roles": [
+        "om",
+        "manufacturer",
+        "supplier",
+        "owner"
       ],
       "evidence": "rss_discovery",
       "body_status": "not_fetched",
@@ -5767,6 +6146,28 @@
       "verified": false
     },
     {
+      "id": "367151b5d4e5ba2d4af5faa1",
+      "title": "Marcos: No data centers in planned Pax Silica dev't site By Darryl John Esguerra SHENZHEN, China – President Ferdinand R. Marcos Jr. said the planned Philippine development under the Pax Silica initiative would not host data centers, addressing concern - Facebook",
+      "title_zh": null,
+      "summary": "Marcos: No data centers in planned Pax Silica dev't site By Darryl John Esguerra SHENZHEN, China – President Ferdinand R. Marcos Jr. said the planned Philippine development under the Pax Silica initiative would not host data centers, addressing concern Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcl9QSEhZOGdkd0lEX2ppM0kwcVYyUmNuQ0tEVGhJYzBSUFd4b2dFR1RQbVc0SDBjNzVsbUZ1NVEtQTlMdkUtZ2wyUGtFNEh2eGdiVW14WW1mUVVNNXNkRXM1dnJIRVFVUUpwVTd6N2Z4WU5vMDdXbFF3ZEJiVmRWOGd6YnlWRmNxd3RXWGtDb3VfeTJXYnQ1d3dJT3NLREJZbmRMS1I0cUFZbEswMGRoVDN2RlFLQnJ6QUsyTHgzbi1IWjVxaF85U3BxTWJCS0V1U1JRaw?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "collected_at": "2026-12-04T23:15:38.027478+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "8150875c6d51ea48e4f4a1d3",
       "title": "5 Types of Renewable Energy Powering the Philippines - https://ditosapilipinas.com/",
       "title_zh": null,
@@ -5888,7 +6289,7 @@
       "title_zh": null,
       "summary": "An energy research firm forecasts that around 6.5 gigawatts of battery energy storage system will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy has required new power projects with installed cap Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUy1aOXJ2UUFjeDVrc01aNmJVWjVHOThwTGE4QUo1aEpGSE5BcTFPZ01vY3pGZTRuUjE5VW94Ymw3MkZ2RUwyNTdHNnMwRVV6ZkhaSmg3QjkxNlJFM1ljZlBsSERqcVpnNk1oUFJuYm5teGY3RFpSV1RGLVlLaTVzTUNsaXRaWHFsLWg4dFZqTE1nMzFxNW1nQWZOUHZwSlREYnNfbzIyMmN6YkhLUnBUSHV3bEh3TjRhZzM5YmRFQ0tDTXFRaExBZ1RkMmRDVkVnbW1RUw?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.688311+00:00",
@@ -5910,7 +6311,7 @@
       "title_zh": null,
       "summary": "6.5GW BESS forecast for PH until 2028 as gov’t shifts to renewable energy By Joann Santiago-Villanueva MANILA – An energy research firm forecasts that around 6.5 gigawatts (GW) of battery energy storage system (BESS) will be installed in the Philippines Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaThud2Zxc2ZuN3FpTTdMMUxrYWJlWjExUXM4aEFDZlpySk1rWHFmNFlNS0ZLVGRZUUtYOGVXcGNobEw2Q2RLVVY4NUl3TmctMUlueml0VVFsUFJrSkR6TWxfamJyWVVZM1VuY1JVUFhDY1RhYlBhVU5zYktaU3lMSWZNMkE4RDhLVEt0bkNQa2ZBWVlMc1M5SGF1dlZvcGxZYXZjb1ZIUWNiVl95RENBTUY4QnRwOEk2Zl9pUVZYZ3lpTFo3X1ROc2JUN1U2VTdlREt5Nw?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.690311+00:00",
@@ -5955,7 +6356,7 @@
       "title_zh": null,
       "summary": "6.5GW BESS forecast for PH until 2028 as gov’t shifts to renewable energy By Joann Santiago-Villanueva MANILA – An energy research firm forecasts that around 6.5 gigawatts (GW) of battery energy storage system (BESS) will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy (DOE) has required new power projects with installed capacity of at least 10 megawatts (MW), such as solar and wind, to install BESS to save the collected power, which can be tapped when capacity is low. “In the short term (till 2028), our view is aligned with DOE’s latest committed plant list because it is not sensible for the model to build ‘more’ BESS in the system as it is not realistic for developers to deliver these projects (on top of what they already have) at a short lead time,” Patrick Tan, head of Wider Asia Pacific at Aurora Energy Research, said in a reply to questions from the Philippine News Agency Wednesday. For 2027, the increase in B Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaThud2Zxc2ZuN3FpTTdMMUxrYWJlWjExUXM4aEFDZlpySk1rWHFmNFlNS0ZLVGRZUUtYOGVXcGNobEw2Q2RLVVY4NUl3TmctMUlueml0VVFsUFJrSkR6TWxfamJyWVVZM1VuY1JVUFhDY1RhYlBhVU5zYktaU3lMSWZNMkE4RDhLVEt0bkNQa2ZBWVlMc1M5SGF1dlZvcGxZYXZjb1ZIUWNiVl95RENBTUY4QnRwOEk2Zl9pUVZYZ3lpTFo3X1ROc2JUN1U2VTdlREt5Nw?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.208424+00:00",
@@ -6023,7 +6424,7 @@
       "title_zh": null,
       "summary": "An energy research firm forecasts that around 6.5 gigawatts of battery energy storage system will be installed in the Philippines until 2028 as the country shifts towards clean energy. The Department of Energy has required new power projects with installed capacity of at least 10 megawatts, such as solar and wind, to install BESS to save the collected power, which can be tapped when capacity is low. FULL STORY: https://www.pna.gov.ph/article/65gw-bess-forecast-for-ph-until-2028-as-govt-shifts-to-renewable-energy Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 26",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUy1aOXJ2UUFjeDVrc01aNmJVWjVHOThwTGE4QUo1aEpGSE5BcTFPZ01vY3pGZTRuUjE5VW94Ymw3MkZ2RUwyNTdHNnMwRVV6ZkhaSmg3QjkxNlJFM1ljZlBsSERqcVpnNk1oUFJuYm5teGY3RFpSV1RGLVlLaTVzTUNsaXRaWHFsLWg4dFZqTE1nMzFxNW1nQWZOUHZwSlREYnNfbzIyMmN6YkhLUnBUSHV3bEh3TjRhZzM5YmRFQ0tDTXFRaExBZ1RkMmRDVkVnbW1RUw?oc=5",
       "published_at": "2026-11-18T08:00:00+00:00",
       "collected_at": "2026-12-02T03:02:29.563596+00:00",
@@ -6117,10 +6518,54 @@
       "source": "The Manila Times",
       "source_group": "Discovery 04",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb0puQ1RYU2FJRHBWWnFpN1VsTGU5OWN4ckEzLVM0LUxzRG04NGFBemhBejJFaFBwLXM3amNGSFprbmlVTTZiRFlBUlRXblh5MExBVExhOGlNamhvWDE0YnNISUMwQkRmWGRNNlRQVFBNYzNxb1pSMU9oaWpKcTdfLUk1RERrRjFKSUpUamp3amZ3NVBQd1RyZ2N2R2tDdHNYRzEwZ2dPd3BpZmRvSVdmbGpsdVk0Z2Z2dEVYaEZiX2lHUHRFbGdF0gHMAUFVX3lxTE5lMlFHSnFmLWZxdmdUV0pNZDN2X0IzMVY5ekFMUHJsb0l4dXpKZW04cHdmaHpHTS1DTkJHWlVGdU5tYWRhVjZxRUF2SVZOc1dMNENzWUlRbGUxM002dmxNX0dfSktqalhLX3VoTWtHU3lmMm1jaHFwSUNvLVRMeEppWEc2SVNVbWNxaDhTZE4zNE1EVTJ0QjZGQWNIZllQZDlmNHRMdnJpUlJGU1hxeklmN1Y0RndWc1hSWVIzT29BLTNocUd5U0k1Yi03dw?oc=5",
-      "published_at": "2026-11-17T22:42:51+00:00",
+      "published_at": "2026-11-18T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.219261+00:00",
       "sectors": [
         "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "0841c7c2916f837a8c967d94",
+      "title": "MINDANAO recorded a gross power reserve of 793 megawatts (MW) on November 15, 2026, as the island's available generation capacity reached 3,177 MW against a peak electricity demand of 2,384 MW, according to the National Grid Corporation of the Philippines (NGCP). FULL STORY: https://www.sunstar.com.ph/davao/mindanao-records-743-mw-average-power-gross-reserve-from-nov-9-15 #AllYouNeedToKnow - Facebook",
+      "title_zh": null,
+      "summary": "MINDANAO recorded a gross power reserve of 793 megawatts (MW) on November 15, 2026, as the island's available generation capacity reached 3,177 MW against a peak electricity demand of 2,384 MW, according to the National Grid Corporation of the Philippines (NGCP). FULL STORY: https://www.sunstar.com.ph/davao/mindanao-records-743-mw-average-power-gross-reserve-from-nov-9-15 #AllYouNeedToKnow Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaFIxZWJTLXhRWlRBVGNLMmlvRWRlQ2Vob2VhdXVvdFByQ1FEeWZXcGVtLWM2bG5VdlNLaW1pUXU1ZlFLX1VQaG55QVNWekZYZDJHcXBQN3FoYVdnckFabDVkbExZRXFlYklDdHIzSnJCbm5VSEtaSzFpckFwRFVsQkRObGxqcDgwVXdzalhfZmdtTDJRTjFVQjd6dExQdzNDemkzSTE1NnViMFhTQzlqU0VkeVlLU1NvdUxXSGdvVjVPX2xneXFJUnJMbWg4OVdSLWlySGV5VTBjUW9DeFE?oc=5",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "collected_at": "2026-12-04T23:15:37.532488+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "7d46b023ee49577da13b7a27",
+      "title": "Survey finds North Texas communities unprepared for rapid data center growth - Denton Record-Chronicle",
+      "title_zh": null,
+      "summary": "Survey finds North Texas communities unprepared for rapid data center growth Denton Record-Chronicle",
+      "source": "Denton Record-Chronicle",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa2tzdFlXbXkyY01yOVFiS2l6X0JJMlVsX2JMVW1sV1JVVFpRem8tX2RGbW04YXFlREZIcVdNTms3QmE4OVJjOWl0aEljYlJMcFJfQk95eXpqa3JDcEtqVG81TkJOZnY4cy1lc1kyRWoxWExzN1VZeFhxZTJZS3RrNUxYXzdTUHhWV2xRa3BFOWdvVjN3Um5BUnpFVHZlTGNzMlM4dGI3YzhkaGZoQk1wTWVIaExDanRMdngtNTFobTh4Z2ZFT0d6TmVuOWVBUnFpXzZ5OXdZdHZPN0R3TmM2T0F3cE9aTm5SMzhjSFpKQQ?oc=5",
+      "published_at": "2026-11-18T08:00:00+00:00",
+      "collected_at": "2026-12-04T23:15:40.206310+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -6464,6 +6909,28 @@
       "collected_at": "2026-12-04T08:56:38.520544+00:00",
       "sectors": [
         "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "2a27dcfe7e50039049ba8ce0",
+      "title": "Daily Guardian. . 𝐌𝐚𝐠𝐧𝐨 𝐩𝐮𝐬𝐡𝐞𝐬 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬, 𝐬𝐭𝐫𝐨𝐧𝐠𝐞𝐫 𝐟𝐨𝐨𝐝 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 Cielo Magno wants more renewable energy and stronger domestic food production, naming energy, water supply, and agriculture as priorities if elected senator in 2028. The former Finance undersecretary and University of the Philippines professor outlined her agenda Monday while discussing concerns affecting Western Visayas. Magno said local governments could partner with energy providers to expand renewable energy supply. She also called for discussions on decentralized power grid management to address electricity needs across the country’s islands. “So, it's very important to talk about energy. The second is to talk about water, water supply,” she said. Magno stressed that industrialization must be accompanied by sufficient water supply. On agriculture, she warned against relying on imports, saying supply-chain disruptions and international crises could prompt exporting countries to prioritize their own populatio - Facebook",
+      "title_zh": null,
+      "summary": "Daily Guardian. . 𝐌𝐚𝐠𝐧𝐨 𝐩𝐮𝐬𝐡𝐞𝐬 𝐫𝐞𝐧𝐞𝐰𝐚𝐛𝐥𝐞𝐬, 𝐬𝐭𝐫𝐨𝐧𝐠𝐞𝐫 𝐟𝐨𝐨𝐝 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧 Cielo Magno wants more renewable energy and stronger domestic food production, naming energy, water supply, and agriculture as priorities if elected senator in 2028. The former Finance undersecretary and University of the Philippines professor outlined her agenda Monday while discussing concerns affecting Western Visayas. Magno said local governments could partner with energy providers to expand renewable energy supply. She also called for discussions on decentralized power grid management to address electricity needs across the country’s islands. “So, it's very important to talk about energy. The second is to talk about water, water supply,” she said. Magno stressed that industrialization must be accompanied by sufficient water supply. On agriculture, she warned against relying on imports, saying supply-chain disruptions and international crises could prompt exporting countries to prioritize their own populatio Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkF2X2hGZG4zb2NNNkRUclNKX05lVVN3b3FjRVJ3R3BrV1pNdUxlM0hKdnRCVFhiYUlCNk11REtRQ3ZMS3g0ekg4bWhLTDU4dm5KdWUtOXEzWjM1Tnc1dmV3eWYwcURST2d0SFdoMk10eVVxVkpYTEhhcGg4SVJHbTdNZ1hTajlRYkRLTDJWS0lZYnRKOG9nY2pfbERTWHUtUkVuU0lWdUxEbk1fM3NxdzZHZ1RMUjdhOHpock1kVzNMdGNxQTIxcXVmaGNWY081eE9tQU1DX0wtUHRMSGNN?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "collected_at": "2026-12-04T23:15:37.537523+00:00",
+      "sectors": [
+        "power"
       ],
       "stage": "unknown",
       "roles": [
@@ -6974,6 +7441,28 @@
       "verified": false
     },
     {
+      "id": "a9f7464454fa25c017db6255",
+      "title": "Philippine News Agency. . PROSPECTS. The Philippines energy sector will greatly benefit from the free trade agreement between the Philippines and Canada, discussions of which were concluded Saturday (Nov. 14, 2026) during the bilateral meeting between President Ferdinand R. Marcos Jr. and Canadian Prime Minister Mark Carney. Energy Secretary Sharon Garin, in an interview after her speech during the Canada-ASEAN Business Forum in Parañaque City Sunday (Nov. 15), said Canada’s expertise on hydro power and nuclear power will benefit the region, with the Philippines now in the process of tapping nuclear energy to increase the share of renewable energy in its power mix. | Joann Santiago-Villanueva - Facebook",
+      "title_zh": null,
+      "summary": "Philippine News Agency. . PROSPECTS. The Philippines energy sector will greatly benefit from the free trade agreement between the Philippines and Canada, discussions of which were concluded Saturday (Nov. 14, 2026) during the bilateral meeting between President Ferdinand R. Marcos Jr. and Canadian Prime Minister Mark Carney. Energy Secretary Sharon Garin, in an interview after her speech during the Canada-ASEAN Business Forum in Parañaque City Sunday (Nov. 15), said Canada’s expertise on hydro power and nuclear power will benefit the region, with the Philippines now in the process of tapping nuclear energy to increase the share of renewable energy in its power mix. | Joann Santiago-Villanueva Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYnlHQVpiZmIybFRDdU9zdDl4MklOcTdUNW9seUN3RkZCaURTblc1MEV0UlFHZGFrX3FMVUdlVEhfemNDc2JMZktZUGZLV2Myck5WSEJFSTdkTzNEY2pMWlIzOV9PV1M4X1ZwbG1IdkZQQUIzbl8xQ0V4Wkd4V0VSR1BsZHlfcXFqZXRpX1Bldi13SFVVMVc0OHpORFVNN3hwXzZsVXNMR29BUVdrZXBkWXdycklOZkRNbTZxX29XVkR4bEUzXzktdzZyUlExXzhHcGRScUpn?oc=5",
+      "published_at": "2026-11-14T08:00:00+00:00",
+      "collected_at": "2026-12-04T23:15:37.541652+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "399aec048661577c6a8331db",
       "title": "MTerra Solar turns daytime sunshine into nighttime power - Asian Power",
       "title_zh": null,
@@ -7068,7 +7557,7 @@
       "title_zh": null,
       "summary": "421 of the Philippines’ 447 off-grid power plants still run on oil. Three countries want to replace that with solar astig.ph",
       "source": "astig.ph",
-      "source_group": "Discovery 01",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEk5dy1KWE40UURZSW1UUU5zUURiYWYtZmlxTk03amtkc0FzYm9tUHF2elM0T3RmT0JtNE12eU9YX0xFRjhUWVRzd2lkRVJCYlU1NTVpeFBiR01rRjBuSE8yZ3hIazBkcnNSeFFEa0ZCWllTcUlUVm1hN3NpZGItZkxiYw?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.568655+00:00",
@@ -7471,7 +7960,7 @@
       "title_zh": null,
       "summary": "Southeast Asia Solar Initiative Unlocks Investment Opportunities in Renewable Energy Daily Tribune",
       "source": "Daily Tribune",
-      "source_group": "Discovery 01",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONGVYb1hVQkJNa2w1RlF1a3pIX3FocE9nSEVCZWdTQ1lnUWxDV1M5d2pOYkdUNWtzeXA4WF9FMjdicHNNRU1OOWpJS1hRcHVTYUdFd3BrcFJibVlrd1VYXzRIZWVYOWszSW82eG04UHRHNHc5OHYzX2JQb1MzVDl6enFrbVQzWVJDZi1hb29nV2w5dw?oc=5",
       "published_at": "2026-11-12T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.558398+00:00",
@@ -7740,7 +8229,7 @@
       "title_zh": null,
       "summary": "Raslag unit advances plan for Philippine solar-storage hybrid Renewables Now",
       "source": "Renewables Now",
-      "source_group": "Discovery 01",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUlIckdNYXhYLW4wT0tHUUJ2bEpadThKcFYyZ1hkOFBuS1BLUEZsWVdSbHJpUDhVOXVRYmpsZWtuYUM3aW8tNHBnN0xOUzAyTnNKajh1WFZDWkhVUGRRTXk4U3pta0pqWXJycTc3WVZtYzJIUzlBVVhqaUNscXIxMkgyaWNhb2hYQVprT1hOX0IwRGFwdGF4d3NGYlhlZlZsTmpr?oc=5",
       "published_at": "2026-11-12T05:52:41+00:00",
       "collected_at": "2026-12-02T03:00:47.556552+00:00",
@@ -7828,7 +8317,7 @@
       "title_zh": null,
       "summary": "Chinese firm to partner in offshore wind projects The Manila Times",
       "source": "The Manila Times",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcG9ieTk2czVKUUxMRC1PcEdndXVvelR5clRNejdqbzc1bmgzLV9Pc2lVZFJybUtQQ1RIWEZYWktNT0JQYWYtRzRvcUNBRDJXbElHVl84ZnhocHlzX0RzVU8yZFdQNGE4NWZCZ3ZzanpXMl9TUHFJU0pKWTJSNHNZZzl2WkNfOW14SHdHSFJKQzhqVHdlUTRJRnc3cFJNMVl5VnNzZElJVDRaRE5iSkNuVzZ2ZnZtOEZ2SkHSAb8BQVVfeXFMUFBoa2ZqVmZsbEozd0lDMnd1eWFnUDgtRnVkd0xxZmFIRWlMYU1ZeDZhQ3pNQjlsczdtZmlnYUJyZVVrVnphNlJVUUVQMUhVV0RxaEZaRkM3WjFRVGFGaEtOT18wSnFEWVJmd1QxbVZmSTVBVUdmbzFVV1labUpucUxMUU1sY2xWMnVmUWg3UFl5WV9wc0ZYcEduMHlaMktIWlM0MFB5cU9ZcFNRQlVBWDZZTjBfWEw3RHIwa0Z1X0E?oc=5",
       "published_at": "2026-11-11T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.142748+00:00",
@@ -8093,6 +8582,31 @@
       "verified": false
     },
     {
+      "id": "9960bd0972086dfa83eeae50",
+      "title": "Octopus Energy Launches $600 Million Asia Fund, Begins With 450 MW Solar And 350 MWh Storage Investment In Philippines - SolarQuarter",
+      "title_zh": null,
+      "summary": "Octopus Energy Launches $600 Million Asia Fund, Begins With 450 MW Solar And 350 MWh Storage Investment In Philippines SolarQuarter",
+      "source": "SolarQuarter",
+      "source_group": "Discovery 26",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWEs0anRXQmRfQ0hNM3FSZ2xQU1ZMc21uTFVGbTRJc3VqdFI4ZXplVE1fLVFhNzRFT3lTeE1GS1ltcG5NQnlqU0h2dWl0emRmOE5wekE5MUpFSGVuUExSbk1EQzJLenRhWVN6VnBicGJQTmIyTEdZR1FuNGJwZnpFSnF3WmY2bUJXdlU0bXJpdktqVmR1YW9fZlVZMW1qYnAwMmtOMkhiVGJJMUp3cjBDT1dCaHBLSW5VcWlTTC1Nc28tWllhSWJOR01KYVJzVzh4Wkk1Vm9Xa0lCTkxnb19kM0VNNmE5MWpy?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "collected_at": "2026-12-04T23:15:37.103039+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "development",
+      "roles": [
+        "owner",
+        "epc",
+        "consultant",
+        "bd",
+        "research"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "462179aad6cbe783c78eaf13",
       "title": "3rd Annual Philippines Offshore Wind Day 2026 - reNEWS",
       "title_zh": null,
@@ -8164,7 +8678,7 @@
       "title_zh": null,
       "summary": "PetroGreen and Ming Yang Study 2 GW of Offshore Wind in the Philippines energynews.pro",
       "source": "energynews.pro",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSFM4aUd2eHk1b1djUVE2THR6bTRmaXRvcXNKdHJqNXNDN3A0UjNlLU5GNk5IbllPZGd3dGctVE5jeGtzWTlDblF0ZUtwNFJVdDFsa1MxTHVyT1Y3cmh2THJueUlaYjBqTDdYRnhQRjRjUUl4bmJGNHp2QmxIdjJJNlNaQXluVHJ4YXNVazgwcll4NE1MOUxfRTVtaXpDUQ?oc=5",
       "published_at": "2026-11-10T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.141490+00:00",
@@ -8497,7 +9011,7 @@
       "title_zh": null,
       "summary": "Ming Yang Joins PetroGreen's 2GW Offshore Wind Development Plans Offshore Engineer Magazine",
       "source": "Offshore Engineer Magazine",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2M0MktmZTlXWk5sN2xSNHZ1WExodTNqSTVlUFpUenZqaDZKSWZyWW9LYW9URkVWOE9kMVkwVnRQbmtaSTJ2S3pIOTE1YWgxcnFFVjJOLTBkMGdSMlFyZjRnRlRUNDI1U2s0YV9wOG9xTVBMekQ4SlBMbVNUblZLRHRsMkxTTXNob0owTXIwVG5ZTU9zZ2NueEZ0UkMyNThTRXFlYw?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.146063+00:00",
@@ -8563,7 +9077,7 @@
       "title_zh": null,
       "summary": "A site in Nabas, Aklan, is among the locations the National Grid Corporation of the Philippines (NGCP) is assessing under Project Airbag. The battery storage initiative aims to cushion the grid against tight supply and the possible 2027 El Niño. Link to the full st Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 04",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQzZXbmpvZUQxZmhBeEJHQWhiQ3VBMW9zQndHa3NhZEtYTlI4bEhIbmk3TlM1Ni1pNVMwRkUwM0xxSkF5SWJ0ZFZUVDhyZWxVNkd4NGt2d1VqeWwtX1VrbDhCWk5Lb3Fwa3RiT2x0X3dYV0VUTWNvX1FuN2pMTG8xN1I2TkFuWF9pMU9SUU0yQi1ER05JeTdUTkppMy0zTEtiYlIyQTBHTlhYczBEdjNHMjR2X1BEOEQ1ek1Fa2RlaEhCR25BdlJJWFFQeU8yRU1IMV9PbTFMN3pfR0J4NFE?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:48.691458+00:00",
@@ -8609,7 +9123,7 @@
       "title_zh": null,
       "summary": "A site in Nabas, Aklan, is among the locations the National Grid Corporation of the Philippines (NGCP) is assessing under Project Airbag. The battery storage initiative aims to cushion the grid against tight supply and the possible 2027 El Niño. Link to the full story in comment section. Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 04",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQzZXbmpvZUQxZmhBeEJHQWhiQ3VBMW9zQndHa3NhZEtYTlI4bEhIbmk3TlM1Ni1pNVMwRkUwM0xxSkF5SWJ0ZFZUVDhyZWxVNkd4NGt2d1VqeWwtX1VrbDhCWk5Lb3Fwa3RiT2x0X3dYV0VUTWNvX1FuN2pMTG8xN1I2TkFuWF9pMU9SUU0yQi1ER05JeTdUTkppMy0zTEtiYlIyQTBHTlhYczBEdjNHMjR2X1BEOEQ1ek1Fa2RlaEhCR25BdlJJWFFQeU8yRU1IMV9PbTFMN3pfR0J4NFE?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.215571+00:00",
