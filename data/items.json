@@ -1,43 +1,43 @@
 {
   "schema_version": "12.2",
-  "generated_at": "2026-12-05T07:43:48.495482+00:00",
+  "generated_at": "2026-12-05T17:13:46.114842+00:00",
   "run_status": "ok",
-  "last_success_at": "2026-12-05T07:43:48.495484+00:00",
+  "last_success_at": "2026-12-05T17:13:46.114845+00:00",
   "source_health": [
     {
       "source": "Discovery 01",
       "status": "ok",
-      "accepted": 51
+      "accepted": 50
     },
     {
       "source": "Discovery 02",
       "status": "ok",
-      "accepted": 51
+      "accepted": 53
     },
     {
       "source": "Discovery 03",
       "status": "ok",
-      "accepted": 43
+      "accepted": 38
     },
     {
       "source": "Discovery 04",
       "status": "ok",
-      "accepted": 42
+      "accepted": 43
     },
     {
       "source": "Discovery 05",
       "status": "ok",
-      "accepted": 30
+      "accepted": 29
     },
     {
       "source": "Discovery 06",
       "status": "ok",
-      "accepted": 7
+      "accepted": 5
     },
     {
       "source": "Discovery 07",
       "status": "ok",
-      "accepted": 40
+      "accepted": 37
     },
     {
       "source": "Discovery 08",
@@ -52,7 +52,7 @@
     {
       "source": "Discovery 10",
       "status": "ok",
-      "accepted": 17
+      "accepted": 16
     },
     {
       "source": "Discovery 11",
@@ -72,7 +72,7 @@
     {
       "source": "Discovery 14",
       "status": "ok",
-      "accepted": 2
+      "accepted": 0
     },
     {
       "source": "Discovery 15",
@@ -102,7 +102,7 @@
     {
       "source": "Discovery 20",
       "status": "ok",
-      "accepted": 4
+      "accepted": 3
     },
     {
       "source": "Discovery 21",
@@ -132,10 +132,98 @@
     {
       "source": "Discovery 26",
       "status": "ok",
-      "accepted": 29
+      "accepted": 27
     }
   ],
   "items": [
+    {
+      "id": "d904a27a55aef51d52775bcb",
+      "title": "Infinix HOT 70 Pro 5G lands in PH Dec. 18 — and one model is already on sale - REVU Philippines",
+      "title_zh": null,
+      "summary": "Infinix HOT 70 Pro 5G lands in PH Dec. 18 — and one model is already on sale REVU Philippines",
+      "source": "REVU Philippines",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnlvd0UwLUZ4NkxiZzdncktWQTA0RFIyQ3BFVjYtTWRkVG1NMk9naDVCdDBzNTktU2pzVXMzQnFYejlBVUF3ZnRyMWM4bHczRmxMazRMUlFDdzczRGJsOTBsWG5LZDhkNUV3dmJiMEt4S05USEJtcU5fNlJfc1BjbGZR?oc=5",
+      "published_at": "2026-12-05T15:55:00+00:00",
+      "collected_at": "2026-12-05T17:13:41.004245+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "76bf8260c65728f21291b215",
+      "title": "Philippines begins building first offshore wind port - Ocean Energy Resources",
+      "title_zh": null,
+      "summary": "Philippines begins building first offshore wind port Ocean Energy Resources",
+      "source": "Ocean Energy Resources",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0JEVm1NVm1zRUxYYlJUcTRIQS1wWVNOQmJSWmNXUU93bV9jUEV3elEwenlsa010b1Z6cExmY1lWU3QwU3pCQUNyd3FUWVEwQTlzMnNlOVN4S1VfYXdPM2JBOTl1OHNUQ0dZSnNQSTFDeVN0S3lwV3pPdUJENTdpaWpDaF9YdlRtYVU1dklObklOeHVldXNsRUtqWGhKelE?oc=5",
+      "published_at": "2026-12-05T12:49:11+00:00",
+      "collected_at": "2026-12-05T17:13:38.859850+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c74a13cc57e92f0ab1064090",
+      "title": "Infinix HOT 70 Pro 5G coming soon to the Philippines - Unbox PH",
+      "title_zh": null,
+      "summary": "Infinix HOT 70 Pro 5G coming soon to the Philippines Unbox PH",
+      "source": "Unbox PH",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvNXJzdHdwM3phTnpmWnU5Zm4taTI4N2g0MFVSWmR4VjR0WExxXzF2RVVsUkpMcDc2SUxpV3hDYTIzVXJkVk1lZHdOZklhcjZJUVU2bHB3MU5VMkU1R0xUdGEyOWF3bHNSd3c?oc=5",
+      "published_at": "2026-12-05T12:17:38+00:00",
+      "collected_at": "2026-12-05T17:13:41.003888+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "fcf99c21acae9083e9553f9b",
+      "title": "Capture every holiday moment in full color with the new Infinix HOT 70 Pro 5G - astig.ph",
+      "title_zh": null,
+      "summary": "Capture every holiday moment in full color with the new Infinix HOT 70 Pro 5G astig.ph",
+      "source": "astig.ph",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaS1NQVBTOGFDNzk5ZW5Fd3JoVi1yRG4yemVKaDdwQ0JTeks1Q2JHMTB2ckFrNlVGdmNqcUQ5WFI5eVFfU1VuWkowWVpkWFZfdjdkWV9yQXJXTEFybWVXUnMyTEJEOV9SMzhOMUlKZ2c?oc=5",
+      "published_at": "2026-12-05T09:26:55+00:00",
+      "collected_at": "2026-12-05T17:13:41.011004+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
     {
       "id": "effdb77c9876a9abad49e3c7",
       "title": "Samsung Galaxy A07 5G Full Specs, Features, Price In Philippines - PhilNews",
@@ -340,7 +428,7 @@
       "title_zh": null,
       "summary": "J&V Energy Completes 3.77 MW Rooftop Solar Project in Indonesia Construction World",
       "source": "Construction World",
-      "source_group": "Discovery 10",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUI3TV82OTB6S0lKempvZy1hdENHam9yMWdCb0lKTWhXXzlMbkFmR2JDMkN1bVBvSFV5Q3hVaTEwQU5DQ013emNTTkVpaC02NUtfQ3FKbHFHQkZBbURRUHhnME5SajBNT09oaDRleG4tT0MxcmJnbHNvUml2R2RtUXpyVkZmYzFQOTYwTDVZUzI3ZG9oc05lZEVKeW1RaWwzT21GdGVaODQzTWV3VmxlV1FONldBOEJxZDVna1VKbFNWM0ZnWklEOWRFcnlnNkstOGFvWWNCZGgyVVJZdXFobjhTVHowdw?oc=5",
       "published_at": "2026-12-04T12:58:37+00:00",
       "collected_at": "2026-12-04T08:56:34.967909+00:00",
@@ -1250,8 +1338,8 @@
       "summary": "NGCP’s massive energy storage system plan backed by regulator Inquirer.net",
       "source": "Inquirer.net",
       "source_group": "Discovery 04",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmlGbzZveWV5cF90blZkTFd5WEZXT3JUbTNhLXJvMDVWQUxXRkFHMjQ1Skt6eWJHVU1NN3ZwTEl3d0dfQUdXbjFwS3B1VTFTdGZUb1JUZ2VaZkhzOGxRY0NfV0dlNTFBV3JvZ1pkSTg5ZDl0UkhlQWtkbTFoaVp2RmFsemhaQ09WMzVJaEhGbFdLQ1p1SHZlaE5xMUZJdWJRTHJR0gGjAUFVX3lxTE9maUZvNm95ZXlwX3RuVmRMV3lYRldPclRtM2Etcm8wNVZBTFdGQUcyNDVKS3p5YkdVTU03dnBMSXd3R19BR1duMXBLcHVVMVN0ZlRvUlRnZVpmSHM4bFFjQ19XR2U1MUFXcm9nWmRJODlkOXRSSGVBa2RtMWhpWnZGYWx6aFpDT1YzNUloSEZsV0tDWnVIdmVoTnExRkl1YlFMclE?oc=5",
-      "published_at": "2026-12-02T18:36:19+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkRzSWtONFhLWmFGcmQyUmdYMDBubXFJLThpbUhESVhFZUlScF9NTi0xczlYeENCR1BmTTVBcmJKdnNHeWFGMWVtc1VTOWpkMjJsRnZIOVE1clBRN3R5Tm93MHExVVZwRWF0NlEzeU1sdU83MERuRzB3X2FORzdOZUtSVGJWTVE1UTluNHBzc2t1bXFPUy1kX3NKRzJFUdIBowFBVV95cUxPZmlGbzZveWV5cF90blZkTFd5WEZXT3JUbTNhLXJvMDVWQUxXRkFHMjQ1Skt6eWJHVU1NN3ZwTEl3d0dfQUdXbjFwS3B1VTFTdGZUb1JUZ2VaZkhzOGxRY0NfV0dlNTFBV3JvZ1pkSTg5ZDl0UkhlQWtkbTFoaVp2RmFsemhaQ09WMzVJaEhGbFdLQ1p1SHZlaE5xMUZJdWJRTHJR?oc=5",
+      "published_at": "2026-12-02T18:30:00+00:00",
       "collected_at": "2026-12-03T10:14:33.418534+00:00",
       "sectors": [
         "storage"
@@ -1647,6 +1735,28 @@
       "verified": false
     },
     {
+      "id": "07b2e2072b2dd2572ff81de8",
+      "title": "Seven Christmas Perks in One Purchase: Get More with the TECNO CAMON SLIM 5G BUY 1 GET 7 Promo - Pinoy Metro Geek",
+      "title_zh": null,
+      "summary": "Seven Christmas Perks in One Purchase: Get More with the TECNO CAMON SLIM 5G BUY 1 GET 7 Promo Pinoy Metro Geek",
+      "source": "Pinoy Metro Geek",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemQtVjZNSEZIczV6Z1htVEZoa0NCcWZJajhLX0k1M2FfWWktYkJrMEY5TmlDNFJpRUc5Wi1vM0EwYk5BRExUbURwYjZlZHYzRjhlcFFYdzdhSmtNUWVGTDFidXZQWk52d0xHc2ZiNlA2akNzR0VZRjNNLVVxdk80X3RNUEp0Qlg0Y0JONHRPTTBMUFR6TkE?oc=5",
+      "published_at": "2026-12-02T06:01:00+00:00",
+      "collected_at": "2026-12-05T17:13:41.006188+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "e23242f3d7cf8e18f3ff080b",
       "title": "U.S. data center construction spending exceeds $100 billion, Bloomberg notes - Traders Union",
       "title_zh": null,
@@ -1744,6 +1854,28 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDVJUWI1eXJuZHF4YURzTkRWMU5IOUNmTjdpYWZEY3RQZUVLeGE4aTB1dG1sVGYwR3pGWTB2cWRacmhVRFJEUzBGQ0p0S2RFbmZoRFBVUl9xd3k0SnpoTjhhbmQ2cDBES2ZsQ0J6Snk4Q3EtLXhON3JoTkxxU3ZOZ2w5MFhYX3dtbFBab0NXRWxpUjE2YkE?oc=5",
       "published_at": "2026-12-02T04:06:51+00:00",
       "collected_at": "2026-12-03T10:14:35.056819+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "cb64366b150882da57d0e200",
+      "title": "TECNO CAMON SLIM 5G Christmas Promo; BUY 1 GET 7 Freebies - TeknoGadyet",
+      "title_zh": null,
+      "summary": "TECNO CAMON SLIM 5G Christmas Promo; BUY 1 GET 7 Freebies TeknoGadyet",
+      "source": "TeknoGadyet",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LYldveDN6UG5pOTFzelEyQVRSckM4TmlaRkRxNFpNVmNMREliRkd2NWxFckNFd3NKWTU0YkNObzhWMzlNQ3RGTUNKOUE2YTNmV24tekliQTd1ZlNua2dFUFFHM0hka2FJdFplX0JqYw?oc=5",
+      "published_at": "2026-12-02T02:28:00+00:00",
+      "collected_at": "2026-12-05T17:13:41.011585+00:00",
       "sectors": [
         "fiber"
       ],
@@ -2546,7 +2678,7 @@
       "title_zh": null,
       "summary": "Why the Philippines is betting on Chinese wind power amid security concerns South China Morning Post",
       "source": "South China Morning Post",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWNfVkxlRmpkOFVybUF0Z1hkTW5GZW9yeGFvUVhMaDVnY2FldHNCdVphRmZGazE4bTlBZmtBb29UaDE1ZXFNdmwyOHVkOHRVeHdpZEZPRERNYnlPUDUwSkhzcXdybmdScDY2TnRtRWdpZ2IyMGgwemE0MGU3ZndWdzdKTkVtak81T1lVdGZmTFkyanh5RFQyS0lSQTY2NF83WXgyOURLdjhBVmlPWXc4c0pCODl1cnNXWWFMT0JsSdIBvwFBVV95cUxNYjdlVzFiQ0RINTFjcmp6UjQ4cnpEamlqOG5BQnE3TEw4U0RsYmdEUUpxc2s4SXd3M2R0aXlIeVQ0U0VfeGNrdzRJWlNvZHZSbGItbEs2RVB2bURaT0Fxcy1fMTZacEpaS3VjMmk2SW1GSlRKMFVIQlpxNEdWSXg3NFBGMnU5VWIyODlMbjlaRTJPMXlEUHRUUzJOSng2cWJvZ1NDTnljUEx3UkdiYVBSMFRGMWNMMmhwLVN5ZlZkRQ?oc=5",
       "published_at": "2026-11-30T12:31:36+00:00",
       "collected_at": "2026-12-02T03:00:48.138180+00:00",
@@ -2730,7 +2862,7 @@
       "title_zh": null,
       "summary": "ib vogt Secures PHP 12.8 Billion Financing For 290-MWp Solar And Storage Project In Philippines SolarQuarter",
       "source": "SolarQuarter",
-      "source_group": "Discovery 01",
+      "source_group": "Discovery 03",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR3dLQ1g2M0pSTTBQRjJJRGthd2JacG5kYzhIUXlSLXVuV2F4WHZfc0ttTzJyLWdDS0FWLWxQdmlCLWtSeDZIeG5PM2FJMEVrYUs0UTRrOE5QS25IYklSdWN1TTNVY0VFLThBS0F0MG9EY2VmZEN6Ym93cjdTM19tS2JzMU5SeWFOSVRSb2YwMlRWMHVsR2h5ZnBEWDRqM3dHTEVZRl9MYzduSnFvWkMwMzdlWUNiemVCN1BBQkFaR2hrVlFVaDdZaFFrTm4?oc=5",
       "published_at": "2026-11-30T11:01:50+00:00",
       "collected_at": "2026-12-04T08:56:34.958191+00:00",
@@ -3061,6 +3193,28 @@
         "consultant",
         "bd",
         "research"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "dc78fd4e6bf1d20af0d5bb48",
+      "title": "European opposition mounts to AI data center boom - ABS-CBN",
+      "title_zh": null,
+      "summary": "European opposition mounts to AI data center boom ABS-CBN",
+      "source": "ABS-CBN",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYUg5b0otTGJTNThjeW9ONVRFVjN0SmVjdHR2Tmx3WTY1dHJ4NEVjT0h5UDBsRG9JY2xCRFU0XzhvVHczMXJFV0ZxaHJ6TFJmcDVxakxHZ2I4bkJIR0Q3X3FBbkgtNER3Z1ZzalNiTGFLZldLa2RCRTYzZ25sYjZacHVKT3YwNXZVWnhUbzRUa0xkMWR0TWFxV3lXUURnMVk4dmZneC1oUFo?oc=5",
+      "published_at": "2026-11-30T03:07:04+00:00",
+      "collected_at": "2026-12-05T17:13:42.429132+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
       ],
       "evidence": "rss_discovery",
       "body_status": "not_fetched",
@@ -4619,6 +4773,28 @@
       "verified": false
     },
     {
+      "id": "462179aad6cbe783c78eaf13",
+      "title": "3rd Annual Philippines Offshore Wind Day 2026 - reNEWS",
+      "title_zh": null,
+      "summary": "3rd Annual Philippines Offshore Wind Day 2026 reNEWS",
+      "source": "reNEWS",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWVvRHJEc2lWNGhReW1ZMTlKMWNPMEIxZGk0czFNaXpvc0pFX3d1OHVGYnNqNlBXcmRtQzY0b1puY2JLNU9kVGZxSzRYUi1BSS05TU5paHMxbEZralFTelJwbTNXRk9mT1QyTVppMlV3UTBhSUU2ZU9kU2l3Tzd3cA?oc=5",
+      "published_at": "2026-11-25T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:00:48.140084+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "b74b074b0722e09b9e701cbd",
       "title": "Globe, NCS Partnership Expands Philippine Enterprise Digital Solutions - Telecom Review Asia",
       "title_zh": null,
@@ -5215,18 +5391,17 @@
       "verified": false
     },
     {
-      "id": "f56b1d13f82decca7f07f5d6",
-      "title": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered batter - Facebook",
+      "id": "425c02249a1d9772aabe3e69",
+      "title": "Industry group, regional think tank boost solar power workforce - Inquirer.net",
       "title_zh": null,
-      "summary": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered batter Facebook",
-      "source": "Facebook",
-      "source_group": "Discovery 03",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaldGX1BVcURoYkNMcjFGb2UwajZ3ZjRQWVpYRk56MVFDTklhaXB0bE5wRkpyTTJEemNoZ2xOcjFYNXVaM2Q2M2Q4ZUZFM0p5cXc4UGZtak1ZMVR3U3JJQ3NpaWhkTlR3dmNTRnNOMDRPay1lX21qY3VXTUNHZ0ppbTNnM2VDeFhCUTVwYWdUV05hSDktLVFBcnpta2JIbVBwN2ZJX0c2MFN1aURqNzBJenR0Z2pDVkQ5VWMwelpLRWJFR2NhWm9XN3c5TlZla3pQcDJJcA?oc=5",
-      "published_at": "2026-11-22T11:17:41+00:00",
-      "collected_at": "2026-12-02T03:00:47.559602+00:00",
+      "summary": "Industry group, regional think tank boost solar power workforce Inquirer.net",
+      "source": "Inquirer.net",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWDA3ZnFMSHJwODExWkVPaXJaNFRDUUI5VGt1dW5NWUxacjJVQWlNWEhIRTJrbUgtVUx5ZzV1WmRSNnF2VHdaWXgtQ3M0NndieWRzN1BtMlFwbExzMWE4SU0xc3kyaE9WZVBMUDhnV24wUFRTQ2pWeEY3RzIxdHBvbE1RbG5pOFoyMnNZckJGT1Rxck1wTkl4cTEzekRGQTBw0gGmAUFVX3lxTE5RR202eU5ja25WM0NIVmNTNmtKN3RaRXpockNIdlEtRTBpTk9pbU9lSVlEVE5MNlQtVTUyczQxc2xTLWNmWEdNRlJfY3pyOXNjSUJwUkJvQmVBeElxZmhfcjZTYjh5TmhQN2NiOXlqV0NhRGhhNjh1OVh5LWE5R3RmSHUwUE5va25ZNmcwa3VOWVdVUEQ5dlN2djl0Sk5IbFVMVHU0WUE?oc=5",
+      "published_at": "2026-11-22T18:05:00+00:00",
+      "collected_at": "2026-12-05T17:13:38.247818+00:00",
       "sectors": [
-        "solar",
-        "storage"
+        "solar"
       ],
       "stage": "unknown",
       "roles": [
@@ -5331,6 +5506,28 @@
       "verified": false
     },
     {
+      "id": "50b985746ad3e8f8c65eb39b",
+      "title": "The National Grid Corporation of the Philippines lifts the red alert status for the Visayas grid as of 1 p.m. Monday (Nov. 23, 2026), citing the increase of capacity import from the Mindanao grid due to the synchronization of Unit 2 of STEAG State Power Inc in Misamis Oriental. Expected demand in the Mindanao grid has declined, allowing it to increase exports to the Visayas grid, it added. As of 1:10 p.m., available capacity in the Visayas grid has risen to 2,645 megawatts (MW), higher than the 2,473MW earlier, while peak demand is now projected to be lower at 2,515MW from 2,527MW earlier. | Joann Santiago-Villanueva | NGCP graphics - Facebook",
+      "title_zh": null,
+      "summary": "The National Grid Corporation of the Philippines lifts the red alert status for the Visayas grid as of 1 p.m. Monday (Nov. 23, 2026), citing the increase of capacity import from the Mindanao grid due to the synchronization of Unit 2 of STEAG State Power Inc in Misamis Oriental. Expected demand in the Mindanao grid has declined, allowing it to increase exports to the Visayas grid, it added. As of 1:10 p.m., available capacity in the Visayas grid has risen to 2,645 megawatts (MW), higher than the 2,473MW earlier, while peak demand is now projected to be lower at 2,515MW from 2,527MW earlier. | Joann Santiago-Villanueva | NGCP graphics Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZGRkNnZId1Y1Mm1icVM4aVRYeWxnbG5sT1NVekx6Ulg0MmE5eGIxU0JQTVVlQW9lLW1JMWZ5dWZxbXZYelNvcFU1cTVvZkliYXJkSUZnLVBNOHl5YjRSWHZWR1lJZ2FYaWFLeUg3THkwZ3dENGJxSmxPaTR5X0RJUDJOdURPNVhjY19aNnQ4ekpaZm9lSkcwWU04UG05aXd0emJnU2FXbkhFN0ZiaEFNTVlRTGRQeUxmS1F2RVd5WTFEZFV2dkF2X3lhdTBReWtMdHNn?oc=5",
+      "published_at": "2026-11-22T08:00:00+00:00",
+      "collected_at": "2026-12-05T17:13:39.787527+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "d75a1a718b8c26f1705046d2",
       "title": "Negros Oriental eyes Korean solar, battery tech for energy resiliency - Inquirer.net",
       "title_zh": null,
@@ -5372,6 +5569,29 @@
         "consultant",
         "bd",
         "research"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "f56b1d13f82decca7f07f5d6",
+      "title": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered batter - Facebook",
+      "title_zh": null,
+      "summary": "Noreco 1, Korean firms ink deal for energy storage systems By Mary Judaline Flores Partlow DUMAGUETE CITY – The Negros Oriental 1 Electric Cooperative (Noreco 1) has partnered with two South Korean energy companies to develop solar-powered batter Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 03",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSkVmcmhmQ1l0UWVQanh0QjV0M0l6SHZXRHZBVERXUWR3aUxpa1BadkhlRmdIZ3pBVENfMXAyWWhLZ2NfY3NtRUppTHJ4T0N6NTRlUnprcEJmZTg0SjRDVHVQaURoemJ3YTFvcjkyYnhpaG1RV0hBeGtaRGpIQzJRX3EwLTFva1lqczBDQlZvMjVDVzItZ214SXU2aGVQT0tvekhlcEZMeTBKMEVQaTc5SmpTSTIzOTJyckVJM0dYY0FDZG9Zc09RWWk4UzkyU1FjZlF3TQ?oc=5",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "collected_at": "2026-12-02T03:00:47.559602+00:00",
+      "sectors": [
+        "solar",
+        "storage"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
       ],
       "evidence": "rss_discovery",
       "body_status": "not_fetched",
@@ -5457,6 +5677,28 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWWlRS19DUG5hMzljRmN1TGl0MHlDVXNNZ29tdE9pa0V4cFY4TFZVbGhHM3pNOTZZTXRuS1hac0hLY3N3djBtdnR3NXpITzB1ZTl3SWJvVzhrYjEyRmxKbmxtMXhoSnVla2hVb25NX0dTam52T2kwSjRIcDd4M243NWRlMkFyUnlPNXF3MzJ3dXlMNmJkTlFKME9QZTdQaVNwZFh3VWpUSF9JOWxaTnVGZTduTmttQWtNbnJoOGJYR3hWT0JEMXg0SHlScHRNN0ZLZDBac1JOLUpwVTVvZUZLZFVDYnYxblI5?oc=5",
       "published_at": "2026-11-21T08:00:00+00:00",
       "collected_at": "2026-12-04T08:56:38.522010+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8ba4ed2c01477d55730f1220",
+      "title": "Trump threatens penalties for US firms building AI data centers abroad - Inquirer.net",
+      "title_zh": null,
+      "summary": "Trump threatens penalties for US firms building AI data centers abroad Inquirer.net",
+      "source": "Inquirer.net",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS0ZiM2JpUi1zMVZNTWhtdFFNUWVGeG9QaS1RbUlZTUxWWUxqbFFiZzRDV1FnRklFNVgwVVhzVlBnQjEwSGVndWVFeHRWQUpVa1BJWHZHem96bElUUFZvWUJWcXdvUjJPTkRDcUVRUnYyU3JVaXJkdWxkZ1pGSE5tSjhEbkp2RzQ1dGNwc2ZPajRDcFBBVnNURDF5WmVYWnQya3JuQ19ZVGJpUlBrLWUxb9IBtgFBVV95cUxPckFWQ3FyWExOck9xTzBJbTMzTjFYTDJETF9hM2tVeXZ2dS11dkRzc0xBbDI2TFd2dGpaSHl1NTMzNHdpUzlsVnBPU0pVVHJ0eFJUYTJwb0hNaGJzZEMtT2w2VkQ3Q1pqSndfRU04R0MxVlJLbjFXYUdCSHRIanFjRFNhc2hWQUZ6SXVBal9TaXJUVFJnd2tkUWdNeVpHSUpDRlVuM1BqY3hjRDNpelcwOWdUWDAzQQ?oc=5",
+      "published_at": "2026-11-21T08:00:00+00:00",
+      "collected_at": "2026-12-05T17:13:42.431427+00:00",
       "sectors": [
         "data-center"
       ],
@@ -6125,7 +6367,7 @@
       "summary": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capacity of the local power distribution system and better meet the growing electricity demand of residents, businesses and other establishments in Daraga and nearby areas. | Connie Calipay; Video by Melrose Lagonoy #IntegratedStateMedia #ISM #PhilippineNewsAgency Facebook",
       "source": "Facebook",
       "source_group": "Discovery 04",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FWDZiN0pfZDFHSWRvLW9mWk56MHB2SlBLbVVYaS0xbmxxQU8yN0tCQWlVTkNjVlR1eFpCcER4Tm1NcGgzZWpibXNuTFd6b3U3cEZ3eGhMQWRYNDJ1RVRyTWVFRmtVVW9wUzB2NUhNNkFMLUxHbmtlMnZfYkdSQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRXNEU255d0ZsbW1xaGM4SEtiNE02UFA5WWo3ZzRjdUFDUVd1WTFZNzJ6Y0JoRmp5bUNueFluSnpua3BrNGFkZkdvZkZkOEJuV0otNHVfbDluSlhwNVYtX0NreG5VUjkwUTBXTmt3a2ZNLUVzNkhNdEFVdDdvZw?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.202378+00:00",
       "sectors": [
@@ -6417,10 +6659,32 @@
       "source": "https://ditosapilipinas.com/",
       "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV09qQWhPUll5bWxPM1RLWEhBWGNudDZtenpHYloydDloa2dFcnBJXzNYWHBlendVY0RmWVR1Ul9UYjRiZElldnJXb0lWWXdYeXdlMUhWdnN6YUZpMDN4elh4cXlpaHJZaVNMTE5LenRTU0prV0lHdTBWcFA2emZCbFlCaEpmSEZvUU1rSFB1Y0hGTm5jQ3JlNDNsWG1zZHk1bXZIQVZiUEdyNmU2LUdOQjN0RVctT1VPRWc?oc=5",
-      "published_at": "2026-11-19T07:30:57+00:00",
+      "published_at": "2026-11-19T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.560393+00:00",
       "sectors": [
         "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "14c489f022d387e5d692ab5b",
+      "title": "Philippine News Agency. . WATCH: President Ferdinand R. Marcos Jr. assures the public on Friday (Nov. 20, 2026) that the Pax Silica initiative will not harm the environment, saying no data centers will be established in the Philippines. He made the statement during a press conference following the conclusion of the #APEC2026 summit in China. | Darryl John Esguerra #IntegratedStateMedia #ISM #PhilippineNewsAgency - Facebook",
+      "title_zh": null,
+      "summary": "Philippine News Agency. . WATCH: President Ferdinand R. Marcos Jr. assures the public on Friday (Nov. 20, 2026) that the Pax Silica initiative will not harm the environment, saying no data centers will be established in the Philippines. He made the statement during a press conference following the conclusion of the #APEC2026 summit in China. | Darryl John Esguerra #IntegratedStateMedia #ISM #PhilippineNewsAgency Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDFYbk81T0I0cWhlcXFieHZSY3B6b0J0QVZBdThuTG5FS0ZSQTYtTFlrX1lBUkt5cFlTdzAtblhVOEd6dHBKMHg5MGQ5QnNwa1VMU24zZC1NeEZpRmtfSTdLT0lMVlBlcXJDTGJxbGQ4MkZwanh6UzFjZGxrblZzTm54QlZtS0owbTF6NlFrOGloZ3hoajU2M08wQV9yM29XNkNSX2paa2Jrek5sTHZfLXFwT3dYbUgtTVRueUx1NXF2a3RGZEdSZW5yUnQzeDRLRlh5anV3?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "collected_at": "2026-12-05T17:13:39.790296+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -7388,6 +7652,28 @@
       "verified": false
     },
     {
+      "id": "70c37009513004f80af938b5",
+      "title": "Is Electricity Considered Telecom’s New Spectrum? - Telecom Review Asia",
+      "title_zh": null,
+      "summary": "Is Electricity Considered Telecom’s New Spectrum? Telecom Review Asia",
+      "source": "Telecom Review Asia",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2JjOFBZaTlNaGxPTlpoUUdzQWUzVmxRa3pGZmF5SE1wSG9zQ2hlM1dMRDhYbkVkU1Qtb01hR0RlUzV0SEtjRnM0UjhudnVQNm5QUllJS2lYUkstcFhacGxnNU1ESUxoM2pHOUdXeVpaYWJwZXVadEhaVkNKeE5YTVdvdk5LZDhLTzNGQ2RPbWpvU3M1b3h5bnU1Zjh2VlMtUXZVUmlHZ1pnUUdBMG1jaQ?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "collected_at": "2026-12-05T17:13:41.005271+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "ef0bac10d89fbf3ee61b487b",
       "title": "The Farm Fresh Foxies secured their Premier Volleyball League All-Filipino Conference Siklab Series semifinal spot after outplaying the Capital1 Solar Spikers, 25-17, 25-21, 23-25, 25-23, on Nov. 14, 2026, at PhilSports Arena. Link to the full story in comment - Facebook",
       "title_zh": null,
@@ -7557,6 +7843,28 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY3hlTWh4ZjUyd0otaXNXSnN0X1AyaXljVXZ4U1pHQy1EM25zMWFHR3JQQ2RNSzFSbE9wSndsZGY2Y2RZaEZyN3dhaU5fXzdPRm12VEZtTXBOUUhJWkw0M0x1d3hybS0wYU9VamUwZG85YTM2b1lnUGtJQVF5dXJ1cEsyeXRJSVhReHQ5UzNRdVlyd3gtV3Y5b3c0YldxVVRsX3RUdE5mNmxPSHUyTVdOMw?oc=5",
       "published_at": "2026-11-15T08:00:00+00:00",
       "collected_at": "2026-12-03T10:14:39.953488+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "fa8bde1c31b2ac48eee80b5e",
+      "title": "Power outages may occur as the Visayas grid will be placed under yellow alert from 5 PM to 6 PM on Monday, November 16, the National Grid Corporation of the Philippines (NGCP) said. Read more: https://www.gmanetwork.com/news/money/economy/1009644/visayas-grid-placed-under-yellow-alert-on-nov-16-ngcp/story/ - Facebook",
+      "title_zh": null,
+      "summary": "Power outages may occur as the Visayas grid will be placed under yellow alert from 5 PM to 6 PM on Monday, November 16, the National Grid Corporation of the Philippines (NGCP) said. Read more: https://www.gmanetwork.com/news/money/economy/1009644/visayas-grid-placed-under-yellow-alert-on-nov-16-ngcp/story/ Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWVZWVzR2QXZWeW56NVg2NjNVQ2JyTlFrTFlXYmlfTnlnY0Vtd0VfVDU1ekN0MHR5dF85dHZDRWlURlR2MGZwRlVqOVJMTnFadUZidWpZZG1oYTBCcHZ5SFBIS0RtNGsyTzFXaVBKZmdocDNTZnNPYkdWR01ybDc5MjUycFlBTG42RldwbE8zS3JYMk9qWGdMbHdmRFZlQ0o2VlFzNlpNX0g5cGRCcTBjOElhNDZNTlliN1ZNa3dST1pRemM5b25EaEUtYUFjS0F3TkNB?oc=5",
+      "published_at": "2026-11-15T08:00:00+00:00",
+      "collected_at": "2026-12-05T17:13:39.776983+00:00",
       "sectors": [
         "power"
       ],
@@ -7821,7 +8129,7 @@
       "title_zh": null,
       "summary": "421 of the Philippines’ 447 off-grid power plants still run on oil. Three countries want to replace that with solar astig.ph",
       "source": "astig.ph",
-      "source_group": "Discovery 03",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUEk5dy1KWE40UURZSW1UUU5zUURiYWYtZmlxTk03amtkc0FzYm9tUHF2elM0T3RmT0JtNE12eU9YX0xFRjhUWVRzd2lkRVJCYlU1NTVpeFBiR01rRjBuSE8yZ3hIazBkcnNSeFFEa0ZCWllTcUlUVm1hN3NpZGItZkxiYw?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:47.568655+00:00",
@@ -8893,17 +9201,17 @@
       "verified": false
     },
     {
-      "id": "462179aad6cbe783c78eaf13",
-      "title": "3rd Annual Philippines Offshore Wind Day 2026 - reNEWS",
+      "id": "e9aedba62bf5876d6794ac42",
+      "title": "Microsoft presses Trump to scuttle ban on Chinese data center tech - BusinessWorld Online",
       "title_zh": null,
-      "summary": "3rd Annual Philippines Offshore Wind Day 2026 reNEWS",
-      "source": "reNEWS",
-      "source_group": "Discovery 02",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWVvRHJEc2lWNGhReW1ZMTlKMWNPMEIxZGk0czFNaXpvc0pFX3d1OHVGYnNqNlBXcmRtQzY0b1puY2JLNU9kVGZxSzRYUi1BSS05TU5paHMxbEZralFTelJwbTNXRk9mT1QyTVppMlV3UTBhSUU2ZU9kU2l3Tzd3cA?oc=5",
-      "published_at": "2026-11-10T10:05:18+00:00",
-      "collected_at": "2026-12-02T03:00:48.140084+00:00",
+      "summary": "Microsoft presses Trump to scuttle ban on Chinese data center tech BusinessWorld Online",
+      "source": "BusinessWorld Online",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3FEMk1fd1RRNUEwMDNYZFZ5bEtxV0ZqMXF6aVhjM0lkYXZDeXB4bG9YMEZoaVdZVnh0RXF0N2I3dE1SeHpnaW9SMmpjUWt3cUtqcUpYV1dlel9WSkM4QkxEZmJxLVAzeHc1UlliTFhPSmhaalpZakhPaW1EVnhLdVNIdFZqclZTWFhXeU5YRFg0Y3JKeDJ4bDhXVVRsaWpHR1pXNGphU2xMRlVpQWQ1MkU3bkpzamZmN1RxQUln?oc=5",
+      "published_at": "2026-11-11T08:00:00+00:00",
+      "collected_at": "2026-12-05T17:13:42.429628+00:00",
       "sectors": [
-        "wind"
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
