@@ -1,18 +1,18 @@
 {
   "schema_version": "12.2",
-  "generated_at": "2026-12-04T23:15:44.132501+00:00",
+  "generated_at": "2026-12-05T07:43:48.495482+00:00",
   "run_status": "ok",
-  "last_success_at": "2026-12-04T23:15:44.132503+00:00",
+  "last_success_at": "2026-12-05T07:43:48.495484+00:00",
   "source_health": [
     {
       "source": "Discovery 01",
       "status": "ok",
-      "accepted": 43
+      "accepted": 51
     },
     {
       "source": "Discovery 02",
       "status": "ok",
-      "accepted": 53
+      "accepted": 51
     },
     {
       "source": "Discovery 03",
@@ -22,12 +22,12 @@
     {
       "source": "Discovery 04",
       "status": "ok",
-      "accepted": 41
+      "accepted": 42
     },
     {
       "source": "Discovery 05",
       "status": "ok",
-      "accepted": 27
+      "accepted": 30
     },
     {
       "source": "Discovery 06",
@@ -37,7 +37,7 @@
     {
       "source": "Discovery 07",
       "status": "ok",
-      "accepted": 41
+      "accepted": 40
     },
     {
       "source": "Discovery 08",
@@ -47,22 +47,22 @@
     {
       "source": "Discovery 09",
       "status": "ok",
-      "accepted": 13
+      "accepted": 12
     },
     {
       "source": "Discovery 10",
       "status": "ok",
-      "accepted": 14
+      "accepted": 17
     },
     {
       "source": "Discovery 11",
       "status": "ok",
-      "accepted": 40
+      "accepted": 43
     },
     {
       "source": "Discovery 12",
       "status": "ok",
-      "accepted": 4
+      "accepted": 5
     },
     {
       "source": "Discovery 13",
@@ -132,10 +132,98 @@
     {
       "source": "Discovery 26",
       "status": "ok",
-      "accepted": 31
+      "accepted": 29
     }
   ],
   "items": [
+    {
+      "id": "effdb77c9876a9abad49e3c7",
+      "title": "Samsung Galaxy A07 5G Full Specs, Features, Price In Philippines - PhilNews",
+      "title_zh": null,
+      "summary": "Samsung Galaxy A07 5G Full Specs, Features, Price In Philippines PhilNews",
+      "source": "PhilNews",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQzQwZTFWeWlna19pU0lHUzdRYmI4Y3BySmdFWXRjY2lEaWdXVU1XU2NQa1F4UElWVUFLR21hRTFrdm9pSDNhYXRwUW9nZ3YwaHliREFtSEJoQi1mNThMLUc5WElyWFMwTkVNRExFRTZUN1JadTNMZ3Z3dkFhaUJqNDQ1SlVRek9wNU5jUHE4eHFZcDdmWVVveUx3?oc=5",
+      "published_at": "2026-12-05T04:59:26+00:00",
+      "collected_at": "2026-12-05T07:43:42.254995+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "240204b04497de0211fbec81",
+      "title": "HONOR, Globe offer holiday deals on 5G smartphones - Daily Tribune",
+      "title_zh": null,
+      "summary": "HONOR, Globe offer holiday deals on 5G smartphones Daily Tribune",
+      "source": "Daily Tribune",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDZna2NMYjRFM05yNExoZTNmYWRoeVFaTDVXVnJVN2FMU1RqcmNWT2xEUm1JV1BWbEJlTHl4OUR4bFRPd0ZfRmJub0tIUFhYRTNabHdtRDJlRVJpSmZvbjlSeVF4djUzVmNTeXhSSW9rdmFvZkdPWXZkZHZIN1hpbWZfc0haZ1FBeERn?oc=5",
+      "published_at": "2026-12-05T02:41:21+00:00",
+      "collected_at": "2026-12-05T07:43:42.248025+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "8f36e7ab726ec49af24303c3",
+      "title": "Ombudsman Jesus Crispin Remulla said the charges cover 28 solar energy contracts, of which 25, he said, have failed. https://tinyurl.com/mspmxt4d | via ONE News - Facebook",
+      "title_zh": null,
+      "summary": "Ombudsman Jesus Crispin Remulla said the charges cover 28 solar energy contracts, of which 25, he said, have failed. https://tinyurl.com/mspmxt4d | via ONE News Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 01",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQanVrZ3Z2YUsxSDZWX2FoWkVIQlEyaXo4Y3pXWm9xeWVqbzFjaUNkUDUtZTliQUg1VzhDeHlTbXU0b0JWeUdnUmFUS0xwNUJkVWZKTGl2NFpwQ0IzbmZZODIwUGw4Y1dmdDUtVVZrRjFHRTN2NEhtb1poQ2tnc0FLYkxUaFNsZWRvWW5CQlRCcFd6RVNTR25ldks3TGhJa24wNGhnNUpEMnBCTVZldmhybUdYREt5blNoSTJTck5IcjVlSXI0TllFUnRVa3JQdWQ2VW0xYWpvejdIdGwwLUE?oc=5",
+      "published_at": "2026-12-04T23:41:04+00:00",
+      "collected_at": "2026-12-05T07:43:39.316316+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "e0d12ada502fb21ee75364db",
+      "title": "VinEnergo Launches 126 MWp Solar Project With DOE Support - Wazzup.PH",
+      "title_zh": null,
+      "summary": "VinEnergo Launches 126 MWp Solar Project With DOE Support Wazzup.PH",
+      "source": "Wazzup.PH",
+      "source_group": "Discovery 26",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOG9VUzM2dWdGSWRZM0V2SndTV1YzbFJENnp1aUY5RmdNSkdpOS12YXJwNEYxSTU2ZnRHdUVCcl9zVXYxVERnMjlDbmczTkdZYVU2ampkQ2QzTU5LbmlrUTlmV0dMdTJzd3E3WGhwN0x5bHBLT2ZNbHpiZ2xmY0dYS3V5dVFsMkU?oc=5",
+      "published_at": "2026-12-04T23:23:01+00:00",
+      "collected_at": "2026-12-05T07:43:48.494994+00:00",
+      "sectors": [
+        "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
     {
       "id": "22897e50aea8a06825bf8005",
       "title": "Offshore Wind Projects Face New England Winter Test as Philippines Builds Port - gadget.qoo10.co.id",
@@ -801,6 +889,28 @@
       "verified": false
     },
     {
+      "id": "25485f485fcd18060ce89506",
+      "title": "$337M Hazelmere Data Center Project Rejected Following Community Opposition in Australia - Construction Review",
+      "title_zh": null,
+      "summary": "$337M Hazelmere Data Center Project Rejected Following Community Opposition in Australia Construction Review",
+      "source": "Construction Review",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUIxYWlYZlBJZ1RqUnNLU0JCek1yaWphYnJ6ZzdQNXRoUENtX3JXVG9PYWt0b1FxZ0N6NmwxejA3eS1hMC1VcFdUTXB0dGZQZVRIUVNIcjFWcEVwNjdidUFiZmRtekhjR2dRMGl4OWZiVS1fQUEwTjNYUTJUVnZWdHR1TGZ0R2Q4S3ZZTnY5VlpfcHg3aFZ2OGJTZFhydGtHeWFuR3NTNDdueHEzd3hQWDA4QUJTWTRCTklXY1NnSk43ZGc?oc=5",
+      "published_at": "2026-12-03T11:21:51+00:00",
+      "collected_at": "2026-12-05T07:43:44.125998+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "0f6486353b4e015e3da94bfc",
       "title": "$2.3B Bryant Ranch AI Data Center Project Near Midland to Include 486-MW Power Plant - Construction Review",
       "title_zh": null,
@@ -903,6 +1013,28 @@
       "sectors": [
         "storage",
         "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "0e772518846690a8fe3826a4",
+      "title": "Starmason Breaks Ground on $480M Data Center in Ho Chi Minh City - Construction Review",
+      "title_zh": null,
+      "summary": "Starmason Breaks Ground on $480M Data Center in Ho Chi Minh City Construction Review",
+      "source": "Construction Review",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19SSGtHSDVWdzU4cWNwVmhMUURLMEFnZm5xbnRnYnFQQ3EzV0paTFNlLXNYRERuNFlmWXRhUGpZcy12Ni1zZHBTZ3plV0ctYmJWX2tHYXNaNGpMdWFzaDR4YThoOW95c2lBZmRiVXh3Yldld1VPZVRyTFB4cUNhSlhTdTVVaGhTdHNmcEFYckU5cHVTRDJJeVMtQzhxd3VBZVpz?oc=5",
+      "published_at": "2026-12-03T07:21:51+00:00",
+      "collected_at": "2026-12-05T07:43:44.125458+00:00",
+      "sectors": [
+        "data-center"
       ],
       "stage": "unknown",
       "roles": [
@@ -2080,7 +2212,7 @@
       "title_zh": null,
       "summary": "[SMM PV Flash] VinEnergo Breaks Ground on 126 MWp Sagay Solar Project in the Philippines Shanghai Metals Market",
       "source": "Shanghai Metals Market",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 01",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVmp6YjhpbGVjN0NfX2M5YV9nb05uQ0V4enhLa3ZITjZjQW5WWlJpNVI4d09ZSmFiU19Ud2lXRWlpVF9xcTNkYVp3RWFwQUpXMWF0Z05BZXpEY3o2TEtRR19oT2h4eXlHYWJueXZIaW5fTEE5RHdGYkpHNDRDVVUxbGxKZGgzUExnSFpYNHdVRGtGeFJTM1lydDg2bGlHT0d4OEE3RmU4endkLTRTczFfZWJ6a19IR1lBaXNTQVFCdmtBM3V4S1lwNy1oS1o2anBLbGFoUUFGbzdzMzhPSHJqYkNTSUZ0Qk13NDkxZi1oTklabzA?oc=5",
       "published_at": "2026-12-01T06:25:00+00:00",
       "collected_at": "2026-12-02T03:00:47.560988+00:00",
@@ -2935,28 +3067,6 @@
       "verified": false
     },
     {
-      "id": "5a3c46d0e15581d1dd4e5d38",
-      "title": "ERC clears grid links for battery projects in Isabela, Capiz - The Manila Times",
-      "title_zh": null,
-      "summary": "ERC clears grid links for battery projects in Isabela, Capiz The Manila Times",
-      "source": "The Manila Times",
-      "source_group": "Discovery 04",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzFkcjRvZkwxSFl2WE9iNDlGMEdHSWF4anlFemxLdHlycVdvN3NpejNEWTROTjJaOUMzUVRBSUNqelFpbXd3S2R4QVcwZmJsRUdnVDlLUklONzZqQzRETWVRVlUyVzhqMkw2N1JRZkFHX1hZYWRfeGkzV2ROSGNRYTNnTDVBY3ZTTFhGclFlc0hYem9meHhweTd2Umd2UC1lYzJPQTUwVmhLXzlPZmJucUNab3l2ZUpzeThqQUVDSGdtbTU4aEpB0gHMAUFVX3lxTFB6OVNIVnF3eV9SSmw5TWRZY28zZDV0c19zeWZtQlpoZzFpVFpxa05rczBXVEdrNGlFWUdqUllhTkVMQnlhZmhMQzZDdWtua1VwU05ULUh3enlZUXpsTElaSnBBWVR0ZlZmeV9ZU3RoVHl2X2dNak94X2RaWjBmNFM0OVJpYUxXVWdjYjIwMm1kTXZFYmlNYUZKSUtZbmJrZjRZQjZuY2pGR2FSb2ZGeThGYnZTMVQ4djNEcUcyY1Rua3hCU0Y0eE5feFBKYQ?oc=5",
-      "published_at": "2026-11-29T23:36:38+00:00",
-      "collected_at": "2026-12-02T03:00:49.220248+00:00",
-      "sectors": [
-        "power"
-      ],
-      "stage": "unknown",
-      "roles": [
-        "research",
-        "bd"
-      ],
-      "evidence": "rss_discovery",
-      "body_status": "not_fetched",
-      "verified": false
-    },
-    {
       "id": "1423428569b952b783f2b72b",
       "title": "Peru counts 22 solar plants totaling 1,241 MW of installed capacity - energynews.pro",
       "title_zh": null,
@@ -3012,6 +3122,28 @@
       "collected_at": "2026-12-02T03:00:47.559757+00:00",
       "sectors": [
         "solar"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "5a3c46d0e15581d1dd4e5d38",
+      "title": "ERC clears grid links for battery projects in Isabela, Capiz - The Manila Times",
+      "title_zh": null,
+      "summary": "ERC clears grid links for battery projects in Isabela, Capiz The Manila Times",
+      "source": "The Manila Times",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSzFkcjRvZkwxSFl2WE9iNDlGMEdHSWF4anlFemxLdHlycVdvN3NpejNEWTROTjJaOUMzUVRBSUNqelFpbXd3S2R4QVcwZmJsRUdnVDlLUklONzZqQzRETWVRVlUyVzhqMkw2N1JRZkFHX1hZYWRfeGkzV2ROSGNRYTNnTDVBY3ZTTFhGclFlc0hYem9meHhweTd2Umd2UC1lYzJPQTUwVmhLXzlPZmJucUNab3l2ZUpzeThqQUVDSGdtbTU4aEpB0gHMAUFVX3lxTFB6OVNIVnF3eV9SSmw5TWRZY28zZDV0c19zeWZtQlpoZzFpVFpxa05rczBXVEdrNGlFWUdqUllhTkVMQnlhZmhMQzZDdWtua1VwU05ULUh3enlZUXpsTElaSnBBWVR0ZlZmeV9ZU3RoVHl2X2dNak94X2RaWjBmNFM0OVJpYUxXVWdjYjIwMm1kTXZFYmlNYUZKSUtZbmJrZjRZQjZuY2pGR2FSb2ZGeThGYnZTMVQ4djNEcUcyY1Rua3hCU0Y0eE5feFBKYQ?oc=5",
+      "published_at": "2026-11-29T16:00:00+00:00",
+      "collected_at": "2026-12-02T03:00:49.220248+00:00",
+      "sectors": [
+        "power"
       ],
       "stage": "unknown",
       "roles": [
@@ -4247,7 +4379,7 @@
       "title_zh": null,
       "summary": "Mingyang Eyes Offshore Wind Projects in Philippines Offshore Wind",
       "source": "Offshore Wind",
-      "source_group": "Discovery 26",
+      "source_group": "Discovery 02",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTTVMeElXM240UkxRVWRueC1lVW1xUWJZSUF5MzdpVjNUR1p6bEtsdEpDT3BmeE1JcExrS1FRT2xuRlNUZjgyWjB0R2xtdHBtYklXSHpzOUNwNVBQTHJ3bXNPa09SbjFONkFBV05fdWFKeF91X0JjczJGMmdmaEVYMEwtYmRfV054Z0IzY2hLdFRwMzljRUE?oc=5",
       "published_at": "2026-11-25T11:06:31+00:00",
       "collected_at": "2026-12-02T03:00:48.138713+00:00",
@@ -5655,7 +5787,7 @@
       "title_zh": null,
       "summary": "PetroGreen, Ming Yang partner for 2 GW offshore wind project in Philippines Powerline Magazine",
       "source": "Powerline Magazine",
-      "source_group": "Discovery 02",
+      "source_group": "Discovery 04",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkotdlE1UHZWc2R4a0JOUnYzLUdiMU5rSllmY3NDZkFFbm1uZTdqX29uRlNwY1BQQUJ1SDFvcXJwZF9kRG1Dd0VXR0tIUV8wWFJWZ2ZibUJqcFhDVzNvTm8xRC1EdElvZUVtNFc4Rjh2TGU3bXlHUk0zTHVSXzB5T01Xc29QcTRLUUJxUmtqWGVqdjNyellQcnd1bUVmZ2pTRG5mQTJ0UGVFeUh5OFhBNHJGRQ?oc=5",
       "published_at": "2026-11-20T08:00:00+00:00",
       "collected_at": "2026-12-03T10:14:32.952174+00:00",
@@ -5809,6 +5941,72 @@
       "verified": false
     },
     {
+      "id": "afd9eb3d27be6ded1c21880e",
+      "title": "US funds study for 2,166-kilometer Philippine subsea cable to secure data center backbone - Manila Bulletin",
+      "title_zh": null,
+      "summary": "US funds study for 2,166-kilometer Philippine subsea cable to secure data center backbone Manila Bulletin",
+      "source": "Manila Bulletin",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWUxLMTF2dElPV0Zlbnd4ejI2dm5ZQXFiSUUxcExwZjVsV3QzZ3gzMS1sbklXX0ZkeFNvQzlkUndiX2Y4UlZSOUZEMURTb3U5dnowX0toZF9KRUFiMEFXMWJWM01iR2hrNzZJVUQ1MjRvUFZoa3d5QllDQk5xU3k3b0RReUtfQVBfbE9ONmlsOWJGdHlUeXljekx2ZW85WXJGazJTSzBibENocFFqWmRyZ1M1aXg3ZHli?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:41.217379+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "ee6c4a2153db3d9ad0d51bc5",
+      "title": "The Western Towns Competing With Data Centers For Water - WorldAtlas",
+      "title_zh": null,
+      "summary": "The Western Towns Competing With Data Centers For Water WorldAtlas",
+      "source": "WorldAtlas",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRWlmRS1DeHBNWlZWQWhhU3hQUUYzbGNOQ1BTM2RlU00wSFhXOFk1ZGkxOVVmdkJrZ2xHSWdveVc4Vzkwazc2enF4Ry1JYmotUGQxSlFNWEx6VjdzSW9qY3RDal80ai1jX3IyQzVoRUtXSEpIWndzXzR0UTVxaHYyWG1XdW1hVmlIUVJlLTNRdWU1RFJjOG53ZQ?oc=5",
+      "published_at": "2026-11-20T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:44.126909+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "52dba02b4624324a10ee9f96",
+      "title": "Marcos says nothing in Pax Silica deal justifies protests, insists no data centers planned - The Global Filipino Magazine",
+      "title_zh": null,
+      "summary": "Marcos says nothing in Pax Silica deal justifies protests, insists no data centers planned The Global Filipino Magazine",
+      "source": "The Global Filipino Magazine",
+      "source_group": "Discovery 05",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2UwbVZHcUNOTFM0aGVuOGlVRVZOVTZpSmctWUJSUEdJOXVld1NBSlNteXJYYW1QUV9NclFfV3NKUFJMSURTSXJRa3VwVFBxOENkZjB5Ny04bWpOVDMwQ01DRjBkT0xNQkNsRUZuYnhnQ0QwZERWc3h1bVZ1NUNnejByT0ZBMzdPLUt3RlJNY2JTQnlKY1ZUQ0ZyQU14a0ZGTHRRUUU1S0d4OURjbTNBNjRUZmoxZEY5MHk3eE15a2plY3lYendz?oc=5",
+      "published_at": "2026-11-20T06:53:24+00:00",
+      "collected_at": "2026-12-05T07:43:41.225010+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "33425ce5a189c4f4531257c6",
       "title": "DENR vows strict environmental safeguards as PH expands renewable energy development - thechronicle.com.ph",
       "title_zh": null,
@@ -5927,7 +6125,7 @@
       "summary": "Philippine News Agency. . The newly constructed 20-megavolt-ampere (MVA) Cullat Daraga Substation which is set for blessing and energization on Friday (Nov. 20, 2026) at Cullat, Daraga Albay. Once operational, the facility is expected to expand the capacity of the local power distribution system and better meet the growing electricity demand of residents, businesses and other establishments in Daraga and nearby areas. | Connie Calipay; Video by Melrose Lagonoy #IntegratedStateMedia #ISM #PhilippineNewsAgency Facebook",
       "source": "Facebook",
       "source_group": "Discovery 04",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRXNEU255d0ZsbW1xaGM4SEtiNE02UFA5WWo3ZzRjdUFDUVd1WTFZNzJ6Y0JoRmp5bUNueFluSnpua3BrNGFkZkdvZkZkOEJuV0otNHVfbDluSlhwNVYtX0NreG5VUjkwUTBXTmt3a2ZNLUVzNkhNdEFVdDdvZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FWDZiN0pfZDFHSWRvLW9mWk56MHB2SlBLbVVYaS0xbmxxQU8yN0tCQWlVTkNjVlR1eFpCcER4Tm1NcGgzZWpibXNuTFd6b3U3cEZ3eGhMQWRYNDJ1RVRyTWVFRmtVVW9wUzB2NUhNNkFMLUxHbmtlMnZfYkdSQQ?oc=5",
       "published_at": "2026-11-19T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:49.202378+00:00",
       "sectors": [
@@ -6157,6 +6355,50 @@
       "collected_at": "2026-12-04T23:15:38.027478+00:00",
       "sectors": [
         "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "c7fcb8e90d3383f66955864b",
+      "title": "Scientists Find Clouds Change Offshore Wind Farm Power Output - cwibc.co.id",
+      "title_zh": null,
+      "summary": "Scientists Find Clouds Change Offshore Wind Farm Power Output cwibc.co.id",
+      "source": "cwibc.co.id",
+      "source_group": "Discovery 02",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xRlhwV3VJSHg0bkFkTDlYcUtBTHdPUEVjaWRyNEljb3R3V1JJVU5TelZlYkN6UUF6V0Z2UXhDRElwc3ZnYk14MF9GNTZtUFNwNUxhZmllZ2VxeEVpZkNfOWoyYnlGQjA?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:39.782492+00:00",
+      "sectors": [
+        "wind"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "3dedd99e5bad2993e1c309e2",
+      "title": "Navaris Commissions 39.9 MW Dalkendorf Wind Farm In Germany - SolarQuarter",
+      "title_zh": null,
+      "summary": "Navaris Commissions 39.9 MW Dalkendorf Wind Farm In Germany SolarQuarter",
+      "source": "SolarQuarter",
+      "source_group": "Discovery 10",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQkJBYWpLaGctbTIxRnF3QmtzRnNPY2RpcXRrbTA2ZVFlMHROa3hGVzIwT3Z3YnRYRHAtUTIxOGlORWl6MWtuaEl2dmNUTWpzTi1KYTdJdG5Pc1FQUTdTTnRuRzBuSmg4T0ZpQnJMeWNfMFFQd3diajdoU2JVOTh2RFVObENRZFpKTkkyY1JJckoyUVFrTzdBMXlsS0M?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:43.485921+00:00",
+      "sectors": [
+        "wind"
       ],
       "stage": "unknown",
       "roles": [
@@ -6942,6 +7184,28 @@
       "verified": false
     },
     {
+      "id": "11da52d0c6326d85c85f7163",
+      "title": "Meralco boosts Quezon City power capacity with Commonwealth substation upgrade - Manila Bulletin",
+      "title_zh": null,
+      "summary": "Meralco boosts Quezon City power capacity with Commonwealth substation upgrade Manila Bulletin",
+      "source": "Manila Bulletin",
+      "source_group": "Discovery 04",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUE51c0FRbFI5NDBEdkpDb0huMFVkc2JnRlZ6UmhlZHdfc1FnMHlfek5iMkVxTG1KVDd3Q0tGTmliRE42SHlSSlpEdGJlTGRlVUpiVFVvaW5GelVlUlh4UUp1Q0Y5TUNVY0tETzdMSVRMdmYzdzFfaXJCQ1ZkM2tLd19UV1hMZFMtb3hiZUtJUExkaVNlUy1LRUdOSkJscEZMLVpuM0VDVlMzaVE?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:40.759013+00:00",
+      "sectors": [
+        "power"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
       "id": "b4acb864ab7bced3cc5c55df",
       "title": "The Philippines’ ‘solar surge’ leaves many Filipinos behind - Eco-Business",
       "title_zh": null,
@@ -7220,7 +7484,7 @@
       "title_zh": null,
       "summary": "DW News. . Could the infrastructure powering chatbots and businesses also support military operations — and potentially become a military target? Data centers have come under attack in the conflicts in the Gulf as well as in Russia and Ukraine. As tensions between China and Taiwan heat up, Southeast Asia is watching closely, with major AI data hubs under construction across the region. #PaxSilica #ASEAN #dwbusiness Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 11",
+      "source_group": "Discovery 05",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR01UaWtDLTl5SXBqZFNCazRGa3lTb2VHdWQxVHljUjJWVzcwaUlib1hJQ2ZBZXFoMVNxZUprWC02U25abTBVS3FVQllEMTBSdElkUzhXS05ha2hPaFRYMWFWQWl1LVhESEM0QzNOWDg0a3lQQUI2b1lfN3czZGV3WUF3Rm9MOWxfOUZEMHBhOG5CR1hKbWViMl96MDN1T0JzT1FRMTJ3SkotMjF2eWhCSmtVc1NoellPeUV5YnRDLUdwS3ptX0liMFJIank2TVJrMS1KdDYzRjFNVlFoajZF?oc=5",
       "published_at": "2026-11-15T08:00:00+00:00",
       "collected_at": "2026-12-02T03:00:51.976971+00:00",
@@ -7381,7 +7645,7 @@
       "summary": "Surging Farm Fresh eliminates loaded Capital1 from PVL All-Filipino tilt WATCH: The Trisha Tubu-led Farm Fresh Foxies power their way to solo second place with a 5-2 record above mighty Creamline in the 2026 PVL All-Filipino Conference after a thrilling four-set win over the freefalling Capital1 Solar Spikers on Saturday, November 14. Despite boasting an MVP trio of Bella Belen, Vanie Gandler, and Erika Santos, Capital1 bows out of contention with a 2-5 record after its fourth straight loss – a skid that included consecutive blowout sweeps to Creamline (4-2) and undefeated Nxled (6-0). | Video by JR Isaga/Rappler Facebook",
       "source": "Facebook",
       "source_group": "Discovery 01",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQM3Q5a0UzTjc5LW92WU1wOGs2SjkwZG13bS1pQlNpQ0xHRXlJQzZOaGFDMXR0TmZ6R3FBSnoydHdrSjAxSDlJM3V5c2tfWEIyM2FOenRyQVFiWmNjd3BHZXRRTzc5YUFRUkZ3aTFvcU9RcXdIN2NoUkx4LTlIemVPTGpqZW93WUdSWDM2RkdwT2IzOHBFYTFXSmdDUlRBUWhqSWR3cFlBa3g3LWJqQjF0UThHODh4QXNxbHBVYWpEVGFfNWFZQjJGRXgzVVNLcGdZNWttWkhteUplWTFw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcTE5VUdLV2VaZEczeDc5TTBULXBSbC1LUDdObmZ3bTFGb1M4OXh5U0JwUHdoS3J1aXdKbXRBYnE5NjdVSmFiTFdwbmdpc2N6UUpUZ2ZZRGdCdUtxbnJiTFgtbFphaTJXVjg2dkFEVjRNamFzRjhIeEFWMDFXQnZubE40enNDU3FOTHJLRmJYZnpNd0FoRG44TFFFNFIwSzYxTnJBelJJdWxiekhaMDQzRjVJSl9Rb3hBTVlFcHBDREhxR2RVYmpUMm1GMXBNMGpTRUZOQl8zSThpTVU?oc=5",
       "published_at": "2026-11-14T08:00:00+00:00",
       "collected_at": "2026-12-02T03:02:28.868205+00:00",
       "sectors": [
@@ -7828,10 +8092,32 @@
       "title_zh": null,
       "summary": "GMA News. . A scientist weighs in on Pax Silica and AI’s thirst for minerals | The Howie Severino Podcast In this conversation, geologist Dr. Rene Claveria weighs in on the science behind Pax Silica, the planned AI and manufacturing hub in New Clark City. While the project promises economic growth, it raises serious environmental red flags. From increased mining to the massive water and energy demands of mineral processing and data centers, how will the Philippines protect its water supply during droughts like El Niño? Watch the full discussion to see why science must guide economic policy. How should we balance tech growth with environmental protection? Dr. Rene Claveria’s views and opinions are his own and do not necessarily reflect the stand of Ateneo and his department, Environmental Science. Facebook",
       "source": "Facebook",
-      "source_group": "Discovery 11",
+      "source_group": "Discovery 05",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU2RJMjRCcEFjWjg3M1VzTGQtZXlZSmFPei0wNXg1UG1aN3lOTzJMeWVjZVE5MTVscENKTHFtc0k2TjZXZC12OGJTZlpRSEdDVjZZNERPaVNSR3pBVTlOZ2JETzJoT2NsWHQ0YWQzRklPTnpEa1ZIYlVnU3F3YURDa0FNQzBZemx2QlJwaHMwZUkwVU50NWhLX0xpUDlUa2VscjNDLXRObTBZVlhQQTVQeFcxQ256bjlwa1VmeXRHZ2oxS1pRZnRQU0pNdTZTVmdNeEtwYQ?oc=5",
       "published_at": "2026-11-13T08:00:00+00:00",
       "collected_at": "2026-12-04T08:56:38.518922+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "14a3bfea98949d0a22f422c1",
+      "title": "Global data centre construction to peak in 2030 - Oxford Economics",
+      "title_zh": null,
+      "summary": "Global data centre construction to peak in 2030 Oxford Economics",
+      "source": "Oxford Economics",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcDNfVHp0QzQ2WU1rNHRMY1g5SEptSTFBSW1BbWZLcXg0eUU5eU9lQkhpTFJVRFFmQ2ZRVmhYY3hnbG5hcGFSZ01jTWhLWDRzeWlrbmlNNkg5MV9FQjlYeXBRZmtIcTVVcEdKVUVydjhWaXlrQ0FNZDc3RzU3RnlibU14d0ZGUlBWNU02NVBGV2R3b1U?oc=5",
+      "published_at": "2026-11-13T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:44.121758+00:00",
       "sectors": [
         "data-center"
       ],
@@ -9281,6 +9567,50 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHNwZHBqQm9Fa0ZsVnVFbHJDTWlRZlBqUEwwc1ozbXBfNUo2cEc4aU9tamtNSWxZMGlhclRWZzI0QmFMSzVkS3RmSURGZDFCOG16Y1Y5YmVHaFdDcGlMTjVCU0Q2X1h5NmVVOFFubnExbEZNWDFFOEk0NUZHTVFWaGdJMHhCVFF5NWFtLWlzUHVnMkEySHpVaFg0VGFkYVE?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00",
       "collected_at": "2026-12-03T10:14:36.467805+00:00",
+      "sectors": [
+        "data-center"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "935fe1e6d8d6edb73757b73a",
+      "title": "Globe offers free premium access to 11 AI tools this Christmas MANILA – Globe Telecom is giving its customers free premium access to 11 artificial intelligence (AI) tools through its \"AI Fiesta\" platform this Christmas. The telecommunications giant made the announcement during its ‘The Blueprint by Globe: Holiday Edition’ on Monday in Bonifacio Global City, Taguig. Globe chief marketing officer KD Dizon said the company is the first telecommunications firm in the Philippines to provide free premium AI access to its customers. The platform is accessible through the Globe One app. Under the promo, Globe Circle and Globe Platinum subscribers will get complimentary access from Nov. 15, 2026, to Jan. 16, 2027. Meanwhile, Globe Prepaid, Postpaid, Broadband, and TM customers will have free access from Dec. 1 to 31, 2026. \"Technology makes the greatest impact when people know how to use it for their inherent benefits and advantages,\" Globe president and CEO Carl Cruz said. \"We want to br - Facebook",
+      "title_zh": null,
+      "summary": "Globe offers free premium access to 11 AI tools this Christmas MANILA – Globe Telecom is giving its customers free premium access to 11 artificial intelligence (AI) tools through its \"AI Fiesta\" platform this Christmas. The telecommunications giant made the announcement during its ‘The Blueprint by Globe: Holiday Edition’ on Monday in Bonifacio Global City, Taguig. Globe chief marketing officer KD Dizon said the company is the first telecommunications firm in the Philippines to provide free premium AI access to its customers. The platform is accessible through the Globe One app. Under the promo, Globe Circle and Globe Platinum subscribers will get complimentary access from Nov. 15, 2026, to Jan. 16, 2027. Meanwhile, Globe Prepaid, Postpaid, Broadband, and TM customers will have free access from Dec. 1 to 31, 2026. \"Technology makes the greatest impact when people know how to use it for their inherent benefits and advantages,\" Globe president and CEO Carl Cruz said. \"We want to br Facebook",
+      "source": "Facebook",
+      "source_group": "Discovery 07",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTlJtZ0ZRd1hwNnRJZzFEZ25jWUdQMlFad2dPT1JDOHh3MXhjaTBnNFBteThvSmxJRXFVdEtiN1J1aHliNUJJTXZ4Z1BqdmgxYm51eFBnTGRPZTdqLS1uT0JIRXdJVzRMZ3R2U1dVdEU1WUJjTzNkSFJJMjZFSUFjRUJrUVJQOWZWa0ZHLWY2TmNyVFhiUFdWZ3RZcDFRc09DY3pGbDI1cE1WV196djBuQlpBSjFtMFI1Z0t0cXdUazJKd25uZklWNVBnQ0JxOFVrWUxUSg?oc=5",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:42.252296+00:00",
+      "sectors": [
+        "fiber"
+      ],
+      "stage": "unknown",
+      "roles": [
+        "research",
+        "bd"
+      ],
+      "evidence": "rss_discovery",
+      "body_status": "not_fetched",
+      "verified": false
+    },
+    {
+      "id": "dc672b68b73887d6b2bdfa1b",
+      "title": "Despite vote, Ashville data center construction continues - Yahoo",
+      "title_zh": null,
+      "summary": "Despite vote, Ashville data center construction continues Yahoo",
+      "source": "Yahoo",
+      "source_group": "Discovery 11",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdVNIWi1rck56Wk5jUFhGUTVJWDlROUZncjJRRTlqUURycHVySGtrenY3elZWTS1DdEpSeTlQRGFzbFRzb0ZaRV80Wm1NeHR5dERIbEhRNWJZdUdYdndfazFFdzdjaGNOSi1icU1FTUVOdVhCWk9zOElRTzdid3I4eGhCWjZPS3BabTROejJjemw?oc=5",
+      "published_at": "2026-11-09T08:00:00+00:00",
+      "collected_at": "2026-12-05T07:43:44.127579+00:00",
       "sectors": [
         "data-center"
       ],
